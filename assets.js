@@ -224,6 +224,7 @@ const assets={
     "cut_rx_serre2": "assets/media/cut-rx-serre2-cb9b8bda.webp",
     "cut_rx_atena3": "assets/media/cut-rx-atena3-a5bc2faf.webp",
     "cut_rx_kallen2": "assets/media/cut-rx-kallen2-9a4b12ba.webp",
-    "cut_rx_asteria2": "assets/media/cut-rx-asteria2-a0736310.webp"
+    "cut_rx_asteria2": "assets/media/cut-rx-asteria2-a0736310.webp",
+    "carry_falloff_hud": "assets/media/carry-falloff-hud-concept.svg"
   }
 };
