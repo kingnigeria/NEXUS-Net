@@ -96,7 +96,7 @@ body.np-route .right .np-side{background:transparent}
  .top #search{order:9;flex:1 0 100%;max-width:none;height:35px;font-size:13px}
  .top button,.top a{font-size:12px!important;padding:7px 8px!important}
  .top .logo{font-size:18px!important;margin-right:auto}
- .top .calcnav,.top .sim,.top>a{display:none}
+ .top .sim{display:none}.top .calcnav,.top>a{display:inline-block;font-size:11px!important;padding:5px 6px!important}.top #netProfile{max-width:88px}
  .top #netCloud{display:none}
  .top #netProfile{max-width:105px;overflow:hidden;text-overflow:ellipsis}
  .np-page{padding:5px 0 20px;margin-bottom:35px}
