@@ -122,3 +122,5 @@ body.np-route .right .np-side{background:transparent}
  .np-entry-foot{gap:9px}
  body.np-route .right{display:none}
 }
+
+.np-post-identity{display:flex;align-items:center;gap:12px;margin:0 0 24px;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.np-post-identity .np-avatar{width:44px;height:44px}.np-link{overflow-wrap:anywhere}
