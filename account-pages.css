@@ -126,3 +126,5 @@ body.np-route .right .np-side{background:transparent}
 .np-post-identity{display:flex;align-items:center;gap:12px;margin:0 0 24px;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.np-post-identity .np-avatar{width:44px;height:44px}.np-link{overflow-wrap:anywhere}
 
 .net-role.net-verified{display:inline-flex;align-items:center;gap:3px;color:#a5e4ef;background:#174b59;border:1px solid #41899a;border-radius:12px;padding:2px 8px;font-size:11px;font-weight:750;white-space:nowrap;vertical-align:middle}body.light .net-role.net-verified{color:#14566a;background:#d5eef4;border-color:#85b9c5}
+
+.np-poll{margin:18px 0;padding:16px;border:1px solid var(--line);border-radius:14px;display:grid;gap:8px}.np-poll button{text-align:left}.np-poll button[aria-pressed=true]{border-color:var(--brand);font-weight:700;background:var(--soft)}
