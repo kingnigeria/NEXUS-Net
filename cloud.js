@@ -47,6 +47,23 @@ function create({client,storage,clock=()=>Date.now(),ask=msg=>confirm(msg)}){
   if(!result.data){conflict=true;say('Another device saved first. Local changes preserved; export before resolving.');return false}
   if(storage.getItem(cacheKey())!==knownRaw){conflict=true;storage.setItem(cacheKey()+':conflict:'+clock(),JSON.stringify({format:'nexus-net-backup-v1',data:cache.state}));say('Another tab changed the cache during sync. Cloud write completed, local recovery copy retained. Reload before continuing.');return false}cache.revision=Number(result.data.revision);cache.dirty=JSON.stringify(cache.state)!==JSON.stringify(snapshot);saveCache();return true
  }
+ let aiBusy=false,aiNext=0,aiMessage='';const aiSkipped=new Set();
+ const aiKey=()=>ACCOUNT+':gemini:'+user.id;
+ function aiEnabled(){try{return !!user&&storage.getItem(aiKey())==='yes'}catch{return false}}
+ function setAI(on){if(!user)return;storage.setItem(aiKey(),on?'yes':'no');aiNext=0;aiMessage=on?'AI replies enabled. New contributions may be sent to Google.':'AI replies disabled.';say(aiMessage)}
+ async function maybeAI(){
+  if(!aiEnabled()||aiBusy||!account||conflict||remoteAhead||cache?.dirty||stopped||clock()<aiNext)return;
+  const activity=account.exportActivity(),state=account.state;
+  const candidate=activity.activity.filter(x=>clock()-x.createdAt>=20000&&clock()-x.createdAt<7*86400000&&!aiSkipped.has(x.targetId)&&!state.comments.some(r=>r.comment.simulated&&r.thread===x.thread&&(x.kind==='post'?r.parent==null:String(r.parent)===x.targetId))).sort((a,b)=>a.createdAt-b.createdAt)[0];
+  if(!candidate)return;aiBusy=true;aiNext=clock()+65000;
+  try{const {data,error}=await client.functions.invoke('nexus-ai-replies',{body:{targetId:candidate.targetId,context:candidate.context||{}}});if(error)throw error;
+   const st=data?.status||'failed';if(['completed','already','old','no_reply','provider_error','failed','quota','no_target'].includes(st))aiSkipped.add(candidate.targetId);
+   if(st==='daily_limit'||st==='quota')aiNext=clock()+3600000;
+   if(st==='missing_secret'||st==='disabled'||st==='provider_error'||st==='failed')aiNext=clock()+300000;
+   aiMessage=st==='completed'?'AI replies received; syncing to inbox.':st==='quota'||st==='daily_limit'?'AI quota reached; manual replies still work.':st==='already'?'Existing replies retained.':st==='cooldown'?'AI cooldown active.':'AI status: '+st;
+   say(aiMessage);
+  }catch(e){aiNext=clock()+300000;aiMessage='AI unavailable; manual replies still work.';say(aiMessage)}finally{aiBusy=false}
+ }
  async function sync(){
   if(!user||!client||busy||conflict||remoteAhead||stopped)return false;busy=true;
   try{
@@ -63,7 +80,7 @@ function create({client,storage,clock=()=>Date.now(),ask=msg=>confirm(msg)}){
     let added=0;for(const r of data||[]){const p=r.pack,a=account.state;if(p?.format!=='nexus-net-responses-v1'||p.accountId!==a.accountId||!Array.isArray(p.responses))continue;if(p.responses.some(x=>!a.applied.includes(String(x.id))))added+=account.importResponses(p)}
     if(added){await write();if(refresh)refresh(added)}
    }
-   say(conflict?'Cloud conflict; local copy retained.':cache.dirty?'Local changes pending.':'Synced '+new Date(clock()).toLocaleTimeString());return !conflict
+   say(conflict?'Cloud conflict; local copy retained.':cache.dirty?'Local changes pending.':'Synced '+new Date(clock()).toLocaleTimeString());if(!conflict&&!cache.dirty)void maybeAI();return !conflict
   }catch(e){say('Cloud sync unavailable: '+(e.message||'request failed')+'. Local changes retained.');return false}
   finally{busy=false}
  }
@@ -90,7 +107,7 @@ function create({client,storage,clock=()=>Date.now(),ask=msg=>confirm(msg)}){
   dialog.innerHTML='<div class="net-dialog-head"><h2>Cloud account</h2><button type="button" id="cloudClose">×</button></div><p id="netCloudStatus" role="status"></p><p class="muted">Private NEXUS-Net activity is stored in Supabase after sign-in. Public fictional threads stay on GitHub Pages.</p>';
   const body=document.createElement('div');body.className='net-form';dialog.appendChild(body);
   if(!user){body.innerHTML='<form id="cloudLogin" class="net-form"><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Password<input type="password" name="password" required minlength="8" autocomplete="current-password"></label><button class="submit" name="action" value="login">Sign in</button><button name="action" value="signup">Create account</button></form><p class="muted">Create an account once, confirm your email, then sign in. No password is sent to GitHub.</p>';body.querySelector('form').onsubmit=async e=>{e.preventDefault();const form=e.currentTarget,fd=new FormData(form),buttons=form.querySelectorAll('button');buttons.forEach(b=>b.disabled=true);try{const s=await login(String(fd.get('email')),String(fd.get('password')),e.submitter?.value==='signup');if(s==='reload')location.href=SITE;else say(s)}catch(err){say(err.message||'Sign-in failed')}finally{buttons.forEach(b=>b.disabled=false)}}}
-  else{const who=document.createElement('p');who.textContent='Signed in as '+(user.email||'authenticated account');body.appendChild(who);const controls=[['Sync now',async()=>{await sync()}],['Reload latest cloud copy',async()=>{if(await useCloud())location.reload()}],['Import existing browser account',async()=>{if(await migrateGuest())location.reload()}],['Sign out',async()=>{if(await logout())location.href=SITE}]];for(const [label,fn] of controls){const b=document.createElement('button');b.textContent=label;b.onclick=async()=>{b.disabled=true;try{await fn()}catch(e){say(e.message||'Operation failed')}finally{b.disabled=false}};body.appendChild(b)}const hint=document.createElement('p');hint.className='muted';hint.textContent='Import is available only for an empty cloud account. Conflicts never overwrite another device automatically. Back up your account in Profile → Export / import before choosing a cloud copy.';body.appendChild(hint)}
+  else{const who=document.createElement('p');who.textContent='Signed in as '+(user.email||'authenticated account');body.appendChild(who);const ai=document.createElement('label');ai.className='net-check';const cb=document.createElement('input');cb.type='checkbox';cb.checked=aiEnabled();cb.onchange=()=>{setAI(cb.checked);if(cb.checked)void sync()};ai.appendChild(cb);ai.appendChild(document.createTextNode(' Enable contextual Gemini replies'));body.appendChild(ai);const disclosure=document.createElement('p');disclosure.className='muted';disclosure.textContent='When enabled, recent posts, relevant conversation text and fictional mains/tags are sent to Google Gemini. Free-tier content may be used to improve Google products. Avoid sensitive information. Maximum 15 generation requests per rolling 24 hours; manual replies and votes remain available. '+aiMessage;body.appendChild(disclosure);const controls=[['Sync now',async()=>{await sync()}],['Reload latest cloud copy',async()=>{if(await useCloud())location.reload()}],['Import existing browser account',async()=>{if(await migrateGuest())location.reload()}],['Sign out',async()=>{if(await logout())location.href=SITE}]];for(const [label,fn] of controls){const b=document.createElement('button');b.textContent=label;b.onclick=async()=>{b.disabled=true;try{await fn()}catch(e){say(e.message||'Operation failed')}finally{b.disabled=false}};body.appendChild(b)}const hint=document.createElement('p');hint.className='muted';hint.textContent='Import is available only for an empty cloud account. Conflicts never overwrite another device automatically. Back up your account in Profile → Export / import before choosing a cloud copy.';body.appendChild(hint)}
   document.getElementById('cloudClose').onclick=()=>dialog.close();say(status);
  }
  function mount(a,onRefresh){account=a;refresh=onRefresh;if(typeof document==='undefined')return;dialog=document.createElement('dialog');dialog.className='net-dialog';dialog.id='netCloudDialog';document.body.appendChild(dialog);const b=document.getElementById('netCloud');if(b)b.onclick=()=>{draw();dialog.showModal()};say(status);if(user){sync();timer=setInterval(()=>sync(),15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});window.addEventListener('online',()=>sync())}}
