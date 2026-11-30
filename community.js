@@ -27,7 +27,9 @@ const threads = [
             "body": "Gremory put a toaster on Regina and suddenly the commander of Ashveil is unemployed.",
             "replies": [],
             "time": 226,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795977737000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 3,
@@ -44,7 +46,9 @@ const threads = [
                 "body": "One investigation into the missile callbacks and it's going to be a very expensive doctorate.",
                 "replies": [],
                 "time": 222,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795977977000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 5,
@@ -54,11 +58,15 @@ const threads = [
                 "body": "IF THEY AUDIT MY GIRL THEN AUDIT YOUR 900 BASIC ATTACKS PER TURN TOO.",
                 "replies": [],
                 "time": 220,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795978097000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 224,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795977857000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 6,
@@ -75,7 +83,9 @@ const threads = [
                 "body": "Supports exist for characters other than yours btw.",
                 "replies": [],
                 "time": 216,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795978337000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 8,
@@ -85,15 +95,21 @@ const threads = [
                 "body": "Literally my main is one of the supports. I'm asking why the result doubled.",
                 "replies": [],
                 "time": 214,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795978457000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 218,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 228,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795977617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 9,
@@ -110,7 +126,9 @@ const threads = [
             "body": "He spent four turns applying Skill 1 to himself. The AI is taking his pacifism a little too seriously.",
             "replies": [],
             "time": 210,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978697000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 11,
@@ -120,7 +138,9 @@ const threads = [
             "body": "Genesis of unemployment. My queen was fighting demons while your goat was giving motivational speeches.",
             "replies": [],
             "time": 208,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978817000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 12,
@@ -137,7 +157,9 @@ const threads = [
                 "body": "Bro needs a loan from the merchant prince before he can start the game.",
                 "replies": [],
                 "time": 204,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795979057000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 14,
@@ -147,15 +169,21 @@ const threads = [
                 "body": "See you when he learns how to generate his own resource.",
                 "replies": [],
                 "time": 202,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795979177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 206,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 212,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795978577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 15,
@@ -173,7 +201,9 @@ const threads = [
             "body": "Two employees, no wages, one cannon. Truly the ruling class.",
             "replies": [],
             "time": 198,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979417000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 17,
@@ -190,15 +220,21 @@ const threads = [
                 "body": "DELIA FLAIR. PLEASE LOOK AT YOUR OWN KIT.",
                 "replies": [],
                 "time": 194,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795979657000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 196,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979537000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 200,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795979297000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 19,
@@ -215,7 +251,9 @@ const threads = [
             "body": "Compare proper Quarry cash-outs and a boss that actually dies.",
             "replies": [],
             "time": 190,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979897000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 21,
@@ -225,7 +263,9 @@ const threads = [
             "body": "You're asking for your boss to die before your boss-kill passive works. Incredible design.",
             "replies": [],
             "time": 188,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980017000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 22,
@@ -235,11 +275,15 @@ const threads = [
             "body": "Joke's on you, I already lost everything at the QTE.",
             "replies": [],
             "time": 186,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980137000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 192,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795979777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 23,
@@ -256,7 +300,9 @@ const threads = [
             "body": "Exactly. Some of us have actual jobs outside bullying an immortal test dummy.",
             "replies": [],
             "time": 182,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980377000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 25,
@@ -266,7 +312,9 @@ const threads = [
             "body": "THE HP THRESHOLD WAS 55%. I HAVE BEEN SCREAMING ABOUT THIS FOR SIX HOURS.",
             "replies": [],
             "time": 180,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980497000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 26,
@@ -283,15 +331,21 @@ const threads = [
                 "body": "Vindell I love you but stop performing medical miracles on my DPS.",
                 "replies": [],
                 "time": 176,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795980737000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 178,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980617000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 184,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795980257000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 28,
@@ -308,7 +362,9 @@ const threads = [
             "body": "They tested a kill chain with a creature that cannot die. That's the entire sentence.",
             "replies": [],
             "time": 172,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980977000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 30,
@@ -318,7 +374,9 @@ const threads = [
             "body": "At least he clears the finite Resource Seam. Let the man see the sunlight. Metaphorically.",
             "replies": [],
             "time": 170,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795981097000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 31,
@@ -335,15 +393,21 @@ const threads = [
                 "body": "Efficiency. You wouldn't understand.",
                 "replies": [],
                 "time": 166,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795981337000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 168,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795981217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 174,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795980857000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 33,
@@ -360,7 +424,9 @@ const threads = [
             "body": "Swap the A6 and V6 already. Let her have two Effigies at V0.",
             "replies": [],
             "time": 162,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795981577000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 35,
@@ -377,15 +443,21 @@ const threads = [
                 "body": "I KNOW. I WANT THE TWO EFFIGIES WITHOUT SIX COPIES.",
                 "replies": [],
                 "time": 158,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795981817000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 160,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795981697000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 164,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981457000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 37,
@@ -409,15 +481,21 @@ const threads = [
                 "body": "THANK YOU. PUT SOME RESPECT ON THE BUS DRIVER.",
                 "replies": [],
                 "time": 152,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795982177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 154,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795982057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 156,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 40,
@@ -441,15 +519,21 @@ const threads = [
                 "body": "Our goat signed a sponsorship deal. Very different.",
                 "replies": [],
                 "time": 146,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795982537000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 148,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795982417000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 150,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795982297000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 43,
@@ -466,7 +550,9 @@ const threads = [
             "body": "The Abyss looked back and it was a 12.45M Gremory screenshot.",
             "replies": [],
             "time": 142,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795982777000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 45,
@@ -483,15 +569,21 @@ const threads = [
                 "body": "Post the run.",
                 "replies": [],
                 "time": 138,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795983017000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 140,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795982897000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 144,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795982657000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 47,
@@ -508,7 +600,9 @@ const threads = [
             "body": "We have each other. Unfortunately.",
             "replies": [],
             "time": 134,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795983257000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 49,
@@ -518,11 +612,15 @@ const threads = [
             "body": "Serre is a DoT amplifier with general DEF shred. Let Ipheion be the Lightning/DoT specialist. He's got an actual niche in theory.",
             "replies": [],
             "time": 132,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795983377000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 136,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 50,
@@ -539,7 +637,9 @@ const threads = [
             "body": "32 Energy per Iai stage. My girl is paying in installments.",
             "replies": [],
             "time": 128,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795983617000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 52,
@@ -549,11 +649,15 @@ const threads = [
             "body": "Propagation union meeting at 8. We have some suggestions about your resource costs.",
             "replies": [],
             "time": 126,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795983737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 130,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 53,
@@ -577,15 +681,21 @@ const threads = [
                 "body": "My brother in the Dictum that's what a shield is for.",
                 "replies": [],
                 "time": 120,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795984097000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 122,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795983977000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 124,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983857000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 56,
@@ -595,7 +705,9 @@ const threads = [
         "body": "I love how Vindell finally gets dual protection at V6 and the damage charts treat that like he got 15% ATK. Please count the allies who didn't die.",
         "replies": [],
         "time": 118,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 57,
@@ -605,7 +717,9 @@ const threads = [
         "body": "Kallen 0.04M solo. True. He is the guy who paid for the other 52 million in the Moyin team.",
         "replies": [],
         "time": 116,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984337000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 58,
@@ -615,7 +729,9 @@ const threads = [
         "body": "Three-target result is 4.01M with one actual attacker. Turn on the other two enemies' AI and call me.",
         "replies": [],
         "time": 114,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984457000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 59,
@@ -625,7 +741,9 @@ const threads = [
         "body": "My main is two people in one slot and we got called mediocre at DPS. Maybe both halves are paying half their taxes.",
         "replies": [],
         "time": 112,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 60,
@@ -635,7 +753,9 @@ const threads = [
         "body": "She spends 43% of the fight at 6/6 Habari even after the V4 change. My priestess is running a resource hoarding simulator.",
         "replies": [],
         "time": 110,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 61,
@@ -652,7 +772,9 @@ const threads = [
             "body": "Your opinion is a rarity-based damage modifier and thankfully it isn't in the engine.",
             "replies": [],
             "time": 106,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795984937000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 63,
@@ -662,11 +784,15 @@ const threads = [
             "body": "Four star slander detected. Cannon loaded.",
             "replies": [],
             "time": 104,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795985057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 108,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 64,
@@ -704,19 +830,27 @@ const threads = [
                         "body": "?",
                         "replies": [],
                         "time": 94,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795985657000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 96,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795985537000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 98,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795985417000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 100,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795985297000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 69,
@@ -740,19 +874,27 @@ const threads = [
                     "body": "NOT THE SUPPORT MAINS UNIONIZING",
                     "replies": [],
                     "time": 88,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795986017000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 90,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795985897000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 92,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795985777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 102,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795985177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 72,
@@ -790,19 +932,27 @@ const threads = [
                         "body": "bookmarking this for your next 4 hour appeal",
                         "replies": [],
                         "time": 78,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795986617000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 80,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795986497000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 82,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795986377000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 84,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795986257000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 77,
@@ -812,11 +962,15 @@ const threads = [
             "body": "a literal child outsold him in damage. twice the royal budget with half the lore.",
             "replies": [],
             "time": 76,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795986737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 86,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795986137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 78,
@@ -854,23 +1008,33 @@ const threads = [
                         "body": "no one mentioned you but welcome to the asylum",
                         "replies": [],
                         "time": 66,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795987337000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 68,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795987217000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 70,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795987097000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 72,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795986977000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 74,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795986857000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 83,
@@ -901,19 +1065,27 @@ const threads = [
                     "body": "\"when\" \"if\" \"with perfect QTE\". the holy trinity of ReNaught propaganda.",
                     "replies": [],
                     "time": 58,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795987817000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 60,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795987697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 62,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 64,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795987457000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 87,
@@ -937,15 +1109,21 @@ const threads = [
                 "body": "Noue damage, Noue problem. Respect the shield man.",
                 "replies": [],
                 "time": 52,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 54,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 56,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795987937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 90,
@@ -969,15 +1147,21 @@ const threads = [
                 "body": "i hate that you're right",
                 "replies": [],
                 "time": 46,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988537000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 48,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988417000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 50,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988297000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 93,
@@ -1001,15 +1185,21 @@ const threads = [
                 "body": "Three. I am waiting for a Lightning partner.",
                 "replies": [],
                 "time": 40,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988897000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 42,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 44,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988657000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 96,
@@ -1040,19 +1230,27 @@ const threads = [
                     "body": "No.",
                     "replies": [],
                     "time": 32,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989377000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 34,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989257000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 36,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989137000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 100,
@@ -1062,11 +1260,16 @@ const threads = [
         "body": "Reminder: Beta results are subject to change. Please keep agenda wars focused on fictional units. Stop reporting the tier list as a war crime.",
         "replies": [],
         "time": 230,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795977497000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 966,
-    "archived": true
+    "archived": true,
+    "createdAt": 1795933337000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Kit changes / leaks",
@@ -1094,7 +1297,9 @@ const threads = [
             "body": "DoT buff AND Nature RES shred. Renault mains you are welcome.",
             "replies": [],
             "time": 226,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795977737000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 103,
@@ -1104,7 +1309,9 @@ const threads = [
             "body": "I apologize for every Hanae joke I have made. Ma'am please shield me.",
             "replies": [],
             "time": 224,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795977857000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 104,
@@ -1121,15 +1328,21 @@ const threads = [
                 "body": "Delete the last three words and you have a tier list video thumbnail.",
                 "replies": [],
                 "time": 220,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795978097000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 222,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795977977000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 228,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795977617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 106,
@@ -1153,15 +1366,21 @@ const threads = [
                 "body": "I like her kit. I would also like the other Lightning unit to actually help her.",
                 "replies": [],
                 "time": 214,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795978457000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 216,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978337000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 218,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795978217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 109,
@@ -1178,7 +1397,9 @@ const threads = [
             "body": "Guarantee a minimum rather than stack another +1 onto existing triggers and we're chilling.",
             "replies": [],
             "time": 210,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978697000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 111,
@@ -1195,15 +1416,21 @@ const threads = [
                 "body": "And I'm screenshotting your 52M team until you learn humility.",
                 "replies": [],
                 "time": 206,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795978937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 208,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 212,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795978577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 113,
@@ -1227,15 +1454,21 @@ const threads = [
                 "body": "I will take either at this point. Just don't tease me.",
                 "replies": [],
                 "time": 200,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795979297000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 202,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 204,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795979057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 116,
@@ -1253,7 +1486,9 @@ const threads = [
             "body": "Two summons at ordinary investment. Third summon not being granted by A6. Read the proposal.",
             "replies": [],
             "time": 196,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979537000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 118,
@@ -1263,7 +1498,9 @@ const threads = [
             "body": "Even two would be such a big QoL.",
             "replies": [],
             "time": 194,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979657000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 119,
@@ -1273,11 +1510,15 @@ const threads = [
             "body": "Congratulations on finally discovering the concept of having two employees.",
             "replies": [],
             "time": 192,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 198,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795979417000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 120,
@@ -1294,7 +1535,9 @@ const threads = [
             "body": "High risk high reward. I want to be looking at the health bar like it's a stock ticker.",
             "replies": [],
             "time": 188,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980017000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 122,
@@ -1304,11 +1547,15 @@ const threads = [
             "body": "You will accept the heal and you will like it.",
             "replies": [],
             "time": 186,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980137000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 190,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795979897000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 123,
@@ -1325,7 +1572,9 @@ const threads = [
             "body": "20% party Lightning DMG is a candidate. I need the Karma loop to feel good too.",
             "replies": [],
             "time": 182,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980377000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 125,
@@ -1335,7 +1584,9 @@ const threads = [
             "body": "We are about to become a real team instead of two unrelated purple people.",
             "replies": [],
             "time": 180,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980497000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 126,
@@ -1345,11 +1596,15 @@ const threads = [
             "body": "Adding a DoT tick is actually interesting if they don't make it recursively trigger the entire universe.",
             "replies": [],
             "time": 178,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980617000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 184,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795980257000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 127,
@@ -1366,7 +1621,9 @@ const threads = [
             "body": "Prayer circle for no changes 🙏🙏🙏",
             "replies": [],
             "time": 174,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980857000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 129,
@@ -1383,15 +1640,21 @@ const threads = [
                 "body": "I have played enough betas to know that sentence precedes the funeral.",
                 "replies": [],
                 "time": 170,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795981097000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 172,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980977000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 176,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795980737000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 131,
@@ -1401,7 +1664,9 @@ const threads = [
         "body": "Can we get input consistency instead of another 3% damage modifier please. My mouse has entered Execution Mode.",
         "replies": [],
         "time": 168,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 132,
@@ -1411,7 +1676,9 @@ const threads = [
         "body": "No Planos changes? I guess my man has attained enlightenment and no longer requires patch notes.",
         "replies": [],
         "time": 166,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981337000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 133,
@@ -1421,7 +1688,9 @@ const threads = [
         "body": "Rien's combo is eight chapters long and I have the Energy budget of a village shop. Next round please.",
         "replies": [],
         "time": 164,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981457000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 134,
@@ -1431,7 +1700,9 @@ const threads = [
         "body": "Waiting for my kill-based Ascensions to work on bosses. On the bright side Hanae could be my new teammate.",
         "replies": [],
         "time": 162,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 135,
@@ -1448,11 +1719,15 @@ const threads = [
             "body": "You're not stealing my girl's support identity just because your tree is green.",
             "replies": [],
             "time": 158,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795981817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 160,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 137,
@@ -1490,19 +1765,27 @@ const threads = [
                         "body": "your carry literally wears a collar",
                         "replies": [],
                         "time": 148,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795982417000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 150,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795982297000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 152,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795982177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 154,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795982057000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 142,
@@ -1519,11 +1802,15 @@ const threads = [
                 "body": "I never asked to powercreep you. I asked to press a button.",
                 "replies": [],
                 "time": 144,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795982657000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 146,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795982537000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 144,
@@ -1540,15 +1827,21 @@ const threads = [
                 "body": "Habari inflation ends NOW.",
                 "replies": [],
                 "time": 140,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795982897000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 142,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795982777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 156,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 146,
@@ -1586,23 +1879,33 @@ const threads = [
                         "body": "the team total? LMAOOOO",
                         "replies": [],
                         "time": 130,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795983497000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 132,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795983377000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 134,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795983257000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 136,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795983137000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 138,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 151,
@@ -1626,15 +1929,21 @@ const threads = [
                 "body": "your only flair is the beta test itself. pick a struggle",
                 "replies": [],
                 "time": 124,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795983857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 126,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795983737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 128,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 154,
@@ -1665,15 +1974,21 @@ const threads = [
                     "body": "I have staff for that.",
                     "replies": [],
                     "time": 116,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795984337000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 118,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795984217000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 120,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795984097000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 158,
@@ -1690,15 +2005,21 @@ const threads = [
                 "body": "please let me celebrate for five seconds",
                 "replies": [],
                 "time": 112,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795984577000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 114,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795984457000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 122,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 160,
@@ -1729,19 +2050,27 @@ const threads = [
                     "body": "Then stop calling the shield priest a wheelchair and invite him.",
                     "replies": [],
                     "time": 104,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795985057000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 106,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795984937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 108,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795984817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 110,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 164,
@@ -1765,15 +2094,21 @@ const threads = [
                 "body": "do not name our team until it does damage please",
                 "replies": [],
                 "time": 98,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795985417000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 100,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795985297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 102,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795985177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 167,
@@ -1804,19 +2139,27 @@ const threads = [
                     "body": "If it benefits my main it's a mechanic.",
                     "replies": [],
                     "time": 90,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795985897000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 92,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795985777000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 94,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795985657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 96,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795985537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 171,
@@ -1826,11 +2169,16 @@ const threads = [
         "body": "Source: owner design discussion. Exact mechanics and values are unfinalized. Don't treat a proposal as an implemented kit.",
         "replies": [],
         "time": 88,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795986017000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 1046,
-    "archived": true
+    "archived": true,
+    "createdAt": 1795928537000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "TC civil war",
@@ -1859,7 +2207,9 @@ const threads = [
             "body": "He also refunds SP. People haven't even begun to account for that.",
             "replies": [],
             "time": 84,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795986257000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 174,
@@ -1869,11 +2219,15 @@ const threads = [
             "body": "My favorite part of math is when the numbers make my favorite character good.",
             "replies": [],
             "time": 82,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795986377000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 86,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795986137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 175,
@@ -1890,7 +2244,9 @@ const threads = [
             "body": "Finally someone mentioned selection bias.",
             "replies": [],
             "time": 78,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795986617000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 177,
@@ -1907,15 +2263,21 @@ const threads = [
                 "body": "Then stop asking me to scientifically prove your favorite wolf is T0.",
                 "replies": [],
                 "time": 74,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795986857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 76,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795986737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 80,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795986497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 179,
@@ -1939,15 +2301,21 @@ const threads = [
                 "body": "Yes. Separate initial HP conditioning. Test both.",
                 "replies": [],
                 "time": 68,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795987217000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 70,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 72,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795986977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 182,
@@ -1964,7 +2332,9 @@ const threads = [
             "body": "That means my man can be the carry or the carry's carry.",
             "replies": [],
             "time": 64,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987457000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 184,
@@ -1981,15 +2351,21 @@ const threads = [
                 "body": "And Astarte beat that pairing against three targets. Encounter dependence is the point.",
                 "replies": [],
                 "time": 60,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795987697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 62,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 66,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795987337000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 186,
@@ -2013,15 +2389,21 @@ const threads = [
                 "body": "Your servants and my Effigies have different deployment curves.",
                 "replies": [],
                 "time": 54,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 56,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 58,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795987817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 189,
@@ -2045,15 +2427,21 @@ const threads = [
                 "body": "Exactly. Fix the opening then measure.",
                 "replies": [],
                 "time": 48,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988417000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 50,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 52,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 192,
@@ -2077,15 +2465,21 @@ const threads = [
                 "body": "Correct. Reactive units are conditional and that's fine.",
                 "replies": [],
                 "time": 42,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988777000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 46,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 195,
@@ -2102,7 +2496,9 @@ const threads = [
             "body": "Her direct hits being tagged DoT is why the proposed amplification matters even more.",
             "replies": [],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 197,
@@ -2112,11 +2508,15 @@ const threads = [
             "body": "And the CRIT eligibility of a particular source still needs to be checked separately.",
             "replies": [],
             "time": 36,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989137000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 40,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988897000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 198,
@@ -2133,11 +2533,15 @@ const threads = [
             "body": "So my V4 is stronger if I turn off three browser tabs. Got it.",
             "replies": [],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989377000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 34,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 200,
@@ -2147,7 +2551,9 @@ const threads = [
         "body": "Remember that tagged Follow-Up damage does not automatically mean a genuine Follow-Up event. This matters for Gremory and Lua equipment interactions.",
         "replies": [],
         "time": 230,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795977497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 201,
@@ -2157,7 +2563,9 @@ const threads = [
         "body": "Use gross AP spent and refunds separately. Net AP can be near zero or negative and then your damage-per-AP metric becomes completely cursed.",
         "replies": [],
         "time": 228,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795977617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 202,
@@ -2167,7 +2575,9 @@ const threads = [
         "body": "Sustainless damage showcases should have actual survivability requirements. I can also do infinite damage over infinite time if nobody can kill me.",
         "replies": [],
         "time": 226,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795977737000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 203,
@@ -2177,7 +2587,9 @@ const threads = [
         "body": "Finite HP budget sample: Grix 195/196 AV, Vega 237/187, Planos 257/194, Ipheion 350/315. One target vs three. This is another useful ranking dimension.",
         "replies": [],
         "time": 224,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795977857000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 204,
@@ -2187,7 +2599,9 @@ const threads = [
         "body": "I understand the methodological caveats. I have chosen to ignore the ones that hurt my agenda.",
         "replies": [],
         "time": 222,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795977977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 205,
@@ -2225,23 +2639,33 @@ const threads = [
                         "body": "I hate it here.",
                         "replies": [],
                         "time": 212,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795978577000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 214,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795978457000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 216,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795978337000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 218,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 220,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795978097000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 210,
@@ -2265,15 +2689,21 @@ const threads = [
                 "body": "The six-Habari attack could solve the cap issue. Could also starve Recall. That's what we test.",
                 "replies": [],
                 "time": 206,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795978937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 208,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 210,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795978697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 213,
@@ -2304,19 +2734,27 @@ const threads = [
                     "body": "We need targeted pressure trials. I agree.",
                     "replies": [],
                     "time": 198,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795979417000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 200,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795979297000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 202,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 204,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795979057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 217,
@@ -2340,15 +2778,21 @@ const threads = [
                 "body": "Both statements are true.",
                 "replies": [],
                 "time": 192,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795979777000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 194,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 196,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795979537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 220,
@@ -2379,19 +2823,27 @@ const threads = [
                     "body": "blocked.",
                     "replies": [],
                     "time": 184,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795980257000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 186,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795980137000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 188,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 190,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795979897000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 224,
@@ -2401,11 +2853,16 @@ const threads = [
         "body": "Disclose investment, observation window, starting resources and enemy configuration when sharing calculations.",
         "replies": [],
         "time": 182,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795980377000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 1126,
-    "archived": true
+    "archived": true,
+    "createdAt": 1795923737000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Mains cope megathread",
@@ -2441,15 +2898,21 @@ const threads = [
                 "body": "If the missile has a name, a damage tag and a job, who are we to take away its livelihood?",
                 "replies": [],
                 "time": 176,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795980737000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 178,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980617000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 180,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795980497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 228,
@@ -2459,7 +2922,9 @@ const threads = [
         "body": "I did not invest in the principle that created existence to have him generate zero Nkwa while getting hit by a lab experiment.",
         "replies": [],
         "time": 174,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795980857000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 229,
@@ -2469,7 +2934,9 @@ const threads = [
         "body": "I have waited through the 6% HP Nibble era. The 12% CRIT Rate era. The 6/6 Habari era. Now I am potentially a Nature and DoT support. Never let the people who laugh at your main tell you who you are.",
         "replies": [],
         "time": 172,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795980977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 230,
@@ -2479,7 +2946,9 @@ const threads = [
         "body": "Buff idea: Vega's damage increases every time a Vindell main tells me to heal.",
         "replies": [],
         "time": 170,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981097000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 231,
@@ -2489,7 +2958,9 @@ const threads = [
         "body": "Put my general against five active enemies. My character's damage is a public service that requires public participation.",
         "replies": [],
         "time": 168,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 232,
@@ -2499,7 +2970,9 @@ const threads = [
         "body": "Do not say 'just pull V6'. I am in a beta test and I am somehow already financially offended.",
         "replies": [],
         "time": 166,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981337000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 233,
@@ -2523,15 +2996,21 @@ const threads = [
                 "body": "We have enough personal damage to survive your hatred.",
                 "replies": [],
                 "time": 160,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795981697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 162,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795981577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 164,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981457000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 236,
@@ -2548,11 +3027,15 @@ const threads = [
             "body": "The cannon works and the camera sometimes didn't. We were living dangerously.",
             "replies": [],
             "time": 156,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795981937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 158,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 238,
@@ -2569,11 +3052,15 @@ const threads = [
             "body": "Technically correct.",
             "replies": [],
             "time": 152,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795982177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 154,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795982057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 240,
@@ -2583,7 +3070,9 @@ const threads = [
         "body": "Every other main is complaining about their damage. I'm still deciding which half of my character I want to be looking at.",
         "replies": [],
         "time": 150,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795982297000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 241,
@@ -2593,7 +3082,9 @@ const threads = [
         "body": "A lucky Renault is a T0 Renault. An unlucky Renault is a data point I will be excluding.",
         "replies": [],
         "time": 148,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795982417000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 242,
@@ -2603,7 +3094,9 @@ const threads = [
         "body": "Kata -> Iai -> Kata -> Iai -> where is my Energy -> Basic -> my buff expired -> close game.",
         "replies": [],
         "time": 146,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795982537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 243,
@@ -2613,7 +3106,9 @@ const threads = [
         "body": "One day there will be a third Lightning character. They'll probably scale off summons and I'll be back here.",
         "replies": [],
         "time": 144,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795982657000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 244,
@@ -2623,7 +3118,9 @@ const threads = [
         "body": "I have heard the confessions of every DPS main in this thread. You are all deeply unwell. Take a shield.",
         "replies": [],
         "time": 142,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795982777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 245,
@@ -2633,7 +3130,9 @@ const threads = [
         "body": "DPS tier lists until you run into an actual boss: 🤣🤣🤣\nDPS tier lists when the sustain slot dies: NOOOOOOO",
         "replies": [],
         "time": 140,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795982897000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 246,
@@ -2643,7 +3142,9 @@ const threads = [
         "body": "Charging 1 AP less for every trip to the T0 tier. Business is booming.",
         "replies": [],
         "time": 138,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 247,
@@ -2653,7 +3154,9 @@ const threads = [
         "body": "The whole roster owes me money.",
         "replies": [],
         "time": 136,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 248,
@@ -2663,7 +3166,9 @@ const threads = [
         "body": "I support all of you equally. For a fee.",
         "replies": [],
         "time": 134,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983257000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 249,
@@ -2673,7 +3178,9 @@ const threads = [
         "body": "If your damage doubled after applying my Zone, that was also my damage. I will be submitting an invoice.",
         "replies": [],
         "time": 132,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983377000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 250,
@@ -2683,7 +3190,9 @@ const threads = [
         "body": "Calculating the probability my next partner receives a rework before I do.\n...\nResult: satisfactory. Emotion module: dissatisfied.",
         "replies": [],
         "time": 130,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 251,
@@ -2707,15 +3216,21 @@ const threads = [
                 "body": "Regina T0 sustain. Immortal in most tests. No one has better uptime.",
                 "replies": [],
                 "time": 124,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795983857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 126,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795983737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 128,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 254,
@@ -2732,11 +3247,15 @@ const threads = [
             "body": "Then what would this subreddit do for a living.",
             "replies": [],
             "time": 120,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795984097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 122,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 256,
@@ -2760,15 +3279,21 @@ const threads = [
                 "body": "Correct.",
                 "replies": [],
                 "time": 114,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795984457000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 116,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795984337000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 118,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 259,
@@ -2792,15 +3317,21 @@ const threads = [
                 "body": "STOP",
                 "replies": [],
                 "time": 108,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795984817000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 110,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795984697000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 112,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 262,
@@ -2831,19 +3362,27 @@ const threads = [
                     "body": "Good.",
                     "replies": [],
                     "time": 100,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795985297000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 102,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795985177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 104,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795985057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 106,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 266,
@@ -2860,11 +3399,15 @@ const threads = [
             "body": "I will save the rest for her clothes. We are free.",
             "replies": [],
             "time": 96,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795985537000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 98,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795985417000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 268,
@@ -2888,15 +3431,21 @@ const threads = [
                 "body": "There is room for both of us in your shadow yes",
                 "replies": [],
                 "time": 90,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795985897000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 92,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795985777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 94,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795985657000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 271,
@@ -2906,11 +3455,16 @@ const threads = [
         "body": "Prayer circles are permitted. Summoning an actual Nascent God to change your main's multiplier is against subreddit rules.",
         "replies": [],
         "time": 88,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795986017000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 1206,
-    "archived": true
+    "archived": true,
+    "createdAt": 1795918937000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Lore fraudwatch",
@@ -2952,15 +3506,21 @@ const threads = [
                     "body": "Leave me out of your Genesis hate thread 😭",
                     "replies": [],
                     "time": 80,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795986497000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 82,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795986377000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 84,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795986257000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 276,
@@ -2984,19 +3544,27 @@ const threads = [
                     "body": "I can't even argue with this one.",
                     "replies": [],
                     "time": 74,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795986857000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 76,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795986737000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 78,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795986617000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 86,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795986137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 279,
@@ -3027,15 +3595,21 @@ const threads = [
                     "body": "Your lore has a pending heal btw.",
                     "replies": [],
                     "time": 66,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795987337000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 68,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795987217000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 70,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987097000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 283,
@@ -3052,15 +3626,21 @@ const threads = [
                 "body": "Potential Man #2 just dropped.",
                 "replies": [],
                 "time": 62,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795987577000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 64,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987457000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 72,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795986977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 285,
@@ -3091,19 +3671,27 @@ const threads = [
                     "body": "union solidarity. let them out of V6.",
                     "replies": [],
                     "time": 54,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988057000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 56,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795987937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 58,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 60,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795987697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 289,
@@ -3127,15 +3715,21 @@ const threads = [
                 "body": "My man also needs people to die. We are just two Wind units trying to get by.",
                 "replies": [],
                 "time": 48,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988417000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 50,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 52,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 292,
@@ -3166,19 +3760,27 @@ const threads = [
                     "body": "thank you queen",
                     "replies": [],
                     "time": 40,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988897000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 42,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988777000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 46,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 296,
@@ -3209,19 +3811,27 @@ const threads = [
                     "body": "Fair.",
                     "replies": [],
                     "time": 32,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989377000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 34,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989257000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 36,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989137000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 300,
@@ -3231,11 +3841,16 @@ const threads = [
         "body": "This is a fictional powerscaling thread. Gameplay results do not establish lore feats.",
         "replies": [],
         "time": 230,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795977497000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 1286,
-    "archived": true
+    "archived": true,
+    "createdAt": 1795914137000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Vow value wars",
@@ -3284,23 +3899,33 @@ const threads = [
                         "body": "first normal conversation with a Gremory main. screenshotting.",
                         "replies": [],
                         "time": 220,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795978097000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 222,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795977977000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 224,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795977857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 226,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795977737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 228,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795977617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 306,
@@ -3331,19 +3956,27 @@ const threads = [
                     "body": "You lasted two comments before relapsing.",
                     "replies": [],
                     "time": 212,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795978577000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 214,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795978457000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 216,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978337000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 218,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795978217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 310,
@@ -3367,11 +4000,15 @@ const threads = [
                 "body": "the entire economy is based on gambling. i am simply embracing the genre",
                 "replies": [],
                 "time": 206,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795978937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 208,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795978817000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 313,
@@ -3388,15 +4025,21 @@ const threads = [
                 "body": "YOU'RE NOT MY FINANCIAL ADVISOR",
                 "replies": [],
                 "time": 202,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795979177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 204,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 210,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795978697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 315,
@@ -3427,19 +4070,27 @@ const threads = [
                     "body": "We can arrange a transport subsidy.",
                     "replies": [],
                     "time": 194,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795979657000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 196,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795979537000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 198,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979417000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 200,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795979297000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 319,
@@ -3463,15 +4114,21 @@ const threads = [
                 "body": "Sustain value needs actual pressure and survival constraints. Yes.",
                 "replies": [],
                 "time": 188,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795980017000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 190,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795979897000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 192,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795979777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 322,
@@ -3495,15 +4152,21 @@ const threads = [
                 "body": "Beta investment advice is looking at a construction site and asking for rent prices.",
                 "replies": [],
                 "time": 182,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795980377000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 184,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980257000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 186,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795980137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 325,
@@ -3513,11 +4176,16 @@ const threads = [
         "body": "All investment numbers are beta data. No actual sales claims or spending advice.",
         "replies": [],
         "time": 180,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795980497000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 1366,
-    "archived": true
+    "archived": true,
+    "createdAt": 1795909337000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Support mains union",
@@ -3566,19 +4234,27 @@ const threads = [
                         "body": "First time?",
                         "replies": [],
                         "time": 170,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795981097000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 172,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795980977000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 174,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795980857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 176,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795980737000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 331,
@@ -3595,15 +4271,21 @@ const threads = [
                 "body": "I know. I am pushing agenda.",
                 "replies": [],
                 "time": 166,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795981337000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 168,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795981217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 178,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795980617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 333,
@@ -3634,19 +4316,27 @@ const threads = [
                     "body": "No.",
                     "replies": [],
                     "time": 158,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795981817000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 160,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795981697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 162,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795981577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 164,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981457000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 337,
@@ -3684,23 +4374,33 @@ const threads = [
                         "body": "WE HAVE A COMMUNITY NOW",
                         "replies": [],
                         "time": 148,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795982417000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 150,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795982297000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 152,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795982177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 154,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795982057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 156,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795981937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 342,
@@ -3731,19 +4431,27 @@ const threads = [
                     "body": "I know.",
                     "replies": [],
                     "time": 140,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795982897000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 142,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795982777000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 144,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795982657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 146,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795982537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 346,
@@ -3774,19 +4482,27 @@ const threads = [
                     "body": "Rare non-hostile support discussion.",
                     "replies": [],
                     "time": 132,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795983377000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 134,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795983257000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 136,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795983137000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 138,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 350,
@@ -3810,15 +4526,21 @@ const threads = [
                 "body": "Denied. Too much gambling.",
                 "replies": [],
                 "time": 126,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795983737000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 128,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795983617000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 130,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 353,
@@ -3828,11 +4550,16 @@ const threads = [
         "body": "Remember to distinguish personal damage from damage enabled by support.",
         "replies": [],
         "time": 124,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795983857000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 1446,
-    "archived": true
+    "archived": true,
+    "createdAt": 1795904537000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Homunculus agenda",
@@ -3874,15 +4601,21 @@ const threads = [
                     "body": "Read my kit and weep, Windell.",
                     "replies": [],
                     "time": 116,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795984337000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 118,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795984217000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 120,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795984097000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 358,
@@ -3899,15 +4632,21 @@ const threads = [
                 "body": "Don't care. Feat was achieved.",
                 "replies": [],
                 "time": 112,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795984577000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 114,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795984457000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 122,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795983977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 360,
@@ -3938,19 +4677,27 @@ const threads = [
                     "body": "I'd rather main the Training Automaton.",
                     "replies": [],
                     "time": 104,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795985057000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 106,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795984937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 108,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795984817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 110,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795984697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 364,
@@ -3974,15 +4721,21 @@ const threads = [
                 "body": "that is khia asylum with extra steps",
                 "replies": [],
                 "time": 98,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795985417000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 100,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795985297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 102,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795985177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 367,
@@ -4006,15 +4759,21 @@ const threads = [
                 "body": "I remember the R15-era discourse. This is an improvement.",
                 "replies": [],
                 "time": 92,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795985777000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 94,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795985657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 96,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795985537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 370,
@@ -4038,15 +4797,21 @@ const threads = [
                 "body": "Not you accusing MY queen of wheelchair merchant behavior.",
                 "replies": [],
                 "time": 86,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795986137000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 88,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795986017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 90,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795985897000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 373,
@@ -4056,11 +4821,16 @@ const threads = [
         "body": "Enemy models are not playable character announcements. VFX are work in progress.",
         "replies": [],
         "time": 84,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795986257000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 1526,
-    "archived": true
+    "archived": true,
+    "createdAt": 1795899737000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Final refinement leak",
@@ -4081,7 +4851,9 @@ const threads = [
         "body": "STC. No new performance results yet. Please stop reporting numerical candidates as official buffs.",
         "replies": [],
         "time": 7,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 375,
@@ -4126,23 +4898,33 @@ const threads = [
                             "body": "You're next, wall-clock merchant.",
                             "replies": [],
                             "time": 48,
-                            "pinned": false
+                            "pinned": false,
+                            "createdAt": 1795990937000,
+                            "timestampSource": "reconstructed"
                           }
                         ],
                         "time": 49,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990937000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 50,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990937000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 51,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 52,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 381,
@@ -4159,16 +4941,22 @@ const threads = [
                 "body": "Screenshotting this for the apology form.",
                 "replies": [],
                 "time": 46,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 47,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
         "pinned": false,
-        "image": "audit"
+        "image": "audit",
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 383,
@@ -4206,19 +4994,27 @@ const threads = [
                         "body": "I'm putting Kept Confidence on both of you so you stop fighting.",
                         "replies": [],
                         "time": 41,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795988837000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 42,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988777000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 43,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988717000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 388,
@@ -4242,15 +5038,21 @@ const threads = [
                     "body": "DoT society membership approved? We are leaving the asylum.",
                     "replies": [],
                     "time": 38,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989017000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 39,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988957000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 40,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988897000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 391,
@@ -4274,20 +5076,28 @@ const threads = [
                     "body": "The overcap is Vow dependent. Test V0 separately pls.",
                     "replies": [],
                     "time": 35,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989197000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 36,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989137000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 37,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989077000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 45,
         "pinned": false,
-        "image": "habari"
+        "image": "habari",
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 394,
@@ -4325,19 +5135,27 @@ const threads = [
                         "body": "Self Eban unlocks an offensive Basic AND the other-target buff still works. This is actually a good change even if damage remains mediocre.",
                         "replies": [],
                         "time": 30,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795989497000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 31,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989437000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 32,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989377000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 33,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989317000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 399,
@@ -4361,15 +5179,21 @@ const threads = [
                     "body": "And I want to stay there? What the fuck.",
                     "replies": [],
                     "time": 27,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989677000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 28,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989617000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 402,
@@ -4386,16 +5210,22 @@ const threads = [
                 "body": "Natural expiry may not have finisher damage by design. Animation fix is not a damage buff.",
                 "replies": [],
                 "time": 25,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989797000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 34,
         "pinned": false,
-        "image": "nkwa"
+        "image": "nkwa",
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 404,
@@ -4426,15 +5256,21 @@ const threads = [
                     "body": "We have security.",
                     "replies": [],
                     "time": 21,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990037000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 22,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989977000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 23,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989917000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 408,
@@ -4451,16 +5287,22 @@ const threads = [
                 "body": "If I see the immortal dummy again I'm uninstalling.",
                 "replies": [],
                 "time": 19,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990157000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 24,
         "pinned": false,
-        "image": "delia"
+        "image": "delia",
+        "createdAt": 1795989857000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 410,
@@ -4498,19 +5340,27 @@ const threads = [
                         "body": "N0ue stocks are up.",
                         "replies": [],
                         "time": 14,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990457000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 15,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990397000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 16,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990337000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 17,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990277000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 415,
@@ -4527,16 +5377,22 @@ const threads = [
                 "body": "Also the old 55% threshold was ass. Fix that first.",
                 "replies": [],
                 "time": 12,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990577000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990517000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
         "pinned": false,
-        "image": "vega"
+        "image": "vega",
+        "createdAt": 1795990217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 417,
@@ -4574,19 +5430,27 @@ const threads = [
                         "body": "Unknown element. Unknown Principle. Unknown combat role. Stop.",
                         "replies": [],
                         "time": 7,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990877000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 8,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990817000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 9,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990757000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990697000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 422,
@@ -4596,12 +5460,16 @@ const threads = [
             "body": "Fuin −18% Lightning RES already exists. The proposed +20% is additional. DoT ticks must not recursively trigger themselves.",
             "replies": [],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
         "pinned": false,
-        "image": "lightning"
+        "image": "lightning",
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 423,
@@ -4639,19 +5507,27 @@ const threads = [
                         "body": "2 owner natural turns, not 2 random follow-ups. Chill.",
                         "replies": [],
                         "time": 48,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795988417000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 49,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988357000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 50,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988297000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 51,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988237000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 428,
@@ -4668,16 +5544,22 @@ const threads = [
                 "body": "60→100 candidate. Need to verify entrant Basic already scales so the two growth sources don't double count.",
                 "replies": [],
                 "time": 46,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988537000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 47,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988477000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 52,
         "pinned": false,
-        "image": "swap"
+        "image": "swap",
+        "createdAt": 1795988177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 430,
@@ -4708,16 +5590,22 @@ const threads = [
                     "body": "T3 DPS support mains celebrating moving to T2. This is genuine happiness and I can't even slander it.",
                     "replies": [],
                     "time": 42,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988777000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 43,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988717000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 44,
             "pinned": false,
-            "image": "rent"
+            "image": "rent",
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 434,
@@ -4734,15 +5622,21 @@ const threads = [
                 "body": "Exactly. Intentional self-target, separate condition. No accidental partywide trigger.",
                 "replies": [],
                 "time": 40,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988897000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 41,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988837000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 45,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 436,
@@ -4766,15 +5660,21 @@ const threads = [
                 "body": "I want gameplay not a pending investigation. I've been pending for two patches.",
                 "replies": [],
                 "time": 37,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989077000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 39,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988957000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 439,
@@ -4791,11 +5691,15 @@ const threads = [
             "body": "He doesn't need buffs, he needs enemies who can die.",
             "replies": [],
             "time": 35,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989197000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 36,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 441,
@@ -4819,20 +5723,29 @@ const threads = [
                 "body": "and I'll say it next beta.",
                 "replies": [],
                 "time": 32,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989377000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 33,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989317000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 34,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 734,
     "subtitle": "Subject to change • fictional beta leak",
-    "archived": true
+    "archived": true,
+    "createdAt": 1795947257000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Three new characters",
@@ -4853,7 +5766,9 @@ const threads = [
         "body": "Original source: fictional Uncle Spider Lily (彼岸花舅). No kit or character art. Please stop tagging speculative elements as Reliable.",
         "replies": [],
         "time": 31,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795989437000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 445,
@@ -4884,15 +5799,21 @@ const threads = [
                     "body": "Because the entire universe is your fault apparently.",
                     "replies": [],
                     "time": 27,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989677000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 28,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989617000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 449,
@@ -4916,15 +5837,21 @@ const threads = [
                     "body": "Let me doompost in peace.",
                     "replies": [],
                     "time": 24,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989857000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 25,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989797000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989737000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 452,
@@ -4941,16 +5868,22 @@ const threads = [
                 "body": "Excision stocks already up. Stay scared.",
                 "replies": [],
                 "time": 22,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989977000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 23,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989917000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 30,
         "pinned": false,
-        "image": "spider"
+        "image": "spider",
+        "createdAt": 1795989497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 454,
@@ -4981,19 +5914,27 @@ const threads = [
                     "body": "we should start a restaurant union.",
                     "replies": [],
                     "time": 18,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990217000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 19,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990157000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 458,
@@ -5031,19 +5972,27 @@ const threads = [
                         "body": "a restaurant menu",
                         "replies": [],
                         "time": 13,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990517000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 14,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990457000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 15,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990397000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990337000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 463,
@@ -5060,15 +6009,21 @@ const threads = [
                 "body": "Vega can grill the ingredients for free. Partnership when.",
                 "replies": [],
                 "time": 11,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990637000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990277000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 465,
@@ -5113,23 +6068,33 @@ const threads = [
                             "body": "hard counter. fuck.",
                             "replies": [],
                             "time": 52,
-                            "pinned": false
+                            "pinned": false,
+                            "createdAt": 1795990937000,
+                            "timestampSource": "reconstructed"
                           }
                         ],
                         "time": 6,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990937000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 7,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990877000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 8,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990817000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 9,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 471,
@@ -5153,20 +6118,28 @@ const threads = [
                     "body": "0 field time is good sub-DPS design. Glaze complete.",
                     "replies": [],
                     "time": 49,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990697000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 50,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 51,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990697000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 10,
         "pinned": false,
-        "image": "chameleon"
+        "image": "chameleon",
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 474,
@@ -5190,11 +6163,15 @@ const threads = [
                 "body": "Yes. Leader of Excision. The operative's own rank unknown.",
                 "replies": [],
                 "time": 46,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988537000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 47,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988477000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 477,
@@ -5211,11 +6188,15 @@ const threads = [
                 "body": "Three characters and no release window. Uncle knows how to ruin my night.",
                 "replies": [],
                 "time": 44,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988657000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 45,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988597000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 479,
@@ -5232,15 +6213,21 @@ const threads = [
                 "body": "Lightning fandom on life support again.",
                 "replies": [],
                 "time": 42,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988777000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 43,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988717000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 48,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988417000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 481,
@@ -5257,11 +6244,15 @@ const threads = [
             "body": "Yes, same regional map. Different factions. No confirmed specific allegiance yet.",
             "replies": [],
             "time": 40,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988897000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 41,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988837000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 483,
@@ -5278,7 +6269,9 @@ const threads = [
             "body": "Doctor recommendation: stop eating monsters from the inside out.",
             "replies": [],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 485,
@@ -5288,11 +6281,15 @@ const threads = [
             "body": "skill issue. cannon.",
             "replies": [],
             "time": 37,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989077000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 39,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988957000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 486,
@@ -5309,11 +6306,15 @@ const threads = [
             "body": "Avarice isn't even confirmed. Relax.",
             "replies": [],
             "time": 35,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989197000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 36,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 488,
@@ -5337,15 +6338,21 @@ const threads = [
                 "body": "I'll be on a different account by then.",
                 "replies": [],
                 "time": 32,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989377000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 33,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989317000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 34,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 743,
@@ -5362,7 +6369,10 @@ const threads = [
       "Excision: alternate variants",
       "Chameleon redesign",
       "Gourmet concepts"
-    ]
+    ],
+    "createdAt": 1795946717000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Palingenesis hierarchy",
@@ -5383,7 +6393,9 @@ const threads = [
         "body": "Design direction only. Do not confuse story deployment plans with current encounters.",
         "replies": [],
         "time": 31,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795989437000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 492,
@@ -5414,19 +6426,27 @@ const threads = [
                     "body": "Join the Palingenesis fan club. We have a new mob position.",
                     "replies": [],
                     "time": 27,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989677000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 28,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989617000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 30,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 496,
@@ -5457,19 +6477,27 @@ const threads = [
                     "body": "you said that two threads ago",
                     "replies": [],
                     "time": 23,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989917000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 24,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 25,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989797000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 26,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989737000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 500,
@@ -5486,11 +6514,15 @@ const threads = [
             "body": "I just need the healing animation to look like healing and not a shader having a seizure.",
             "replies": [],
             "time": 21,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990037000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 502,
@@ -5514,15 +6546,21 @@ const threads = [
                 "body": "Turn on authentic scheduling if you're so brave.",
                 "replies": [],
                 "time": 18,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990217000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990157000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990097000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 505,
@@ -5546,20 +6584,29 @@ const threads = [
                 "body": "Payola. All of it.",
                 "replies": [],
                 "time": 15,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990397000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990337000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990277000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 752,
     "subtitle": "Subject to change • fictional beta leak",
-    "archived": true
+    "archived": true,
+    "createdAt": 1795946177000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Final refinement results",
@@ -5579,7 +6626,9 @@ const threads = [
         "body": "Implemented in the reported review build. Exact coefficients remain subject to balance approval. Do not confuse this with a public release.",
         "replies": [],
         "time": 44,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795988657000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 509,
@@ -5617,24 +6666,34 @@ const threads = [
                         "body": "you have a wall clock attached to your kit. focus on your own legal proceedings",
                         "replies": [],
                         "time": 39,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795988957000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 40,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988897000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 41,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988837000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 42,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 43,
         "pinned": false,
-        "image": "stem"
+        "image": "stem",
+        "createdAt": 1795988717000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 514,
@@ -5665,20 +6724,28 @@ const threads = [
                     "body": "I have a very flexible schedule",
                     "replies": [],
                     "time": 35,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989197000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 36,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989137000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 37,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989077000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
         "pinned": false,
-        "image": "cut_delia2"
+        "image": "cut_delia2",
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 518,
@@ -5709,19 +6776,27 @@ const threads = [
                     "body": "the floor has risen one centimetre",
                     "replies": [],
                     "time": 31,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989437000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 32,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989377000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 33,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989317000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 34,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 522,
@@ -5745,15 +6820,21 @@ const threads = [
                 "body": "your best support is now a jellyfish. i respect it",
                 "replies": [],
                 "time": 28,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989617000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 30,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 525,
@@ -5770,11 +6851,15 @@ const threads = [
             "body": "I have received the invitation.",
             "replies": [],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 27,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989677000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 527,
@@ -5798,15 +6883,21 @@ const threads = [
                 "body": "there's no escape from healthcare in this godforsaken game",
                 "replies": [],
                 "time": 23,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989917000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 24,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989857000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989797000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -5814,7 +6905,10 @@ const threads = [
     "archived": false,
     "status": "Beta review",
     "subtitle": "The next chapter of the beta",
-    "media": "stem"
+    "media": "stem",
+    "createdAt": 1795974017000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Four-role tier list",
@@ -5834,7 +6928,9 @@ const threads = [
         "body": "Role-specific tiers. No individual Vow bracket or universal pull recommendation is implied.",
         "replies": [],
         "time": 22,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795989977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 531,
@@ -5872,23 +6968,33 @@ const threads = [
                         "body": "WHY ARE YOU HERE",
                         "replies": [],
                         "time": 17,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990277000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 18,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990217000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 19,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990157000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 536,
@@ -5912,15 +7018,21 @@ const threads = [
                 "body": "Both characters are strong. Please go outside.",
                 "replies": [],
                 "time": 14,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990457000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990397000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990337000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 539,
@@ -5951,19 +7063,27 @@ const threads = [
                     "body": "The report itself calls sustain rankings qualitative. Pressure is still under-tested.",
                     "replies": [],
                     "time": 10,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990697000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 11,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990637000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 543,
@@ -5987,15 +7107,21 @@ const threads = [
                 "body": "what paycheck",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 546,
@@ -6019,15 +7145,21 @@ const threads = [
                 "body": "A third member of the fanbase is online.",
                 "replies": [],
                 "time": 46,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988537000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 47,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988477000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 48,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988417000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 549,
@@ -6051,15 +7183,21 @@ const threads = [
                 "body": "polyvalent unemployment",
                 "replies": [],
                 "time": 43,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988717000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 45,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -6068,7 +7206,10 @@ const threads = [
     "status": "Beta review",
     "subtitle": "The next chapter of the beta",
     "tierReview": true,
-    "media": "newtiers"
+    "media": "newtiers",
+    "createdAt": 1795974257000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "What the meta means",
@@ -6088,7 +7229,9 @@ const threads = [
         "body": "This is a synthesis of measured results and verified kit interactions. Team recommendations are hypotheses unless explicitly matched.",
         "replies": [],
         "time": 42,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795988777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 553,
@@ -6119,19 +7262,27 @@ const threads = [
                     "body": "Your invoice is due today.",
                     "replies": [],
                     "time": 38,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989017000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 39,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988957000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 40,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988897000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 41,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988837000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 557,
@@ -6169,23 +7320,33 @@ const threads = [
                         "body": "oh my bad wrong classroom",
                         "replies": [],
                         "time": 33,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795989317000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 34,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989257000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 35,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989197000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 36,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989137000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 37,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989077000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 562,
@@ -6209,15 +7370,21 @@ const threads = [
                 "body": "I'll be waiting for three targets. 15.04m in that previous Vega-led variant is my favorite receipt.",
                 "replies": [],
                 "time": 30,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989497000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 31,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989437000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 32,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989377000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 565,
@@ -6227,14 +7394,19 @@ const threads = [
         "body": "the best team is the one that doesn't run out of resources before the burst. stop screenshotting one finisher and calling it a rotation",
         "replies": [],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
     "age": 281,
     "archived": false,
     "status": "Beta review",
-    "subtitle": "The next chapter of the beta"
+    "subtitle": "The next chapter of the beta",
+    "createdAt": 1795974437000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Self-buff and swaps audit",
@@ -6254,7 +7426,9 @@ const threads = [
         "body": "A passed feature test establishes behavior, not combat value. Fixed-policy comparisons are useful controls.",
         "replies": [],
         "time": 28,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795989617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 567,
@@ -6292,24 +7466,34 @@ const threads = [
                         "body": "I UNDERSTAND. I AM STILL MAD.",
                         "replies": [],
                         "time": 23,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795989917000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 24,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989857000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 25,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989797000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 27,
         "pinned": false,
-        "image": "tagzero"
+        "image": "tagzero",
+        "createdAt": 1795989677000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 572,
@@ -6333,16 +7517,22 @@ const threads = [
                 "body": "I am aware of the footnote. The people calling him T5 in the tier post are not.",
                 "replies": [],
                 "time": 20,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990097000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 21,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990037000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 22,
         "pinned": false,
-        "image": "cut_noue2"
+        "image": "cut_noue2",
+        "createdAt": 1795989977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 575,
@@ -6366,15 +7556,21 @@ const threads = [
                 "body": "get out of our spreadsheet",
                 "replies": [],
                 "time": 17,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990277000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990157000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 578,
@@ -6391,11 +7587,15 @@ const threads = [
             "body": "exactly. compare the choice and opportunity cost. not the stat in isolation.",
             "replies": [],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990397000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990337000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -6403,7 +7603,10 @@ const threads = [
     "archived": false,
     "status": "Beta review",
     "subtitle": "The next chapter of the beta",
-    "media": "tagzero"
+    "media": "tagzero",
+    "createdAt": 1795974617000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Genesis fraudwatch",
@@ -6423,7 +7626,9 @@ const threads = [
         "body": "Rounded values. Do not compute a percentage gain from a rounded zero.",
         "replies": [],
         "time": 14,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990457000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 581,
@@ -6461,19 +7666,27 @@ const threads = [
                         "body": "because he is god, allegedly",
                         "replies": [],
                         "time": 9,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990757000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 10,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990697000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 11,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990637000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 586,
@@ -6490,16 +7703,22 @@ const threads = [
                 "body": "I will remember this when the transformed rotation is actually optimized",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
         "pinned": false,
-        "image": "nso10k"
+        "image": "nso10k",
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 588,
@@ -6523,15 +7742,21 @@ const threads = [
                 "body": "the cutscene merchant has a license to do business now",
                 "replies": [],
                 "time": 46,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988537000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 47,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988477000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 48,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988417000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 591,
@@ -6548,11 +7773,15 @@ const threads = [
             "body": "I would be happy to see this paired with our Ult support instead of a fourth self buff.",
             "replies": [],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 45,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -6560,7 +7789,10 @@ const threads = [
     "archived": false,
     "status": "Beta review",
     "subtitle": "The next chapter of the beta",
-    "media": "nso10k"
+    "media": "nso10k",
+    "createdAt": 1795974797000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Hanae resource report",
@@ -6580,7 +7812,9 @@ const threads = [
         "body": "These are distinct observation windows. The 450 AV partner trials lack matched historical comparisons.",
         "replies": [],
         "time": 43,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795988717000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 594,
@@ -6611,20 +7845,28 @@ const threads = [
                     "body": "because the joint action displaces a different damage action and her amp has to actually reach the relevant teammate. measure the uptime",
                     "replies": [],
                     "time": 39,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988957000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 40,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988897000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 41,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988837000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 42,
         "pinned": false,
-        "image": "fishbank"
+        "image": "fishbank",
+        "createdAt": 1795988777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 598,
@@ -6655,19 +7897,27 @@ const threads = [
                     "body": "LIAR",
                     "replies": [],
                     "time": 35,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989197000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 36,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989137000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 37,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989077000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 602,
@@ -6691,15 +7941,21 @@ const threads = [
                 "body": "possible. need trace comparison. don't invent a cause.",
                 "replies": [],
                 "time": 32,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989377000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 33,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989317000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 34,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -6707,7 +7963,10 @@ const threads = [
     "archived": false,
     "status": "Beta review",
     "subtitle": "The next chapter of the beta",
-    "media": "fishbank"
+    "media": "fishbank",
+    "createdAt": 1795974917000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Delia 250 AV controversy",
@@ -6727,7 +7986,9 @@ const threads = [
         "body": "Old and new tier systems use different bins. A6 changes summon availability, not an authored kill-damage stack.",
         "replies": [],
         "time": 31,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795989437000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 606,
@@ -6765,24 +8026,34 @@ const threads = [
                         "body": "at least our employees are finally free from V6 jail",
                         "replies": [],
                         "time": 26,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795989737000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 27,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989677000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 28,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989617000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 30,
         "pinned": false,
-        "image": "delia275"
+        "image": "delia275",
+        "createdAt": 1795989497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 611,
@@ -6806,15 +8077,21 @@ const threads = [
                 "body": "A6 is an ascension, so yes, six Vows no longer gate that summon. Good accessibility change.",
                 "replies": [],
                 "time": 23,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989917000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 24,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989857000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989797000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 614,
@@ -6831,11 +8108,15 @@ const threads = [
             "body": "i used to make fun of you. i am submitting the apology form",
             "replies": [],
             "time": 21,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990037000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989977000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -6843,7 +8124,10 @@ const threads = [
     "archived": false,
     "status": "Beta review",
     "subtitle": "The next chapter of the beta",
-    "media": "delia275"
+    "media": "delia275",
+    "createdAt": 1795975037000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Vega HP economy",
@@ -6884,20 +8168,28 @@ const threads = [
                     "body": "I have had enough of your shit.",
                     "replies": [],
                     "time": 17,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990277000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 18,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990217000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990157000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 20,
         "pinned": false,
-        "image": "vegaheal"
+        "image": "vegaheal",
+        "createdAt": 1795990097000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 620,
@@ -6914,11 +8206,15 @@ const threads = [
             "body": "passive target changes our opportunities too. my counter agenda can't use that test",
             "replies": [],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990397000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990337000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 622,
@@ -6935,11 +8231,15 @@ const threads = [
             "body": "thank you doc. please stop calling it an economy I am trying to set myself on fire",
             "replies": [],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990517000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990457000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -6947,7 +8247,10 @@ const threads = [
     "archived": false,
     "status": "Beta review",
     "subtitle": "The next chapter of the beta",
-    "media": "vegaheal"
+    "media": "vegaheal",
+    "createdAt": 1795975157000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Lightning redemption",
@@ -6995,24 +8298,34 @@ const threads = [
                         "body": "let me enjoy my ONE DAY",
                         "replies": [],
                         "time": 8,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990817000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 9,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990757000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 10,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 11,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
         "pinned": false,
-        "image": "ipheiwin"
+        "image": "ipheiwin",
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 629,
@@ -7029,11 +8342,15 @@ const threads = [
             "body": "STOP INVOKING MY NAME",
             "replies": [],
             "time": 48,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 631,
@@ -7050,12 +8367,16 @@ const threads = [
             "body": "accepted. we need the numbers",
             "replies": [],
             "time": 46,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988537000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 47,
         "pinned": false,
-        "image": "cut_ipheion3"
+        "image": "cut_ipheion3",
+        "createdAt": 1795988477000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -7063,7 +8384,10 @@ const threads = [
     "archived": false,
     "status": "Beta review",
     "subtitle": "The next chapter of the beta",
-    "media": "ipheiwin"
+    "media": "ipheiwin",
+    "createdAt": 1795975337000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Gremory no nerf",
@@ -7118,28 +8442,40 @@ const threads = [
                             "body": "blocked for journalism",
                             "replies": [],
                             "time": 40,
-                            "pinned": false
+                            "pinned": false,
+                            "createdAt": 1795988897000,
+                            "timestampSource": "reconstructed"
                           }
                         ],
                         "time": 41,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795988837000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 42,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988777000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 43,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988717000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 45,
         "pinned": false,
-        "image": "cut_gremory2"
+        "image": "cut_gremory2",
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 639,
@@ -7163,15 +8499,21 @@ const threads = [
                 "body": "LET ME HAVE MY STICKER",
                 "replies": [],
                 "time": 37,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989077000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 39,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988957000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 642,
@@ -7188,11 +8530,15 @@ const threads = [
             "body": "Exactly. Event identity matters more than the damage bucket label.",
             "replies": [],
             "time": 35,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989197000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 36,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -7200,7 +8546,10 @@ const threads = [
     "archived": false,
     "status": "Beta review",
     "subtitle": "The next chapter of the beta",
-    "media": "stem"
+    "media": "stem",
+    "createdAt": 1795975397000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "World Canon v2.1",
@@ -7220,7 +8569,9 @@ const threads = [
         "body": "Spoilers and lore speculation must be marked. Organizational labels are confirmed by the integration summary; theories below are fictional.",
         "replies": [],
         "time": 34,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 645,
@@ -7251,19 +8602,27 @@ const threads = [
                     "body": "call us when it has coefficients",
                     "replies": [],
                     "time": 30,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989497000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 31,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989437000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989377000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 33,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989317000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 649,
@@ -7287,15 +8646,21 @@ const threads = [
                 "body": "source literally distinguishes them",
                 "replies": [],
                 "time": 27,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989677000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 28,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989617000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 652,
@@ -7312,11 +8677,15 @@ const threads = [
             "body": "do not assign every gold thing to my merchant please",
             "replies": [],
             "time": 25,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989797000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 26,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989737000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 654,
@@ -7333,11 +8702,15 @@ const threads = [
             "body": "new faction and you already have a main flair in your head. respect",
             "replies": [],
             "time": 23,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989917000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 24,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989857000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -7345,7 +8718,10 @@ const threads = [
     "archived": false,
     "status": "Canon summary",
     "subtitle": "The next chapter of the beta",
-    "media": "lorethree"
+    "media": "lorethree",
+    "createdAt": 1795975577000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Residuum promotion",
@@ -7379,15 +8755,21 @@ const threads = [
                 "body": "some of us didn't need shoulders to carry 500 runs",
                 "replies": [],
                 "time": 20,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990097000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 21,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990037000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 659,
@@ -7425,23 +8807,33 @@ const threads = [
                         "body": "alphabetical scaling is still scaling",
                         "replies": [],
                         "time": 15,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990397000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 16,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990337000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 17,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990277000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990157000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 664,
@@ -7458,11 +8850,15 @@ const threads = [
             "body": "Rex and Regina VFX are still WIP. Please don't add 12 particle systems to the placeholder.",
             "replies": [],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990517000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990457000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -7478,7 +8874,10 @@ const threads = [
     "galleryLabels": [
       "Regina",
       "Rex"
-    ]
+    ],
+    "createdAt": 1795975697000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Portrait reaction pack",
@@ -7512,17 +8911,23 @@ const threads = [
                 "body": "do NOT make this into an argument again",
                 "replies": [],
                 "time": 10,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 11,
             "pinned": false,
-            "image": "cut_moyin2"
+            "image": "cut_moyin2",
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
         "pinned": false,
-        "image": "cut_gremory2"
+        "image": "cut_gremory2",
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 669,
@@ -7540,12 +8945,16 @@ const threads = [
             "replies": [],
             "time": 8,
             "pinned": false,
-            "image": "cut_kallen2"
+            "image": "cut_kallen2",
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
         "pinned": false,
-        "image": "cut_noue2"
+        "image": "cut_noue2",
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 671,
@@ -7563,12 +8972,16 @@ const threads = [
             "replies": [],
             "time": 48,
             "pinned": false,
-            "image": "cut_grix2"
+            "image": "cut_grix2",
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
         "pinned": false,
-        "image": "cut_renault3"
+        "image": "cut_renault3",
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 673,
@@ -7586,12 +8999,16 @@ const threads = [
             "replies": [],
             "time": 46,
             "pinned": false,
-            "image": "cut_delia2"
+            "image": "cut_delia2",
+            "createdAt": 1795988537000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 47,
         "pinned": false,
-        "image": "cut_lua3"
+        "image": "cut_lua3",
+        "createdAt": 1795988477000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 675,
@@ -7609,12 +9026,16 @@ const threads = [
             "replies": [],
             "time": 44,
             "pinned": false,
-            "image": "cut_asteria2"
+            "image": "cut_asteria2",
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 45,
         "pinned": false,
-        "image": "cut_ipheion4"
+        "image": "cut_ipheion4",
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 677,
@@ -7631,12 +9052,16 @@ const threads = [
             "body": "this one is going straight into my folder",
             "replies": [],
             "time": 42,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 43,
         "pinned": false,
-        "image": "cut_nsochild2"
+        "image": "cut_nsochild2",
+        "createdAt": 1795988717000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -7644,7 +9069,10 @@ const threads = [
     "archived": false,
     "status": "Fan content",
     "subtitle": "The next chapter of the beta",
-    "media": "shipinvoice"
+    "media": "shipinvoice",
+    "createdAt": 1795975817000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Adult ship megathread",
@@ -7664,7 +9092,9 @@ const threads = [
         "body": "Adult characters only for romance discussion. No explicit content. No attacking real people over fictional ships.",
         "replies": [],
         "time": 41,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795988837000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 680,
@@ -7688,11 +9118,15 @@ const threads = [
                 "body": "he can pay in installments",
                 "replies": [],
                 "time": 38,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989017000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 39,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988957000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 683,
@@ -7702,12 +9136,16 @@ const threads = [
             "body": "I would read a 40k slowburn of two men refusing to acknowledge the candlelit dinner is a date.",
             "replies": [],
             "time": 37,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989077000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 40,
         "pinned": false,
-        "image": "shipinvoice"
+        "image": "shipinvoice",
+        "createdAt": 1795988897000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 684,
@@ -7738,19 +9176,27 @@ const threads = [
                     "body": "please leave the spreadsheet out of the bedroom",
                     "replies": [],
                     "time": 33,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989317000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 34,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989257000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 35,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989197000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 36,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 688,
@@ -7767,12 +9213,16 @@ const threads = [
             "body": "the ship name is definitely a work in progress",
             "replies": [],
             "time": 31,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989437000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 32,
         "pinned": false,
-        "image": "cut_atena3"
+        "image": "cut_atena3",
+        "createdAt": 1795989377000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 690,
@@ -7789,11 +9239,15 @@ const threads = [
             "body": "this is an accounting horror story actually",
             "replies": [],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 30,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989497000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -7811,7 +9265,10 @@ const threads = [
       "Ashveil comic",
       "Grix/Rien fanart",
       "Field trip comic"
-    ]
+    ],
+    "createdAt": 1795975937000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Adult thirst and fanfic",
@@ -7845,16 +9302,22 @@ const threads = [
                 "body": "we are forming an alliance",
                 "replies": [],
                 "time": 26,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989737000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 27,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989677000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 28,
         "pinned": false,
-        "image": "cut_aiax3"
+        "image": "cut_aiax3",
+        "createdAt": 1795989617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 695,
@@ -7871,12 +9334,16 @@ const threads = [
             "body": "this is the one occasion where I recommend closing the combat menu",
             "replies": [],
             "time": 24,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989857000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 25,
         "pinned": false,
-        "image": "cut_vega3"
+        "image": "cut_vega3",
+        "createdAt": 1795989797000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 697,
@@ -7893,12 +9360,16 @@ const threads = [
             "body": "fic prompt: fake dating at a trade gala. One of them is too good at pretending and now everybody is in trouble.",
             "replies": [],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989977000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 23,
         "pinned": false,
-        "image": "cut_malcoda1"
+        "image": "cut_malcoda1",
+        "createdAt": 1795989917000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 699,
@@ -7915,12 +9386,16 @@ const threads = [
             "body": "She would absolutely spend a date fixing her makeup and then complain that the other person took too long to get ready.",
             "replies": [],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
         "pinned": false,
-        "image": "cut_atena2"
+        "image": "cut_atena2",
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -7938,7 +9413,10 @@ const threads = [
       "Aiax costume concept",
       "Serre costume concept",
       "Ipheion costume concept"
-    ]
+    ],
+    "createdAt": 1795976057000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Uncle leak follow-up",
@@ -7958,7 +9436,9 @@ const threads = [
         "body": "All overseas sources here are fictional roleplay. Original and corrected translations are included. Heavy STC.",
         "replies": [],
         "time": 19,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990157000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 702,
@@ -7982,15 +9462,21 @@ const threads = [
                 "body": "bro's headcanon just got nerfed in translation. T5 before kit release",
                 "replies": [],
                 "time": 16,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990337000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 17,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990277000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 705,
@@ -8014,15 +9500,21 @@ const threads = [
                 "body": "incredible. you are preordering a theory",
                 "replies": [],
                 "time": 13,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990517000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990457000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990397000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 708,
@@ -8046,15 +9538,21 @@ const threads = [
                 "body": "fear the restaurant industry old man",
                 "replies": [],
                 "time": 10,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 11,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 711,
@@ -8078,15 +9576,21 @@ const threads = [
                 "body": "i am simply ahead of the market",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
@@ -8104,7 +9608,10 @@ const threads = [
       "Excision concept",
       "Chameleon concept",
       "Chef concept"
-    ]
+    ],
+    "createdAt": 1795976177000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Beta bugwatch",
@@ -8131,11 +9638,15 @@ const threads = [
             "body": "leave her sparkles alone until the visual pass",
             "replies": [],
             "time": 47,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988477000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 48,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988417000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 716,
@@ -8152,11 +9663,15 @@ const threads = [
             "body": "Automated expiry and pending hit tests are encouraging; browser coverage isn't exhaustive.",
             "replies": [],
             "time": 45,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988597000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 46,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 718,
@@ -8180,22 +9695,31 @@ const threads = [
                 "body": "separate a bad rotation from a kit defect. one day we will have that discussion without slander.",
                 "replies": [],
                 "time": 42,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988777000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 43,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988717000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 44,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988657000,
+        "timestampSource": "reconstructed"
       }
     ],
     "edit": "",
     "age": 250,
     "archived": false,
     "status": "Beta review",
-    "subtitle": "The next chapter of the beta"
+    "subtitle": "The next chapter of the beta",
+    "createdAt": 1795976297000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "The husbandos vs waifus fanservice thread has been contained here. For",
@@ -8215,7 +9739,9 @@ const threads = [
         "body": "The mod team has moved the six hundred separate Vega shoulder posts here. Please stop filing bug reports about his shirt.",
         "replies": [],
         "time": 7,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 722,
@@ -8246,21 +9772,29 @@ const threads = [
                     "body": "the most balanced thing in 0.2.2 is everybody being down catastrophic",
                     "replies": [],
                     "time": 11,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990817000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 10,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990817000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 9,
             "pinned": false,
-            "image": "cut_gremory2"
+            "image": "cut_gremory2",
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
         "pinned": false,
-        "image": "cut_vega2"
+        "image": "cut_vega2",
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 726,
@@ -8284,16 +9818,22 @@ const threads = [
                 "body": "you understand me",
                 "replies": [],
                 "time": 1,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991237000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
         "pinned": false,
-        "image": "cut_malcoda1"
+        "image": "cut_malcoda1",
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 729,
@@ -8317,17 +9857,23 @@ const threads = [
                 "body": "the actual bisexual tax is having one slot and two faves",
                 "replies": [],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 3,
             "pinned": false,
-            "image": "cut_atena2"
+            "image": "cut_atena2",
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
         "pinned": false,
-        "image": "cut_aiax2"
+        "image": "cut_aiax2",
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 732,
@@ -8344,12 +9890,16 @@ const threads = [
             "body": "the elf is giving ice queen. the kit is giving unpaid internship",
             "replies": [],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
         "pinned": false,
-        "image": "cut_delia2"
+        "image": "cut_delia2",
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 734,
@@ -8366,12 +9916,16 @@ const threads = [
             "body": "welcome. we have refreshments and zero lightning teammates",
             "replies": [],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
         "pinned": false,
-        "image": "cut_ipheion2"
+        "image": "cut_ipheion2",
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 736,
@@ -8388,19 +9942,26 @@ const threads = [
             "body": "bro has the only immunity the database doesn't list",
             "replies": [],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
         "pinned": false,
-        "image": "cut_planos1"
+        "image": "cut_planos1",
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 247,
     "archived": false,
     "topic": "Thirstposting",
     "status": "Community discussion",
-    "media": "cut_vega3"
+    "media": "cut_vega3",
+    "createdAt": 1795976477000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Can we stop calling every attractive woman goonbait while calling ever",
@@ -8420,7 +9981,9 @@ const threads = [
         "body": "Removed several replies attacking real people. Argue about the fictional designs.",
         "replies": [],
         "time": 12,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 739,
@@ -8452,20 +10015,28 @@ const threads = [
                     "replies": [],
                     "time": 3,
                     "pinned": false,
-                    "image": "cut_grix2"
+                    "image": "cut_grix2",
+                    "createdAt": 1795991177000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 2,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990517000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
         "pinned": false,
-        "image": "cut_serre2"
+        "image": "cut_serre2",
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 743,
@@ -8489,15 +10060,21 @@ const threads = [
                 "body": "yes. bankrupt with equality.",
                 "replies": [],
                 "time": 6,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 746,
@@ -8514,12 +10091,16 @@ const threads = [
             "body": "i ask. i also appreciate the chest symbol. multitasking.",
             "replies": [],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
         "pinned": false,
-        "image": "cut_vindell3"
+        "image": "cut_vindell3",
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 748,
@@ -8536,18 +10117,25 @@ const threads = [
             "body": "please do not ask me to normalize thirst per AV",
             "replies": [],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 248,
     "archived": false,
     "topic": "Thirstposting",
     "status": "Community discussion",
-    "media": "cut_gremory2"
+    "media": "cut_gremory2",
+    "createdAt": 1795976417000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Shipping megathread: your crackship is valid, your fake canon citation",
@@ -8567,7 +10155,9 @@ const threads = [
         "body": "Stop reporting opposing ships as misinformation. Headcanons are marked as headcanons.",
         "replies": [],
         "time": 12,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 751,
@@ -8591,15 +10181,21 @@ const threads = [
                 "body": "the food is still good. you are missing the entire point of the dinner",
                 "replies": [],
                 "time": 15,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990517000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990517000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 754,
@@ -8616,11 +10212,15 @@ const threads = [
             "body": "the fanfic where they spend the whole date arguing about cartography would go hard",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 756,
@@ -8651,19 +10251,27 @@ const threads = [
                     "body": "SLOW BURN. I hate you.",
                     "replies": [],
                     "time": 8,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990997000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990997000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 760,
@@ -8687,15 +10295,21 @@ const threads = [
                 "body": "Renault/financial ruin is canon",
                 "replies": [],
                 "time": 11,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990757000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 763,
@@ -8719,15 +10333,21 @@ const threads = [
                 "body": "Astarte has already counterattacked the sink.",
                 "replies": [],
                 "time": 14,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990577000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 766,
@@ -8744,18 +10364,25 @@ const threads = [
             "body": "my ship is Malcoda and compound interest. respect my rarepair",
             "replies": [],
             "time": 3,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990397000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 249,
     "archived": false,
     "topic": "Shipping",
     "status": "Community discussion",
-    "media": "cut_atena3"
+    "media": "cut_atena3",
+    "createdAt": 1795976357000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "World Canon v2.1 made Excision more interesting. Please stop reducing ",
@@ -8775,7 +10402,9 @@ const threads = [
         "body": "Spoilers for World Canon v2.1. Distinguish documents from headcanon.",
         "replies": [],
         "time": 5,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 769,
@@ -8799,15 +10428,21 @@ const threads = [
                 "body": "can you be normal for one lore thread",
                 "replies": [],
                 "time": 8,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 772,
@@ -8824,11 +10459,15 @@ const threads = [
             "body": "yes. their quote states a belief, not proof the policy works.",
             "replies": [],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 774,
@@ -8845,11 +10484,15 @@ const threads = [
             "body": "Residuum is literally the reason I want an enemy story encounter. benchmark buttons are not enough.",
             "replies": [],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 776,
@@ -8859,13 +10502,18 @@ const threads = [
         "body": "I also want Nightshade and Eclipse to feel like different societies within a shared region. a lore map isn't enough if every quest is interchangeable.",
         "replies": [],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 250,
     "archived": false,
     "topic": "Lore",
-    "status": "Community discussion"
+    "status": "Community discussion",
+    "createdAt": 1795976297000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Arachnid concept art",
@@ -8885,7 +10533,9 @@ const threads = [
         "body": "HEAVY STC. Do not turn concept labels into confirmed character names. Please use spoiler tags outside the leaks community.",
         "replies": [],
         "time": 44,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795988657000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 778,
@@ -8916,19 +10566,27 @@ const threads = [
                     "body": "I will gladly let him collect yours.",
                     "replies": [],
                     "time": 40,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988897000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 41,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988837000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 42,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 43,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988717000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 782,
@@ -8952,15 +10610,21 @@ const threads = [
                 "body": "she has a whole golden web behind her head. let me have this.",
                 "replies": [],
                 "time": 37,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989077000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 39,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988957000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 785,
@@ -8984,15 +10648,21 @@ const threads = [
                 "body": "no gameplay yet and the statements merchants are doing overtime. potential spider man.",
                 "replies": [],
                 "time": 34,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989257000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 35,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989197000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 36,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 788,
@@ -9016,15 +10686,21 @@ const threads = [
                 "body": "Reminder that these are candidate origins and Principles, not confirmed kits. A design in Nightshade or Ouranoyantra can still be stationed in Nkabom.",
                 "replies": [],
                 "time": 31,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989437000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989377000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 33,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989317000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 791,
@@ -9048,15 +10724,21 @@ const threads = [
                 "body": "I have already saved imaginary currency for every single one of these imaginary variants.",
                 "replies": [],
                 "time": 28,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989617000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 30,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 794,
@@ -9073,7 +10755,9 @@ const threads = [
             "body": "The visual concept of feeling every thread breaking is stronger than the usual villain who just enjoys being evil.",
             "replies": [],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989737000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 796,
@@ -9090,15 +10774,21 @@ const threads = [
                 "body": "morality is temporary. aura is forever.",
                 "replies": [],
                 "time": 24,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 25,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989797000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 27,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989677000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 157,
@@ -9115,7 +10805,10 @@ const threads = [
       "Artwork 1 of 3",
       "Artwork 2 of 3",
       "Artwork 3 of 3"
-    ]
+    ],
+    "createdAt": 1795981877000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Chameleon concept art",
@@ -9135,7 +10828,9 @@ const threads = [
         "body": "No release window, confirmed name or combat role. Please stop reporting the candidate art as a confirmed banner.",
         "replies": [],
         "time": 23,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795989917000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 799,
@@ -9166,19 +10861,27 @@ const threads = [
                     "body": "I hate you so fucking much.",
                     "replies": [],
                     "time": 19,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990157000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 20,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990097000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 21,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990037000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 803,
@@ -9202,15 +10905,21 @@ const threads = [
                 "body": "Her smile is exactly why I would lose my entire account to a fake relic merchant.",
                 "replies": [],
                 "time": 16,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990337000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 17,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990277000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 806,
@@ -9234,15 +10943,21 @@ const threads = [
                 "body": "The renderer has entered the chat.",
                 "replies": [],
                 "time": 13,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990517000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990457000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990397000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 809,
@@ -9266,15 +10981,21 @@ const threads = [
                 "body": "this subreddit has officially started glazing the unreleased fraud for having anxiety",
                 "replies": [],
                 "time": 10,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 11,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 812,
@@ -9298,15 +11019,21 @@ const threads = [
                 "body": "Invisibility is a concept. There is no confirmed swap mechanic.",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 815,
@@ -9323,11 +11050,15 @@ const threads = [
             "body": "the whole point is that they're annoying. you have been successfully scammed into engaging with the character.",
             "replies": [],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 817,
@@ -9344,11 +11075,15 @@ const threads = [
             "body": "That's a reasonable story question. It doesn't establish a connection to a particular playable yet.",
             "replies": [],
             "time": 3,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991057000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 159,
@@ -9365,7 +11100,10 @@ const threads = [
       "Artwork 1 of 3",
       "Artwork 2 of 3",
       "Artwork 3 of 3"
-    ]
+    ],
+    "createdAt": 1795981757000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Gourmet concept art",
@@ -9385,7 +11123,9 @@ const threads = [
         "body": "Four alternatives for one prospective character. Please stop telling people we have four new chefs.",
         "replies": [],
         "time": 2,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 820,
@@ -9409,15 +11149,21 @@ const threads = [
                 "body": "you'll get free soup in exchange. economy solved.",
                 "replies": [],
                 "time": 43,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988717000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 45,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 823,
@@ -9441,15 +11187,21 @@ const threads = [
                 "body": "you are the debt",
                 "replies": [],
                 "time": 40,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988897000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 41,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988837000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 42,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 826,
@@ -9473,15 +11225,21 @@ const threads = [
                 "body": "Renault taking bets on who runs faster.",
                 "replies": [],
                 "time": 37,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989077000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 39,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988957000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 829,
@@ -9498,11 +11256,15 @@ const threads = [
             "body": "The four expressions sell the character more than some of our finished splash art. I hope they keep that energy.",
             "replies": [],
             "time": 35,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989197000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 36,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 831,
@@ -9533,19 +11295,27 @@ const threads = [
                     "body": "CAN YOU LEAVE HIM OUT OF ONE THREAD",
                     "replies": [],
                     "time": 31,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989437000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 32,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989377000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 33,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989317000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 34,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 835,
@@ -9562,11 +11332,15 @@ const threads = [
             "body": "No exploration feature confirmed, but that sounds like a fun side quest.",
             "replies": [],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 30,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989497000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 161,
@@ -9579,7 +11353,10 @@ const threads = [
     ],
     "galleryLabels": [
       "Artwork 1 of 1"
-    ]
+    ],
+    "createdAt": 1795981637000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Serafina designs",
@@ -9613,15 +11390,21 @@ const threads = [
                 "body": "I would like to inspect the accounting before entering the arena.",
                 "replies": [],
                 "time": 26,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989737000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 27,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989677000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 28,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 840,
@@ -9638,11 +11421,15 @@ const threads = [
             "body": "Exactly. The broad seated silhouette is distinct from the Pontiff.",
             "replies": [],
             "time": 24,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989857000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989797000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 842,
@@ -9659,11 +11446,15 @@ const threads = [
             "body": "please leave my AP alone for ONE fight.",
             "replies": [],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989977000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989917000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 844,
@@ -9673,7 +11464,9 @@ const threads = [
         "body": "I'd like the final phase to convey actual movement from the seated pose. It would make the encounter feel like an escalation rather than a health refill.",
         "replies": [],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 163,
@@ -9686,7 +11479,10 @@ const threads = [
     ],
     "galleryLabels": [
       "Artwork 1 of 1"
-    ]
+    ],
+    "createdAt": 1795981517000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Dictum bosses",
@@ -9713,11 +11509,15 @@ const threads = [
             "body": "The long lines make her look like a verdict given a body.",
             "replies": [],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990157000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990097000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 847,
@@ -9734,11 +11534,15 @@ const threads = [
             "body": "I count approximately one expensive draw call per halo. Optimistic estimate.",
             "replies": [],
             "time": 17,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990277000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 849,
@@ -9755,11 +11559,15 @@ const threads = [
             "body": "Concept sheets do not establish institutional rank beyond the names and known setting.",
             "replies": [],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990397000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990337000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 851,
@@ -9769,7 +11577,9 @@ const threads = [
         "body": "Ilaria has a whole trial mechanic in her silhouette. meanwhile Genesis still discovering basic attacks.",
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990457000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 165,
@@ -9784,7 +11594,10 @@ const threads = [
     "galleryLabels": [
       "Artwork 1 of 2",
       "Artwork 2 of 2"
-    ]
+    ],
+    "createdAt": 1795981397000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Canghai NPCs",
@@ -9818,15 +11631,21 @@ const threads = [
                 "body": "There is room for exactly one invoice king.",
                 "replies": [],
                 "time": 11,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990637000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 855,
@@ -9843,11 +11662,15 @@ const threads = [
             "body": "The auction being longer is a good decision. Let us see how the characters think before the relic starts doing supernatural things.",
             "replies": [],
             "time": 9,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 857,
@@ -9864,11 +11687,15 @@ const threads = [
             "body": "I'm boarding his flagship. Different vessel.",
             "replies": [],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 859,
@@ -9878,7 +11705,9 @@ const threads = [
         "body": "Please stop calling this a playable leak. We have a turnaround. NPCs can have turnarounds.",
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 167,
@@ -9897,7 +11726,10 @@ const threads = [
       "Artwork 2 of 4",
       "Artwork 3 of 4",
       "Artwork 4 of 4"
-    ]
+    ],
+    "createdAt": 1795981277000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Lua supporting cast",
@@ -9931,15 +11763,21 @@ const threads = [
                 "body": "We are striking during your next solo benchmark.",
                 "replies": [],
                 "time": 3,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 863,
@@ -9949,7 +11787,9 @@ const threads = [
         "body": "Briar's little ribbons and color choices are so good. She's visually distinct from Lua instead of looking like a recolor of her employer.",
         "replies": [],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 864,
@@ -9966,11 +11806,15 @@ const threads = [
             "body": "Professional fraud vs recreational fraud. Put them in a room.",
             "replies": [],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 45,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 866,
@@ -9987,11 +11831,15 @@ const threads = [
             "body": "The story outline exists. The release date and implementation are unconfirmed.",
             "replies": [],
             "time": 42,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 43,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988717000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 169,
@@ -10012,7 +11860,10 @@ const threads = [
       "Artwork 3 of 5",
       "Artwork 4 of 5",
       "Artwork 5 of 5"
-    ]
+    ],
+    "createdAt": 1795981157000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Homunculus art archive",
@@ -10046,15 +11897,21 @@ const threads = [
                 "body": "I want the membranes to actually move in the finished attack animation.",
                 "replies": [],
                 "time": 39,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988957000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 40,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988897000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 41,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988837000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 871,
@@ -10078,15 +11935,21 @@ const threads = [
                 "body": "you keep a vigil for that square in every thread and I respect it.",
                 "replies": [],
                 "time": 36,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989137000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 37,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989077000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 874,
@@ -10096,7 +11959,9 @@ const threads = [
         "body": "Their faces are pretty but unsettling. More artificial lifeforms with recognizable anatomy please.",
         "replies": [],
         "time": 35,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989197000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 875,
@@ -10106,7 +11971,9 @@ const threads = [
         "body": "These are enemy portraits. No playable announcement.",
         "replies": [],
         "time": 34,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 171,
@@ -10125,7 +11992,10 @@ const threads = [
       "Artwork 2 of 4",
       "Artwork 3 of 4",
       "Artwork 4 of 4"
-    ]
+    ],
+    "createdAt": 1795981037000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Halloween costume index",
@@ -10145,7 +12015,9 @@ const threads = [
         "body": "Costume concepts only. Keep adult thirst discussion in the designated fandom threads. No sexual comments about child characters.",
         "replies": [],
         "time": 33,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795989317000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 877,
@@ -10169,15 +12041,21 @@ const threads = [
                 "body": "finally a skin thread where nobody is asking me to calculate ultimate uptime",
                 "replies": [],
                 "time": 30,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989497000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 31,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989437000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 32,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989377000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 880,
@@ -10201,15 +12079,21 @@ const threads = [
                 "body": "YOU ARE NOT INVITED TO HALLOWEEN.",
                 "replies": [],
                 "time": 27,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989677000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 28,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989617000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 883,
@@ -10233,15 +12117,21 @@ const threads = [
                 "body": "your goat is dressed like he lost a bet",
                 "replies": [],
                 "time": 24,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 25,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989797000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 26,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989737000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 886,
@@ -10258,11 +12148,15 @@ const threads = [
             "body": "Tulia in a tiny hat. This is an urgent development request.",
             "replies": [],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989977000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989917000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 888,
@@ -10279,11 +12173,15 @@ const threads = [
             "body": "He has spent all year protecting you people. Let him dress up once.",
             "replies": [],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 890,
@@ -10300,11 +12198,15 @@ const threads = [
             "body": "The glasses survive every outfit. good.",
             "replies": [],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990157000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 892,
@@ -10321,11 +12223,15 @@ const threads = [
             "body": "None of these are confirmed cosmetic implementations yet.",
             "replies": [],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990337000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990277000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 894,
@@ -10342,11 +12248,15 @@ const threads = [
             "body": "I'm taking the farmer Vindell design and leaving this thread. Behave.",
             "replies": [],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990457000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990397000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 896,
@@ -10370,15 +12280,21 @@ const threads = [
                 "body": "your main is in debt to the costume department too.",
                 "replies": [],
                 "time": 11,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990637000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 173,
@@ -10471,7 +12387,10 @@ const threads = [
       "Artwork 39 of 41",
       "Artwork 40 of 41",
       "Artwork 41 of 41"
-    ]
+    ],
+    "createdAt": 1795980917000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Halloween Aiax Planos",
@@ -10505,15 +12424,21 @@ const threads = [
                 "body": "Aiax is the one who has to check the mirror for both of them.",
                 "replies": [],
                 "time": 8,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990817000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 9,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 902,
@@ -10530,11 +12455,15 @@ const threads = [
             "body": "The internal swap skin debate is going to become an actual specification document.",
             "replies": [],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 904,
@@ -10551,11 +12480,15 @@ const threads = [
             "body": "they'll still do zero swaps in the benchmark. the matching outfits won't save them.",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 175,
@@ -10572,7 +12505,10 @@ const threads = [
       "Artwork 1 of 3",
       "Artwork 2 of 3",
       "Artwork 3 of 3"
-    ]
+    ],
+    "createdAt": 1795980797000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Grix and Gremory Halloween",
@@ -10606,15 +12542,21 @@ const threads = [
                 "body": "there's a reason nobody lets the alchemist near a needle",
                 "replies": [],
                 "time": 45,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 909,
@@ -10638,15 +12580,21 @@ const threads = [
                 "body": "stay mad.",
                 "replies": [],
                 "time": 42,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988777000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 43,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988717000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 44,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988657000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 912,
@@ -10663,11 +12611,15 @@ const threads = [
             "body": "Thank you. Same for the costume sheets.",
             "replies": [],
             "time": 40,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988897000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 41,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988837000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 177,
@@ -10686,7 +12638,10 @@ const threads = [
       "Artwork 2 of 4",
       "Artwork 3 of 4",
       "Artwork 4 of 4"
-    ]
+    ],
+    "createdAt": 1795980677000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Vega Vindell comics",
@@ -10727,19 +12682,27 @@ const threads = [
                     "body": "Vindell has aggro on the wrong target. runtime issue.",
                     "replies": [],
                     "time": 36,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989137000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 37,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989077000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 39,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988957000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 918,
@@ -10763,15 +12726,21 @@ const threads = [
                 "body": "I know. I'm not asking the lore bible to sign my marriage certificate.",
                 "replies": [],
                 "time": 33,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989317000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 34,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989257000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 35,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989197000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 921,
@@ -10795,15 +12764,21 @@ const threads = [
                 "body": "The chef can cater. Assuming the chef survives the hunt.",
                 "replies": [],
                 "time": 30,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989497000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 31,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989437000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 32,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989377000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 924,
@@ -10827,15 +12802,21 @@ const threads = [
                 "body": "no further questions.",
                 "replies": [],
                 "time": 27,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989677000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 28,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989617000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 179,
@@ -10852,7 +12833,10 @@ const threads = [
       "Artwork 1 of 3",
       "Artwork 2 of 3",
       "Artwork 3 of 3"
-    ]
+    ],
+    "createdAt": 1795980557000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Lab field trip",
@@ -10893,19 +12877,27 @@ const threads = [
                     "body": "that is exactly how a lab safety violation begins",
                     "replies": [],
                     "time": 23,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989917000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 24,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 25,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989797000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 26,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989737000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 931,
@@ -10929,15 +12921,21 @@ const threads = [
                 "body": "Can we get more quiet scenes with her outside the prophecy stuff? Please.",
                 "replies": [],
                 "time": 20,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990097000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 21,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990037000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989977000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 934,
@@ -10975,15 +12973,21 @@ const threads = [
                         "body": "Poly headcanon fine. Don't treat the whole lab team as canonically dating.",
                         "replies": [],
                         "time": 15,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990397000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 16,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990337000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 17,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990277000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 939,
@@ -10993,15 +12997,21 @@ const threads = [
                 "body": "The strongest ship is Gremory x a valid experimental protocol. It may be doomed.",
                 "replies": [],
                 "time": 14,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990457000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990157000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 940,
@@ -11018,11 +13028,15 @@ const threads = [
             "body": "The way the atmosphere shifts from teasing to calm is why I like the page so much.",
             "replies": [],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 181,
@@ -11045,7 +13059,10 @@ const threads = [
       "Artwork 4 of 6",
       "Artwork 5 of 6",
       "Artwork 6 of 6"
-    ]
+    ],
+    "createdAt": 1795980437000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Rien Grix fanart",
@@ -11079,15 +13096,21 @@ const threads = [
                 "body": "our fandom finally agrees on something",
                 "replies": [],
                 "time": 9,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990757000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990697000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 945,
@@ -11111,15 +13134,21 @@ const threads = [
                 "body": "There is no official romantic confirmation. But as fan art, both are valid.",
                 "replies": [],
                 "time": 6,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 948,
@@ -11136,11 +13165,15 @@ const threads = [
             "body": "your future scammer is coming. have patience.",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 183,
@@ -11153,7 +13186,10 @@ const threads = [
     ],
     "galleryLabels": [
       "Artwork 1 of 1"
-    ]
+    ],
+    "createdAt": 1795980317000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Gym comic variants",
@@ -11194,7 +13230,9 @@ const threads = [
                     "body": "slander. my goat has a workout plan.",
                     "replies": [],
                     "time": 44,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991177000,
+                    "timestampSource": "reconstructed"
                   },
                   {
                     "id": 954,
@@ -11204,19 +13242,27 @@ const threads = [
                     "body": "he has a collar and a protein shake.",
                     "replies": [],
                     "time": 43,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991177000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 45,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 955,
@@ -11240,15 +13286,21 @@ const threads = [
                 "body": "My account has both in one slot. I have already achieved peace.",
                 "replies": [],
                 "time": 40,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988897000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 41,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988837000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 42,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 958,
@@ -11265,11 +13317,15 @@ const threads = [
             "body": "I am off duty.",
             "replies": [],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 39,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988957000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 960,
@@ -11279,7 +13335,9 @@ const threads = [
         "body": "Grix agenda: best lifting DPAV. Vega agenda: high risk low gym HP. Aiax agenda: double occupancy discount.",
         "replies": [],
         "time": 37,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989077000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 185,
@@ -11298,7 +13356,10 @@ const threads = [
       "Artwork 2 of 4",
       "Artwork 3 of 4",
       "Artwork 4 of 4"
-    ]
+    ],
+    "createdAt": 1795980197000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Vega dairy gag",
@@ -11339,19 +13400,27 @@ const threads = [
                     "body": "he is making an honest living. your main is a professional hater.",
                     "replies": [],
                     "time": 33,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989317000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 34,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989257000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 35,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989197000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 36,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 965,
@@ -11368,11 +13437,15 @@ const threads = [
             "body": "That is exactly the kind of over-the-top seasonal design I want. Don't put it in his serious story cutscene though.",
             "replies": [],
             "time": 31,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989437000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 32,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989377000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 967,
@@ -11389,11 +13462,15 @@ const threads = [
             "body": "the chef has entered the supply chain.",
             "replies": [],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 30,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 969,
@@ -11403,7 +13480,9 @@ const threads = [
         "body": "The Dictum is not prepared to respond to this spiritually.",
         "replies": [],
         "time": 28,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989617000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 187,
@@ -11426,7 +13505,10 @@ const threads = [
       "Artwork 4 of 6",
       "Artwork 5 of 6",
       "Artwork 6 of 6"
-    ]
+    ],
+    "createdAt": 1795980077000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Malcoda character spotlight art",
@@ -11460,15 +13542,21 @@ const threads = [
                 "body": "your signature looks expensive. put it on my support.",
                 "replies": [],
                 "time": 25,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989797000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 27,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989677000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 973,
@@ -11485,11 +13573,15 @@ const threads = [
             "body": "The page's narrative art is not evidence that the printed stats are current.",
             "replies": [],
             "time": 23,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989917000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 24,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989857000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 975,
@@ -11499,7 +13591,9 @@ const threads = [
         "body": "T0 artist. T3 personal damage. T0 wallet.",
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989977000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 189,
@@ -11518,7 +13612,10 @@ const threads = [
       "Artwork 2 of 4",
       "Artwork 3 of 4",
       "Artwork 4 of 4"
-    ]
+    ],
+    "createdAt": 1795979957000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Adult Lua and Nsoromma visual concepts",
@@ -11545,11 +13642,15 @@ const threads = [
             "body": "The staff will still have to do the paperwork in every timeline.",
             "replies": [],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 978,
@@ -11573,15 +13674,21 @@ const threads = [
                 "body": "You have made the same joke for three patches. Seek a hobby.",
                 "replies": [],
                 "time": 17,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990277000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990157000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 981,
@@ -11598,11 +13705,15 @@ const threads = [
             "body": "And no one has confirmed a new alternate character kit.",
             "replies": [],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990397000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990337000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 191,
@@ -11621,7 +13732,10 @@ const threads = [
       "Artwork 2 of 4",
       "Artwork 3 of 4",
       "Artwork 4 of 4"
-    ]
+    ],
+    "createdAt": 1795979837000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Gremory art replacements",
@@ -11655,15 +13769,21 @@ const threads = [
                 "body": "I see that smile in my nightmares.",
                 "replies": [],
                 "time": 12,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990577000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990517000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990457000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 986,
@@ -11680,11 +13800,15 @@ const threads = [
             "body": "the high resolution propaganda begins.",
             "replies": [],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990697000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 193,
@@ -11699,7 +13823,10 @@ const threads = [
     "galleryLabels": [
       "Artwork 1 of 2",
       "Artwork 2 of 2"
-    ]
+    ],
+    "createdAt": 1795979717000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Costume discourse",
@@ -11719,7 +13846,9 @@ const threads = [
         "body": "Keep comments about adult characters. No explicit sexual content, no personal harassment and no sexual comments about younger characters. Alternate costumes are not canon by default.",
         "replies": [],
         "time": 9,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 989,
@@ -11743,15 +13872,21 @@ const threads = [
                 "body": "I chose both. The game literally gave me an option labeled BOTH.",
                 "replies": [],
                 "time": 6,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 992,
@@ -11782,19 +13917,27 @@ const threads = [
                     "body": "That's fair if we apply the same standards to the men.",
                     "replies": [],
                     "time": 2,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991177000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 3,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 996,
@@ -11811,11 +13954,15 @@ const threads = [
             "body": "the scholarly man fanbase is no longer an endangered species.",
             "replies": [],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 45,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 998,
@@ -11832,11 +13979,15 @@ const threads = [
             "body": "your multitudes are T0 in spending imaginary currency.",
             "replies": [],
             "time": 42,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 43,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988717000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 195,
@@ -11857,7 +14008,10 @@ const threads = [
       "Artwork 3 of 5",
       "Artwork 4 of 5",
       "Artwork 5 of 5"
-    ]
+    ],
+    "createdAt": 1795979597000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Planos modern AU",
@@ -11891,11 +14045,15 @@ const threads = [
                 "body": "bro's laptop is better optimized than his infinite target rotation",
                 "replies": [],
                 "time": 39,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988957000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 40,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988897000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 1003,
@@ -11905,11 +14063,15 @@ const threads = [
             "body": "He may actually be doing accessibility testing. I approve.",
             "replies": [],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 41,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988837000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1004,
@@ -11919,7 +14081,9 @@ const threads = [
         "body": "His color palette is so consistent even in different outfits. That's the part I like.",
         "replies": [],
         "time": 37,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989077000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 197,
@@ -11934,7 +14098,10 @@ const threads = [
     "galleryLabels": [
       "Artwork 1 of 2",
       "Artwork 2 of 2"
-    ]
+    ],
+    "createdAt": 1795979477000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Equilibrium review leak",
@@ -11958,7 +14125,9 @@ const threads = [
         "body": "STC means subject to change. This is the review checkpoint, not the later patch. Stop editing the live wiki.",
         "replies": [],
         "time": 37,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795989077000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1006,
@@ -11996,24 +14165,34 @@ const threads = [
                         "body": "don't push it",
                         "replies": [],
                         "time": 42,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795989017000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 41,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989017000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 40,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989017000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 39,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
         "pinned": false,
-        "image": "eq_elation"
+        "image": "eq_elation",
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1011,
@@ -12044,20 +14223,28 @@ const threads = [
                     "body": "let me have MY FUCKING MOMENT",
                     "replies": [],
                     "time": 46,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988717000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 45,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988717000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988717000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 43,
         "pinned": false,
-        "image": "eq_rien"
+        "image": "eq_rien",
+        "createdAt": 1795988717000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1015,
@@ -12088,20 +14275,28 @@ const threads = [
                     "body": "your loan was denied in the last four threads",
                     "replies": [],
                     "time": 50,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988477000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 49,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988477000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 48,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988477000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 47,
         "pinned": false,
-        "image": "eq_hanae"
+        "image": "eq_hanae",
+        "createdAt": 1795988477000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1019,
@@ -12118,11 +14313,15 @@ const threads = [
             "body": "union preparing a formal complaint against the translators",
             "replies": [],
             "time": 52,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 51,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988237000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1021,
@@ -12146,15 +14345,21 @@ const threads = [
                 "body": "this is my hobby",
                 "replies": [],
                 "time": 55,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 54,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 53,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1024,
@@ -12178,15 +14383,21 @@ const threads = [
                 "body": "I WAS IN THAT PARTY. I WOULD LIKE TO KNOW WHY I NEVER GOT TO SPEAK.",
                 "replies": [],
                 "time": 1,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991237000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 57,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 56,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795987937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1027,
@@ -12196,10 +14407,15 @@ const threads = [
         "body": "Abacus posts one screenshot and all seven subreddits become a stock exchange.",
         "replies": [],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_elation"
+    "media": "eq_elation",
+    "createdAt": 1795986677000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Equilibrium meta report",
@@ -12223,7 +14439,9 @@ const threads = [
         "body": "No new implementation results here. Historical and experimental results must be labeled.",
         "replies": [],
         "time": 3,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1029,
@@ -12247,15 +14465,21 @@ const threads = [
                 "body": "the bus is a very good allegory",
                 "replies": [],
                 "time": 6,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1032,
@@ -12279,16 +14503,22 @@ const threads = [
                 "body": "I will heal the community's lack of faith with damage",
                 "replies": [],
                 "time": 9,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
         "pinned": false,
-        "image": "eq_noue"
+        "image": "eq_noue",
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1035,
@@ -12305,11 +14535,15 @@ const threads = [
             "body": "i am once again asking for my commander to be below half hp",
             "replies": [],
             "time": 11,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990697000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1037,
@@ -12333,16 +14567,22 @@ const threads = [
                 "body": "the benchmark has developed object permanence",
                 "replies": [],
                 "time": 14,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990577000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
         "pinned": false,
-        "image": "cut_astarte2"
+        "image": "cut_astarte2",
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1040,
@@ -12366,15 +14606,21 @@ const threads = [
                 "body": "I'm saying we need to test whether the passengers are required for the engine to do that.",
                 "replies": [],
                 "time": 17,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990397000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990397000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990397000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1043,
@@ -12391,14 +14637,21 @@ const threads = [
             "body": "Stability is an underappreciated feature.",
             "replies": [],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990217000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_forgotten"
+    "media": "eq_forgotten",
+    "createdAt": 1795986617000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Elation factorial civil war",
@@ -12422,7 +14675,9 @@ const threads = [
         "body": "Four-column comparisons are matched only within the stated party and seed. Synthetic four-slot fixtures are not four actual released Elation characters.",
         "replies": [],
         "time": 20,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990097000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1046,
@@ -12460,23 +14715,33 @@ const threads = [
                         "body": "math literacy has finally entered the debt collection agency",
                         "replies": [],
                         "time": 25,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990037000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 24,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990037000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 23,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990037000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990037000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1051,
@@ -12507,19 +14772,27 @@ const threads = [
                     "body": "yes and i would like them to fire more than once a calendar year",
                     "replies": [],
                     "time": 29,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989737000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 28,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989737000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 27,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989737000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 26,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989737000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1055,
@@ -12543,15 +14816,21 @@ const threads = [
                 "body": "i understand. i am protesting all three until further notice",
                 "replies": [],
                 "time": 32,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989497000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 31,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989497000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 30,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1058,
@@ -12568,11 +14847,15 @@ const threads = [
             "body": "thank you for the one normal comment in my unemployment hearing",
             "replies": [],
             "time": 34,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989317000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 33,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989317000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1060,
@@ -12596,15 +14879,21 @@ const threads = [
                 "body": "NO. absolutely not. You are manufacturing a leak in front of us.",
                 "replies": [],
                 "time": 37,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989197000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 36,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989197000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 35,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989197000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1063,
@@ -12621,11 +14910,15 @@ const threads = [
             "body": "finally someone cares about the invoice.",
             "replies": [],
             "time": 39,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1065,
@@ -12642,14 +14935,21 @@ const threads = [
             "body": "bookmark this for when impact-only gets chosen you spineless little spreadsheet gremlin.",
             "replies": [],
             "time": 41,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988897000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 40,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988897000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_elation"
+    "media": "eq_elation",
+    "createdAt": 1795986557000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Lua finale showcase",
@@ -12694,20 +14994,28 @@ const threads = [
                     "body": "you could have booked an earlier appointment",
                     "replies": [],
                     "time": 45,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988777000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 44,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988777000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 43,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 42,
         "pinned": false,
-        "image": "cut_lua4"
+        "image": "cut_lua4",
+        "createdAt": 1795988777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1071,
@@ -12724,11 +15032,15 @@ const threads = [
             "body": "my queen is still there waiting for the royalties",
             "replies": [],
             "time": 47,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988537000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 46,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1073,
@@ -12745,11 +15057,15 @@ const threads = [
             "body": "Prepared sandbox probe. Needs natural settlement verification. Not a bug finding by itself.",
             "replies": [],
             "time": 49,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988417000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 48,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988417000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1075,
@@ -12766,12 +15082,16 @@ const threads = [
             "body": "the animation team is not liable for your balance changes",
             "replies": [],
             "time": 51,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 50,
         "pinned": false,
-        "image": "cut_lua3"
+        "image": "cut_lua3",
+        "createdAt": 1795988297000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1077,
@@ -12781,10 +15101,15 @@ const threads = [
         "body": "can the devs put this amount of love into an effigy animation someday",
         "replies": [],
         "time": 52,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988177000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_lua4"
+    "media": "cut_lua4",
+    "createdAt": 1795986497000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Habari central bank",
@@ -12829,20 +15154,28 @@ const threads = [
                     "body": "that is literally the business model",
                     "replies": [],
                     "time": 56,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795988117000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 55,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 54,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 53,
         "pinned": false,
-        "image": "eq_hanae"
+        "image": "eq_hanae",
+        "createdAt": 1795988117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1082,
@@ -12866,15 +15199,21 @@ const threads = [
                 "body": "and Recall / Shared Secret still need access. do not forget our V4 again",
                 "replies": [],
                 "time": 2,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991237000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 57,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795987877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1085,
@@ -12905,19 +15244,27 @@ const threads = [
                     "body": "your entire kit is a financial literacy warning",
                     "replies": [],
                     "time": 6,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991117000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 5,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1089,
@@ -12934,11 +15281,15 @@ const threads = [
             "body": "the fish remembers me! my summon has been recognized by the state",
             "replies": [],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1091,
@@ -12955,11 +15306,15 @@ const threads = [
             "body": "go back to harassing the sun child. we have real problems",
             "replies": [],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1093,
@@ -12976,14 +15331,21 @@ const threads = [
             "body": "shield mains have been saying this since the dawn of time.",
             "replies": [],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_hanae"
+    "media": "eq_hanae",
+    "createdAt": 1795986437000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Rien affordability act",
@@ -13028,20 +15390,28 @@ const threads = [
                     "body": "you have been at T0 for 3 patches. go away",
                     "replies": [],
                     "time": 16,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990517000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 15,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990517000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990517000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
         "pinned": false,
-        "image": "eq_rien"
+        "image": "eq_rien",
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1099,
@@ -13058,11 +15428,15 @@ const threads = [
             "body": "as the other real-time input victim i support this statement",
             "replies": [],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990277000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990277000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1101,
@@ -13079,11 +15453,15 @@ const threads = [
             "body": "deal. no blind jokes for a week",
             "replies": [],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990157000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990157000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1103,
@@ -13100,11 +15478,15 @@ const threads = [
             "body": "you have 100% slander uptime and zero useful advice",
             "replies": [],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990037000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1105,
@@ -13121,14 +15503,21 @@ const threads = [
             "body": "i have printed this caveat on the funeral invitations just in case.",
             "replies": [],
             "time": 24,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989917000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989917000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_rien"
+    "media": "eq_rien",
+    "createdAt": 1795986377000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Duo transportation scandal",
@@ -13187,28 +15576,40 @@ const threads = [
                             "body": "YOU WEREN'T EVEN ON THE BENCH",
                             "replies": [],
                             "time": 30,
-                            "pinned": false
+                            "pinned": false,
+                            "createdAt": 1795989797000,
+                            "timestampSource": "reconstructed"
                           }
                         ],
                         "time": 29,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795989797000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 28,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989797000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 27,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989797000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989797000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 25,
         "pinned": false,
-        "image": "eq_duo"
+        "image": "eq_duo",
+        "createdAt": 1795989797000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1113,
@@ -13225,11 +15626,15 @@ const threads = [
             "body": "one internal switch. ONE. we had a whole stance rework and they turned it into one guy driving a bus",
             "replies": [],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989437000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 31,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989437000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1115,
@@ -13246,11 +15651,15 @@ const threads = [
             "body": "please open the books. the books are on fire",
             "replies": [],
             "time": 34,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989317000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 33,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989317000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1117,
@@ -13267,11 +15676,15 @@ const threads = [
             "body": "confession denied",
             "replies": [],
             "time": 36,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989197000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 35,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989197000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1119,
@@ -13288,14 +15701,21 @@ const threads = [
             "body": "first funny thing you've said in months.",
             "replies": [],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989077000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 37,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989077000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_duo"
+    "media": "eq_duo",
+    "createdAt": 1795986317000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Noue defensive offense",
@@ -13333,16 +15753,22 @@ const threads = [
                 "body": "we haven't tested enough. please stop treating my priest as a multi-purpose appliance",
                 "replies": [],
                 "time": 41,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988957000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 40,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988957000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 39,
         "pinned": false,
-        "image": "eq_noue"
+        "image": "eq_noue",
+        "createdAt": 1795988957000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1124,
@@ -13359,11 +15785,15 @@ const threads = [
             "body": "break DPS Kallen prayer circle. stop using my solo 40k from 0.2.2 as my obituary",
             "replies": [],
             "time": 43,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988777000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 42,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1126,
@@ -13380,11 +15810,15 @@ const threads = [
             "body": "fine. I will do my paperwork.",
             "replies": [],
             "time": 45,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988657000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 44,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988657000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1128,
@@ -13408,15 +15842,21 @@ const threads = [
                 "body": "I confess nothing",
                 "replies": [],
                 "time": 48,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988537000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 47,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988537000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 46,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1131,
@@ -13433,14 +15873,21 @@ const threads = [
             "body": "I don't want your apology. I want your silence.",
             "replies": [],
             "time": 50,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988357000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 49,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988357000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_noue"
+    "media": "eq_noue",
+    "createdAt": 1795986257000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Delia V6 fallback",
@@ -13478,16 +15925,22 @@ const threads = [
                 "body": "you had a whole artillery redesign GO AWAY",
                 "replies": [],
                 "time": 53,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988237000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 52,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 51,
         "pinned": false,
-        "image": "eq_delia"
+        "image": "eq_delia",
+        "createdAt": 1795988237000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1136,
@@ -13504,11 +15957,15 @@ const threads = [
             "body": "i just want to know the sixth vow does something in a boss fight",
             "replies": [],
             "time": 55,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 54,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1138,
@@ -13525,11 +15982,15 @@ const threads = [
             "body": "one tested priority was worse. doesn't prove every opening is bad. need energy and uptime separately.",
             "replies": [],
             "time": 57,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 56,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795987937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1140,
@@ -13546,11 +16007,15 @@ const threads = [
             "body": "i am tired boss",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1142,
@@ -13567,14 +16032,21 @@ const threads = [
             "body": "the joke has been delayed by 275 AV. leave.",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_delia"
+    "media": "eq_delia",
+    "createdAt": 1795986197000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Forgotten units union",
@@ -13612,16 +16084,22 @@ const threads = [
                 "body": "reactive unit solidarity",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990997000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
         "pinned": false,
-        "image": "eq_forgotten"
+        "image": "eq_forgotten",
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1147,
@@ -13638,11 +16116,15 @@ const threads = [
             "body": "please test low resource opening before nerfing a legitimate Solar chain",
             "replies": [],
             "time": 9,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1149,
@@ -13666,15 +16148,21 @@ const threads = [
                 "body": "that's literally my investment strategy why would i do that",
                 "replies": [],
                 "time": 12,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 11,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990697000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1152,
@@ -13684,7 +16172,9 @@ const threads = [
         "body": "Kallen mains are still waiting to see if a break carry build works. I am happy to fund the experiments but please use the doctor.",
         "replies": [],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1153,
@@ -13701,11 +16191,15 @@ const threads = [
             "body": "lightning solidarity",
             "replies": [],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990457000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990457000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1155,
@@ -13722,11 +16216,15 @@ const threads = [
             "body": "we can do both. rent is optional",
             "replies": [],
             "time": 17,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990337000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990337000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1157,
@@ -13743,11 +16241,15 @@ const threads = [
             "body": "it is excellent jewelry though",
             "replies": [],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1159,
@@ -13757,7 +16259,9 @@ const threads = [
         "body": "even T0 Grix can have collar issues. please review the whole roster, not just the lowest damage number",
         "replies": [],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990097000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1160,
@@ -13767,7 +16271,9 @@ const threads = [
         "body": "the 4 star alternative losing held-out was disappointing. keep the actual HP economy under review.",
         "replies": [],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1161,
@@ -13777,10 +16283,15 @@ const threads = [
         "body": "Frenzy input still needs love. I don't need a buff, i need my mouse to survive.",
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989977000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_forgotten"
+    "media": "eq_forgotten",
+    "createdAt": 1795986137000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Genesis shareholder meeting",
@@ -13839,28 +16350,40 @@ const threads = [
                             "body": "you two should start a podcast and never speak to me again",
                             "replies": [],
                             "time": 28,
-                            "pinned": false
+                            "pinned": false,
+                            "createdAt": 1795989917000,
+                            "timestampSource": "reconstructed"
                           }
                         ],
                         "time": 27,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795989917000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 26,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795989917000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 25,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989917000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 24,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989917000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 23,
         "pinned": false,
-        "image": "eq_genesis"
+        "image": "eq_genesis",
+        "createdAt": 1795989917000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1168,
@@ -13877,11 +16400,15 @@ const threads = [
             "body": "also all exit paths need browser coverage. i don't want the finisher to disappear again",
             "replies": [],
             "time": 30,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1170,
@@ -13898,14 +16425,21 @@ const threads = [
             "body": "i'm begging you to find another fandom.",
             "replies": [],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989437000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 31,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989437000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_genesis"
+    "media": "eq_genesis",
+    "createdAt": 1795986077000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Portrait supply drop",
@@ -13943,17 +16477,23 @@ const threads = [
                 "body": "you are so fucking annoying",
                 "replies": [],
                 "time": 35,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989317000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 34,
             "pinned": false,
-            "image": "cut_moyin2"
+            "image": "cut_moyin2",
+            "createdAt": 1795989317000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 33,
         "pinned": false,
-        "image": "cut_gremory2"
+        "image": "cut_gremory2",
+        "createdAt": 1795989317000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1175,
@@ -13971,12 +16511,16 @@ const threads = [
             "replies": [],
             "time": 37,
             "pinned": false,
-            "image": "cut_grix2"
+            "image": "cut_grix2",
+            "createdAt": 1795989137000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 36,
         "pinned": false,
-        "image": "cut_renault3"
+        "image": "cut_renault3",
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1177,
@@ -13994,12 +16538,16 @@ const threads = [
             "replies": [],
             "time": 39,
             "pinned": false,
-            "image": "cut_atena2"
+            "image": "cut_atena2",
+            "createdAt": 1795989017000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
         "pinned": false,
-        "image": "cut_noue2"
+        "image": "cut_noue2",
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1179,
@@ -14017,12 +16565,16 @@ const threads = [
             "replies": [],
             "time": 41,
             "pinned": false,
-            "image": "cut_lua3"
+            "image": "cut_lua3",
+            "createdAt": 1795988897000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 40,
         "pinned": false,
-        "image": "cut_delia2"
+        "image": "cut_delia2",
+        "createdAt": 1795988897000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1181,
@@ -14033,7 +16585,9 @@ const threads = [
         "replies": [],
         "time": 42,
         "pinned": false,
-        "image": "cut_ipheion4"
+        "image": "cut_ipheion4",
+        "createdAt": 1795988777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1182,
@@ -14050,12 +16604,16 @@ const threads = [
             "body": "you are not looking at the armor",
             "replies": [],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988717000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 43,
         "pinned": false,
-        "image": "cut_vega3"
+        "image": "cut_vega3",
+        "createdAt": 1795988717000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1184,
@@ -14066,7 +16624,9 @@ const threads = [
         "replies": [],
         "time": 45,
         "pinned": false,
-        "image": "cut_malcoda1"
+        "image": "cut_malcoda1",
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       }
     ],
     "gallery": [
@@ -14089,7 +16649,10 @@ const threads = [
       "Delia",
       "Vega"
     ],
-    "media": "cut_gremory2"
+    "media": "cut_gremory2",
+    "createdAt": 1795986017000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Leak tracker hiatus",
@@ -14127,15 +16690,21 @@ const threads = [
                 "body": "there is no confirmed winner. this is a design preference discussion",
                 "replies": [],
                 "time": 48,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988537000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 47,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988537000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 46,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1188,
@@ -14152,11 +16721,15 @@ const threads = [
             "body": "teach me your ways",
             "replies": [],
             "time": 50,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988357000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 49,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988357000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1190,
@@ -14173,11 +16746,15 @@ const threads = [
             "body": "you are still not allowed to powercreep my merchant",
             "replies": [],
             "time": 52,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 51,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988237000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1192,
@@ -14187,7 +16764,9 @@ const threads = [
         "body": "Translation correction: design stage doesn't imply next version. Stop making banner charts out of a sentence.",
         "replies": [],
         "time": 53,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1193,
@@ -14197,10 +16776,15 @@ const threads = [
         "body": "the chameleon kit is so invisible even the leakers can't see it.",
         "replies": [],
         "time": 54,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988057000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "art_031"
+    "media": "art_031",
+    "createdAt": 1795985957000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Fandom ceasefire failure",
@@ -14238,16 +16822,22 @@ const threads = [
                 "body": "Planos will bring nothing except impeccable vibes",
                 "replies": [],
                 "time": 57,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795987997000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 56,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795987997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 55,
         "pinned": false,
-        "image": "cut_malcoda1"
+        "image": "cut_malcoda1",
+        "createdAt": 1795987997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1197,
@@ -14271,15 +16861,21 @@ const threads = [
                 "body": "i have never been more threatened by a healer main",
                 "replies": [],
                 "time": 3,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991237000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1200,
@@ -14296,11 +16892,15 @@ const threads = [
             "body": "approved. i want 40k words of unresolved tension.",
             "replies": [],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1202,
@@ -14317,11 +16917,15 @@ const threads = [
             "body": "she can have a boyfriend AND a laboratory. women contain multitudes",
             "replies": [],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1204,
@@ -14338,11 +16942,15 @@ const threads = [
             "body": "shoulders are a universal language. i refuse to apologize",
             "replies": [],
             "time": 9,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1206,
@@ -14352,10 +16960,15 @@ const threads = [
         "body": "Shipping and appreciation are fine. Keep arguments fictional and non-graphic. No attacking other fans.",
         "replies": [],
         "time": 10,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_atena3"
+    "media": "cut_atena3",
+    "createdAt": 1795985897000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Equilibrium provisional tiers",
@@ -14379,7 +16992,9 @@ const threads = [
         "body": "Please do not compare these six-tier bins directly to the old four-tier chart.",
         "replies": [],
         "time": 11,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1208,
@@ -14403,15 +17018,21 @@ const threads = [
                 "body": "i would rather have one job i'm good at than three jobs under investigation",
                 "replies": [],
                 "time": 14,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990577000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1211,
@@ -14435,15 +17056,21 @@ const threads = [
                 "body": "i see the failed roll hit again",
                 "replies": [],
                 "time": 17,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990397000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990397000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990397000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1214,
@@ -14467,15 +17094,21 @@ const threads = [
                 "body": "i want the fish to spend resources on the correct abilities. that is all",
                 "replies": [],
                 "time": 20,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990217000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1217,
@@ -14499,15 +17132,21 @@ const threads = [
                 "body": "not enough shield-breaking or sustained pressure. both of us need more role-specific tests",
                 "replies": [],
                 "time": 23,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990037000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990037000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1220,
@@ -14531,15 +17170,21 @@ const threads = [
                 "body": "never speak to me again",
                 "replies": [],
                 "time": 26,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 25,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989857000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 24,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989857000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1223,
@@ -14549,7 +17194,9 @@ const threads = [
         "body": "T1 V6. okay. the 28 energy candidate better not disappear into review purgatory",
         "replies": [],
         "time": 27,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989677000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1224,
@@ -14559,7 +17206,9 @@ const threads = [
         "body": "T1.5 V6 MAIN. I guess I am requesting a summon union ballot.",
         "replies": [],
         "time": 28,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1225,
@@ -14576,11 +17225,15 @@ const threads = [
             "body": "T0 support V6. Lightning solidarity remains operational.",
             "replies": [],
             "time": 30,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1227,
@@ -14590,11 +17243,16 @@ const threads = [
         "body": "Ranking support without marginal replacements remains a limitation. We have better evidence than before, not a final truth tablet.",
         "replies": [],
         "time": 31,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989437000,
+        "timestampSource": "reconstructed"
       }
     ],
     "equilibriumTiers": true,
-    "media": "eq_forgotten"
+    "media": "eq_forgotten",
+    "createdAt": 1795985837000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Owner implementation changelog",
@@ -14618,7 +17276,9 @@ const threads = [
         "body": "PIN: This is the actual review build, not release. The STC 160 AV interval and 60-point threshold are NOT in production. Please stop posting the old funeral spreadsheet.",
         "replies": [],
         "time": 44,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795988657000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1229,
@@ -14649,20 +17309,28 @@ const threads = [
                     "body": "mods can i delete my account and keep my karma",
                     "replies": [],
                     "time": 43,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990937000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 40,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 39,
         "pinned": false,
-        "image": "cut_rx_gremory2"
+        "image": "cut_rx_gremory2",
+        "createdAt": 1795988957000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1233,
@@ -14679,11 +17347,15 @@ const threads = [
             "body": "the man is literally burning through 21M in his loop probe. mind your business",
             "replies": [],
             "time": 48,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988417000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 54,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1235,
@@ -14700,12 +17372,16 @@ const threads = [
             "body": "She gets more protection. That is a real benefit. Whether it is worth the lost damage is a separate question.",
             "replies": [],
             "time": 41,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988837000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 54,
         "pinned": false,
-        "image": "cut_rx_hanae2"
+        "image": "cut_rx_hanae2",
+        "createdAt": 1795988057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1237,
@@ -14715,7 +17391,9 @@ const threads = [
         "body": "Ipheion got to keep his buff AND a regression test. lightning nation quietly eating",
         "replies": [],
         "time": 33,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989317000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1238,
@@ -14739,15 +17417,21 @@ const threads = [
                 "body": "you are genuinely the most unemployed person here",
                 "replies": [],
                 "time": 24,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 41,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1241,
@@ -14757,10 +17441,15 @@ const threads = [
         "body": "The test on retry passed. Please retain the first-run failure in the report. A retry is useful information, not a reason to erase it.",
         "replies": [],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_gremory2"
+    "media": "cut_rx_gremory2",
+    "createdAt": 1795988057000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Plain English owner meta",
@@ -14805,19 +17494,27 @@ const threads = [
                     "body": "you are why we have footnotes",
                     "replies": [],
                     "time": 44,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990877000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 51,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989257000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 34,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1246,
@@ -14834,11 +17531,15 @@ const threads = [
             "body": "Also the 78 includes a gentle-pressure follow-up. 77 normal exit-code-bearing records plus that completed follow-up.",
             "replies": [],
             "time": 39,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989497000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 30,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989497000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1248,
@@ -14855,11 +17556,15 @@ const threads = [
             "body": "Kallen does 0.18M in his loop probe and his team does 19.30M. please don't assign his salary based on the first number",
             "replies": [],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990157000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 51,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988237000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1250,
@@ -14876,11 +17581,15 @@ const threads = [
             "body": "you after a failed clover roll",
             "replies": [],
             "time": 48,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989797000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989797000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1252,
@@ -14890,7 +17599,9 @@ const threads = [
         "body": "Serre's DoT test is not a reason to abandon her debuffs. Please compare a slot replacement before rating support.",
         "replies": [],
         "time": 28,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989617000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1253,
@@ -14900,11 +17611,16 @@ const threads = [
         "body": "I want a rotation guide with actual timing instead of another picture of five tiers.",
         "replies": [],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       }
     ],
     "media": "cut_rx_serre2",
-    "ownerTable": "elation"
+    "ownerTable": "elation",
+    "createdAt": 1795988237000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Elation verdict",
@@ -14949,20 +17665,28 @@ const threads = [
                     "body": "the lab has invented a new compound called revisionist history",
                     "replies": [],
                     "time": 4,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991057000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 54,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990697000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 52,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990697000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 10,
         "pinned": false,
-        "image": "cut_rx_gremory2"
+        "image": "cut_rx_gremory2",
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1258,
@@ -14993,19 +17717,27 @@ const threads = [
                     "body": "stop trying to fund the government with multipliers",
                     "replies": [],
                     "time": 35,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990997000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 5,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990997000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 27,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1262,
@@ -15029,15 +17761,21 @@ const threads = [
                 "body": "i have never been so happy to diversify away from your laboratory",
                 "replies": [],
                 "time": 42,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990157000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 24,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990157000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990157000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1265,
@@ -15054,11 +17792,15 @@ const threads = [
             "body": "Yes. Different future team sizes may tell a different story.",
             "replies": [],
             "time": 28,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989617000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 46,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1267,
@@ -15068,11 +17810,16 @@ const threads = [
         "body": "finally the 4 star carries are getting oppressed for 0.2 million. truly society is healing.",
         "replies": [],
         "time": 53,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988117000,
+        "timestampSource": "reconstructed"
       }
     ],
     "media": "cut_rx_gremory2",
-    "ownerTable": "elation"
+    "ownerTable": "elation",
+    "createdAt": 1795988057000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Ovation mechanics lab",
@@ -15110,15 +17857,21 @@ const threads = [
                 "body": "you are getting diminishing returns on your degree",
                 "replies": [],
                 "time": 24,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 37,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989077000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1271,
@@ -15135,11 +17888,15 @@ const threads = [
             "body": "Tooltips need to show split coefficients so people don't multiply the total by eight again.",
             "replies": [],
             "time": 46,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988837000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 41,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988837000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1273,
@@ -15156,11 +17913,15 @@ const threads = [
             "body": "Snapshot is read-only, new generation has its own bank. UI should visually distinguish them.",
             "replies": [],
             "time": 3,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 37,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989077000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1275,
@@ -15177,11 +17938,15 @@ const threads = [
             "body": "Bravo alone 27.80M. Don't turn a resource economy nerf into a claim about attack coefficients.",
             "replies": [],
             "time": 34,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989257000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 52,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1277,
@@ -15198,15 +17963,22 @@ const threads = [
             "body": "i'm going to block you in every universe",
             "replies": [],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990457000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 40,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988897000,
+        "timestampSource": "reconstructed"
       }
     ],
     "media": "cut_rx_gremory2",
-    "ownerTable": "ovation"
+    "ownerTable": "ovation",
+    "createdAt": 1795988177000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Royal artillery live",
@@ -15244,16 +18016,22 @@ const threads = [
                 "body": "as a business owner i find this troubling",
                 "replies": [],
                 "time": 5,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990997000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 27,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989677000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 33,
         "pinned": false,
-        "image": "cut_rx_lua3"
+        "image": "cut_rx_lua3",
+        "createdAt": 1795989317000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1282,
@@ -15270,11 +18048,15 @@ const threads = [
             "body": "One ability is a cinematic redesign, the other is an investment mechanic. Both can deserve visual feedback.",
             "replies": [],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1284,
@@ -15298,15 +18080,21 @@ const threads = [
                 "body": "math has robbed me of a doompost",
                 "replies": [],
                 "time": 24,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795989857000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 33,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989317000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 42,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988777000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1287,
@@ -15323,11 +18111,15 @@ const threads = [
             "body": "Please polish cannons and camera framing later. The sequence is functional, models are still WIP.",
             "replies": [],
             "time": 46,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1289,
@@ -15344,14 +18136,21 @@ const threads = [
             "body": "blocked. again.",
             "replies": [],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990397000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_lua3"
+    "media": "cut_rx_lua3",
+    "createdAt": 1795988537000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Hanae policy tradeoffs",
@@ -15396,20 +18195,28 @@ const threads = [
                     "body": "your boy was spending the entire household budget on one attack",
                     "replies": [],
                     "time": 34,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991177000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 23,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 21,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
         "pinned": false,
-        "image": "cut_rx_hanae2"
+        "image": "cut_rx_hanae2",
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1295,
@@ -15426,11 +18233,15 @@ const threads = [
             "body": "Yes please. The policy is a tactical choice, not a universal upgrade.",
             "replies": [],
             "time": 53,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1297,
@@ -15447,11 +18258,15 @@ const threads = [
             "body": "we may need to align amplification with ally turns instead of maximizing raw shield duration",
             "replies": [],
             "time": 47,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1299,
@@ -15475,15 +18290,21 @@ const threads = [
                 "body": "i can read. i just want to use the damn button",
                 "replies": [],
                 "time": 48,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991237000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1302,
@@ -15493,7 +18314,9 @@ const threads = [
         "body": "Compare survival under meaningful damage and damage throughput under gentle pressure separately.",
         "replies": [],
         "time": 47,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988477000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1303,
@@ -15510,15 +18333,22 @@ const threads = [
             "body": "at least my character HAS resources to spend",
             "replies": [],
             "time": 45,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990097000,
+        "timestampSource": "reconstructed"
       }
     ],
     "media": "cut_rx_hanae2",
-    "ownerTable": "hanae"
+    "ownerTable": "hanae",
+    "createdAt": 1795988117000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Rien V0 revolt",
@@ -15556,16 +18386,22 @@ const threads = [
                 "body": "i'll inspect it from the floor after my tenth Iai",
                 "replies": [],
                 "time": 42,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990397000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 33,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990397000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 15,
         "pinned": false,
-        "image": "cut_rx_rien1"
+        "image": "cut_rx_rien1",
+        "createdAt": 1795990397000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1308,
@@ -15589,15 +18425,21 @@ const threads = [
                 "body": "we have a membership fee of 28 energy",
                 "replies": [],
                 "time": 3,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 40,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990097000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1311,
@@ -15614,11 +18456,15 @@ const threads = [
             "body": "Cheaper resource can change timing, target selection and buff alignment. Need a replay with the same decisions and multiple seeds.",
             "replies": [],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990157000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1313,
@@ -15642,15 +18488,21 @@ const threads = [
                 "body": "i can main both. i contain multitudes",
                 "replies": [],
                 "time": 31,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990457000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990457000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 46,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988537000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1316,
@@ -15667,15 +18519,22 @@ const threads = [
             "body": "get back to your Genesis hate thread",
             "replies": [],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990697000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       }
     ],
     "media": "cut_rx_rien1",
-    "ownerTable": "rien"
+    "ownerTable": "rien",
+    "createdAt": 1795988537000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Trailblaze transit authority",
@@ -15720,20 +18579,28 @@ const threads = [
                     "body": "I would like to invest in this highway.",
                     "replies": [],
                     "time": 4,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991057000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 41,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990217000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 40,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
         "pinned": false,
-        "image": "cut_rx_atena3"
+        "image": "cut_rx_atena3",
+        "createdAt": 1795990217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1322,
@@ -15757,15 +18624,21 @@ const threads = [
                 "body": "AND YOUR MAIN ISN'T EVEN ON THE BUS",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1325,
@@ -15789,15 +18662,21 @@ const threads = [
                 "body": "Report explicitly says Atena → Aiax → Atena → Aiax at the four timestamps. Don't invent the preceding stance. Read trace if it matters.",
                 "replies": [],
                 "time": 1,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991237000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 42,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989137000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 36,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1328,
@@ -15807,7 +18686,9 @@ const threads = [
         "body": "Banami gets to use 18 actions in the longer mixed test. i can finally play the driver instead of the passenger seat",
         "replies": [],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1329,
@@ -15824,15 +18705,22 @@ const threads = [
             "body": "bus tier list when",
             "replies": [],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990337000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 42,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988777000,
+        "timestampSource": "reconstructed"
       }
     ],
     "media": "cut_rx_banami3",
-    "ownerTable": "trail"
+    "ownerTable": "trail",
+    "createdAt": 1795988777000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Noue build debate",
@@ -15870,16 +18758,22 @@ const threads = [
                 "body": "i said vindicated not optimized",
                 "replies": [],
                 "time": 42,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 29,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
         "pinned": false,
-        "image": "cut_rx_noue2"
+        "image": "cut_rx_noue2",
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1334,
@@ -15896,11 +18790,15 @@ const threads = [
             "body": "please add a loadout switch before you give him ideas",
             "replies": [],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1336,
@@ -15924,15 +18822,21 @@ const threads = [
                 "body": "your medical chart is a disaster",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989917000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1339,
@@ -15942,7 +18846,9 @@ const threads = [
         "body": "Offense was better in earlier held-out pressure, this one is near equal damage with less shielding. Opportunity cost depends on team and encounter. That's what alternate builds should look like.",
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1340,
@@ -15959,14 +18865,21 @@ const threads = [
             "body": "we can settle this through mutual respect (lie)",
             "replies": [],
             "time": 37,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_noue2"
+    "media": "cut_rx_noue2",
+    "createdAt": 1795988777000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Delia V6 payoff",
@@ -16004,16 +18917,22 @@ const threads = [
                 "body": "okay. i still want a proper visual cue when it is banked",
                 "replies": [],
                 "time": 33,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990637000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 41,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
         "pinned": false,
-        "image": "cut_rx_delia2"
+        "image": "cut_rx_delia2",
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1345,
@@ -16037,15 +18956,21 @@ const threads = [
                 "body": "Nexus labor dispute simulator",
                 "replies": [],
                 "time": 53,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990337000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990337000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 43,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988717000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1348,
@@ -16062,11 +18987,15 @@ const threads = [
             "body": "and reactive kits versus enemies that refuse to attack",
             "replies": [],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990157000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 34,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989257000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1350,
@@ -16083,11 +19012,15 @@ const threads = [
             "body": "Hold V6 fixed and toggle fallback only. Test finite waves and boss with adds.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 31,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989437000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1352,
@@ -16097,10 +19030,15 @@ const threads = [
         "body": "at least A6 stays. I refuse to pay six vows for the second effigy again.",
         "replies": [],
         "time": 37,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989077000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_delia2"
+    "media": "cut_rx_delia2",
+    "createdAt": 1795988117000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Forgotten roster receipts",
@@ -16145,20 +19083,28 @@ const threads = [
                     "body": "i am putting the number on my flair regardless",
                     "replies": [],
                     "time": 9,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990757000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 19,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990577000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 35,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
         "pinned": false,
-        "image": "cut_rx_astarte2"
+        "image": "cut_rx_astarte2",
+        "createdAt": 1795990577000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1357,
@@ -16182,16 +19128,22 @@ const threads = [
                 "body": "7.76M grix. i refuse to compare unlike fixtures unless it benefits me",
                 "replies": [],
                 "time": 45,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990817000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 14,
         "pinned": false,
-        "image": "cut_rx_planos1"
+        "image": "cut_rx_planos1",
+        "createdAt": 1795990457000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1360,
@@ -16208,11 +19160,15 @@ const threads = [
             "body": "yes. damage prevented and ally turns enabled are his contribution too",
             "replies": [],
             "time": 28,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1362,
@@ -16229,11 +19185,15 @@ const threads = [
             "body": "0.43M Malcoda, 21.11M team. welcome to the executive suite",
             "replies": [],
             "time": 34,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989257000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 38,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1364,
@@ -16243,7 +19203,9 @@ const threads = [
         "body": "4.78M Ipheion. The extra Lightning tick also has a proper nonrecursive test now.",
         "replies": [],
         "time": 35,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989197000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1365,
@@ -16253,7 +19215,9 @@ const threads = [
         "body": "Asteria 1.81M and 14.73M team. Forecast uptime report next please",
         "replies": [],
         "time": 44,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988657000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1366,
@@ -16263,11 +19227,16 @@ const threads = [
         "body": "Serre 2.14/6.51 is why team context matters. Debuffs don't automatically create a competent damage dealer.",
         "replies": [],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       }
     ],
     "media": "cut_rx_astarte2",
-    "ownerTable": "loops"
+    "ownerTable": "loops",
+    "createdAt": 1795988597000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Owner tier table",
@@ -16305,16 +19274,22 @@ const threads = [
                 "body": "Grix says hello too",
                 "replies": [],
                 "time": 5,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990997000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 23,
         "pinned": false,
-        "image": "moyin2"
+        "image": "moyin2",
+        "createdAt": 1795989917000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1370,
@@ -16331,11 +19306,15 @@ const threads = [
             "body": "you just engaged with propaganda",
             "replies": [],
             "time": 54,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989077000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 37,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989077000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1372,
@@ -16359,15 +19338,21 @@ const threads = [
                 "body": "how are you here before me on EVERY THREAD",
                 "replies": [],
                 "time": 49,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1375,
@@ -16384,11 +19369,15 @@ const threads = [
             "body": "That is literally what role tiers are for. Congrats on understanding the table.",
             "replies": [],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1377,
@@ -16398,7 +19387,9 @@ const threads = [
         "body": "Noue T1 sustain seems arguable. More survival fixtures please.",
         "replies": [],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1378,
@@ -16408,11 +19399,16 @@ const threads = [
         "body": "No tier moves despite implementation is a cautious call. The new V0 Rien result deserves follow-up before changing anything.",
         "replies": [],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990037000,
+        "timestampSource": "reconstructed"
       }
     ],
     "media": "cut_rx_moyin2",
-    "ownerTable": "tiers"
+    "ownerTable": "tiers",
+    "createdAt": 1795988057000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Receipts megathread",
@@ -16450,16 +19446,22 @@ const threads = [
                 "body": "the hater is your own account history",
                 "replies": [],
                 "time": 6,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990997000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
         "pinned": false,
-        "image": "cut_rx_gremory2"
+        "image": "cut_rx_gremory2",
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1382,
@@ -16483,15 +19485,21 @@ const threads = [
                 "body": "28 AP receipts attached",
                 "replies": [],
                 "time": 14,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 3,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990097000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1385,
@@ -16515,15 +19523,21 @@ const threads = [
                 "body": "Himitsu is requesting an independent bank account",
                 "replies": [],
                 "time": 46,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990337000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990337000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 53,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1388,
@@ -16540,11 +19554,15 @@ const threads = [
             "body": "come back after seed 38",
             "replies": [],
             "time": 37,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989557000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1390,
@@ -16561,14 +19579,21 @@ const threads = [
             "body": "I hope your next 50/50 is a fucking spreadsheet.",
             "replies": [],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989377000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 45,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988597000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_renault3"
+    "media": "cut_rx_renault3",
+    "createdAt": 1795988117000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Release blockers discussion",
@@ -16599,11 +19624,15 @@ const threads = [
             "body": "A flaky test can still be a real release risk. Reproduce it if it recurs.",
             "replies": [],
             "time": 49,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989917000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989917000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1394,
@@ -16613,7 +19642,9 @@ const threads = [
         "body": "I want V0 Iai replay before the next patch if possible. Don't undo V6 accessibility because of a single sample though.",
         "replies": [],
         "time": 36,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1395,
@@ -16630,11 +19661,15 @@ const threads = [
             "body": "my character is a QA department",
             "replies": [],
             "time": 39,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990217000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990217000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1397,
@@ -16651,11 +19686,15 @@ const threads = [
             "body": "More future companion types still need stress testing. That's a reasonable follow-up.",
             "replies": [],
             "time": 55,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1399,
@@ -16665,7 +19704,9 @@ const threads = [
         "body": "More boss phase shapes for V6 please. The one trigger is a start.",
         "replies": [],
         "time": 55,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795987997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1400,
@@ -16682,14 +19723,21 @@ const threads = [
             "body": "fine i will doompost the branch name instead",
             "replies": [],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989197000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 35,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989197000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_asteria2"
+    "media": "cut_rx_asteria2",
+    "createdAt": 1795987997000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Future roster update",
@@ -16727,15 +19775,21 @@ const threads = [
                 "body": "representation has been here since Renault",
                 "replies": [],
                 "time": 47,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990517000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990517000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 52,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1405,
@@ -16759,15 +19813,21 @@ const threads = [
                 "body": "no element. no role. no kit. you are screaming at a drawing.",
                 "replies": [],
                 "time": 41,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990097000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990097000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 55,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795987997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1408,
@@ -16784,11 +19844,15 @@ const threads = [
             "body": "until their menu arrives",
             "replies": [],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1410,
@@ -16798,7 +19862,9 @@ const threads = [
         "body": "Translation clarification: concept stage means design work, not a release schedule. Please stop treating it as a version number.",
         "replies": [],
         "time": 38,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989017000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1411,
@@ -16808,10 +19874,15 @@ const threads = [
         "body": "the chameleon is invisible even in the changelog. immersive",
         "replies": [],
         "time": 33,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989317000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "art_031"
+    "media": "art_031",
+    "createdAt": 1795987997000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Patch day fandom break",
@@ -16849,16 +19920,22 @@ const threads = [
                 "body": "not if the wine is a deductible business expense",
                 "replies": [],
                 "time": 38,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 17,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
         "pinned": false,
-        "image": "malcoda1"
+        "image": "malcoda1",
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1415,
@@ -16882,16 +19959,22 @@ const threads = [
                 "body": "i am being counterpicked romantically and mechanically",
                 "replies": [],
                 "time": 22,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990397000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990397000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 29,
         "pinned": false,
-        "image": "cut_rx_vega2"
+        "image": "cut_rx_vega2",
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1418,
@@ -16915,15 +19998,21 @@ const threads = [
                 "body": "Rien gets the quiet bedroom. nonnegotiable",
                 "replies": [],
                 "time": 40,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795988897000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 53,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795988357000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 49,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795988357000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1421,
@@ -16940,11 +20029,15 @@ const threads = [
             "body": "and i would read the entire fic",
             "replies": [],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990457000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795989917000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1423,
@@ -16954,10 +20047,15 @@ const threads = [
         "body": "Reminder: ship preference is not a reason to attack other users. Please keep the actual beta thread on topic.",
         "replies": [],
         "time": 41,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795988837000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_atena3"
+    "media": "cut_rx_atena3",
+    "createdAt": 1795988117000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Portrait reactions",
@@ -16982,7 +20080,9 @@ const threads = [
         "replies": [],
         "time": 24,
         "pinned": false,
-        "image": "cut_rx_gremory2"
+        "image": "cut_rx_gremory2",
+        "createdAt": 1795989857000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1425,
@@ -16993,7 +20093,9 @@ const threads = [
         "replies": [],
         "time": 8,
         "pinned": false,
-        "image": "cut_rx_hanae2"
+        "image": "cut_rx_hanae2",
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1426,
@@ -17004,7 +20106,9 @@ const threads = [
         "replies": [],
         "time": 55,
         "pinned": false,
-        "image": "cut_rx_renault3"
+        "image": "cut_rx_renault3",
+        "createdAt": 1795987997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1427,
@@ -17021,12 +20125,16 @@ const threads = [
             "body": "i hope your collar is itchy",
             "replies": [],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795989857000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 24,
         "pinned": false,
-        "image": "cut_rx_grix2"
+        "image": "cut_rx_grix2",
+        "createdAt": 1795989857000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1429,
@@ -17037,7 +20145,9 @@ const threads = [
         "replies": [],
         "time": 5,
         "pinned": false,
-        "image": "cut_rx_lua2"
+        "image": "cut_rx_lua2",
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1430,
@@ -17048,7 +20158,9 @@ const threads = [
         "replies": [],
         "time": 29,
         "pinned": false,
-        "image": "cut_rx_ipheion4"
+        "image": "cut_rx_ipheion4",
+        "createdAt": 1795989557000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1431,
@@ -17059,7 +20171,9 @@ const threads = [
         "replies": [],
         "time": 39,
         "pinned": false,
-        "image": "cut_rx_noue2"
+        "image": "cut_rx_noue2",
+        "createdAt": 1795988957000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1432,
@@ -17070,7 +20184,9 @@ const threads = [
         "replies": [],
         "time": 40,
         "pinned": false,
-        "image": "cut_rx_banami3"
+        "image": "cut_rx_banami3",
+        "createdAt": 1795988897000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1433,
@@ -17081,7 +20197,9 @@ const threads = [
         "replies": [],
         "time": 36,
         "pinned": false,
-        "image": "cut_rx_planos1"
+        "image": "cut_rx_planos1",
+        "createdAt": 1795989137000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 1434,
@@ -17105,20 +20223,29 @@ const threads = [
                 "body": "not even the fanart thread is safe",
                 "replies": [],
                 "time": 51,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990637000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 42,
             "pinned": false,
-            "image": "cut_rx_nsoadult3"
+            "image": "cut_rx_nsoadult3",
+            "createdAt": 1795990637000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
         "pinned": false,
-        "image": "cut_rx_astarte2"
+        "image": "cut_rx_astarte2",
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_renault3"
+    "media": "cut_rx_renault3",
+    "createdAt": 1795987997000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Roster Renaissance checkpoint",
@@ -17142,7 +20269,9 @@ const threads = [
         "body": "Pinned: This is a local candidate build. The public-facing balance is not finalized. Don't repost historical tests as new ones.",
         "replies": [],
         "time": 10,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10002,
@@ -17166,11 +20295,15 @@ const threads = [
                 "body": "Asteria, Gremory, Grix, Ipheion, Kallen, Malcoda, Renault, Vega, Xie Moyin. All screened with gear. None has a final decision.",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10005,
@@ -17187,7 +20320,9 @@ const threads = [
                 "body": "Because a check tests a defined behavior. It doesn't vote on the meta.",
                 "replies": [],
                 "time": 5,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990997000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10007,
@@ -17197,15 +20332,21 @@ const threads = [
                 "body": "Fair. Wish the patch title said checkpoint though.",
                 "replies": [],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10008,
@@ -17222,11 +20363,15 @@ const threads = [
             "body": "Valid. The new deployment cost is a mechanic. Equal clear time and lower personal damage are the current outcome.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10010,
@@ -17243,14 +20388,21 @@ const threads = [
             "body": "Your girl is unfinished too. We are both on the waiting list.",
             "replies": [],
             "time": 0,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_forgotten"
+    "media": "eq_forgotten",
+    "createdAt": 1795990697000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "AV boundary correction",
@@ -17302,23 +20454,33 @@ const threads = [
                         "body": "Exactly, given matching configs and policy.",
                         "replies": [],
                         "time": 4,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795991057000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 5,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990997000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 6,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10017,
@@ -17335,7 +20497,9 @@ const threads = [
             "body": "The code fix matters for every character, not just the percentage in one report.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10019,
@@ -17352,18 +20516,27 @@ const threads = [
                 "body": "Okay that part is actually relevant to me. Still hate the spreadsheet.",
                 "replies": [],
                 "time": 0,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991297000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_hanae"
+    "media": "eq_hanae",
+    "createdAt": 1795990817000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Hanae's three teams",
@@ -17394,7 +20567,9 @@ const threads = [
             "body": "Try mapping first Ultimate and first joint attack in the same trace. If she shields after Delia's weak interval ends, the total shield stat won't capture the timing problem.",
             "replies": [],
             "time": 9,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10023,
@@ -17411,15 +20586,21 @@ const threads = [
                 "body": "We need window-correct events and a teammate replacement. New analytics patch helps future runs.",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10025,
@@ -17450,19 +20631,27 @@ const threads = [
                     "body": "Also record whether Feast actually covers the decisive actions. Universal buffs can have bad timing too.",
                     "replies": [],
                     "time": 3,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991117000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10029,
@@ -17479,7 +20668,9 @@ const threads = [
             "body": "Could replace Serre with Malcoda if you need the AP. Hanae's shield has to stay up for her Nature bonus. Need a real hostile wave to decide.",
             "replies": [],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10031,
@@ -17489,14 +20680,21 @@ const threads = [
             "body": "For once I agree with the casino. This is a Nature Basic team. I have my own team.",
             "replies": [],
             "time": 0,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_hanae2"
+    "media": "cut_rx_hanae2",
+    "createdAt": 1795990697000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Rien's refund choices",
@@ -17534,15 +20732,21 @@ const threads = [
                 "body": "Exactly. Iai-only winning V0 is a reason to inspect the sequence, not automatically delete the Kata change.",
                 "replies": [],
                 "time": 6,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10035,
@@ -17559,11 +20763,15 @@ const threads = [
             "body": "The browser run confirms one fully primed sequence at 1920x1080. Need different frame rates and input devices.",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10037,
@@ -17580,7 +20788,9 @@ const threads = [
             "body": "The combo is why I main her. The cost and reliability are the issue.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10039,
@@ -17597,18 +20807,27 @@ const threads = [
                 "body": "That part I agree with. A practice room and clearer stage indicators would help.",
                 "replies": [],
                 "time": 0,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991297000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_rien1"
+    "media": "cut_rx_rien1",
+    "createdAt": 1795990817000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Vega's signature problem",
@@ -17639,7 +20858,9 @@ const threads = [
             "body": "Don't sell anything. It's a screen. Look at the HP curve, condition uptime, and actual damage when Whitefire is active.",
             "replies": [],
             "time": 9,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990757000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10043,
@@ -17656,15 +20877,21 @@ const threads = [
                 "body": "I can protect him without constantly topping him off if the encounter lets me. Test the pressure first.",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990697000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10045,
@@ -17695,7 +20922,9 @@ const threads = [
                     "body": "By that logic Grix and Lua should be deliberately worse even when they're in their own niche. Absolutely miserable roster.",
                     "replies": [],
                     "time": 3,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991117000,
+                    "timestampSource": "reconstructed"
                   },
                   {
                     "id": 10049,
@@ -17719,30 +20948,45 @@ const threads = [
                             "body": "That's testable. Let's find the showcase before rewriting the weapon.",
                             "replies": [],
                             "time": 0,
-                            "pinned": false
+                            "pinned": false,
+                            "createdAt": 1795991297000,
+                            "timestampSource": "reconstructed"
                           }
                         ],
                         "time": 1,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795991237000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 2,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991177000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_vega2"
+    "media": "cut_rx_vega2",
+    "createdAt": 1795990697000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Planos timing lab",
@@ -17780,15 +21024,21 @@ const threads = [
                 "body": "Also track gross AP paid. Delaying the Ult could change Basic and skill frequency.",
                 "replies": [],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10055,
@@ -17805,11 +21055,15 @@ const threads = [
             "body": "Your one good joke this week.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10057,
@@ -17826,14 +21080,21 @@ const threads = [
             "body": "Exactly. We should not sacrifice finite-wave identity to make an infinite target chart prettier.",
             "replies": [],
             "time": 0,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_planos1"
+    "media": "cut_rx_planos1",
+    "createdAt": 1795990937000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Delia's V6 discussion",
@@ -17871,15 +21132,21 @@ const threads = [
                 "body": "The V6 fallback has to arm under realistic boss conditions. First log time at cap and how many Bloom attacks land before trying a larger coefficient.",
                 "replies": [],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10062,
@@ -17896,11 +21163,15 @@ const threads = [
             "body": "I was having a productive conversation for once. Please leave the room.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10064,
@@ -17917,14 +21188,21 @@ const threads = [
             "body": "Agreed. I need a test for the thing I paid for, not a general DPS increase that might come from RNG.",
             "replies": [],
             "time": 0,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_delia2"
+    "media": "cut_rx_delia2",
+    "createdAt": 1795990937000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Noue's DEF build",
@@ -17976,23 +21254,33 @@ const threads = [
                         "body": "I misunderstood the word bounded. Thanks.",
                         "replies": [],
                         "time": 3,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795991117000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 4,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991057000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 5,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990997000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10071,
@@ -18009,7 +21297,9 @@ const threads = [
             "body": "Include a shield-breaking boss with at least one realistic survival failure. Compare against same team with alternate DPS.",
             "replies": [],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10073,
@@ -18019,14 +21309,21 @@ const threads = [
             "body": "Can we also test the priest protecting Vega without healing him? Different purpose, same patch.",
             "replies": [],
             "time": 0,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_noue2"
+    "media": "cut_rx_noue2",
+    "createdAt": 1795990877000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Self-protection tradeoffs",
@@ -18064,15 +21361,21 @@ const threads = [
                 "body": "With Vega's HP cost I actually might want the normal protection anyway. The self variant sounds more like a solo or second sustain setup.",
                 "replies": [],
                 "time": 3,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10077,
@@ -18089,7 +21392,9 @@ const threads = [
             "body": "You can, but you're intentionally using the less specialized rotation. Test it as an alternate build.",
             "replies": [],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10079,
@@ -18099,14 +21404,21 @@ const threads = [
             "body": "I still want to see if it's fun. Not everything needs to beat the best team.",
             "replies": [],
             "time": 0,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_vindell3"
+    "media": "cut_rx_vindell3",
+    "createdAt": 1795990817000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Gear investment survey",
@@ -18137,7 +21449,9 @@ const threads = [
             "body": "For damage Kallen's alternative looks accessible in this screen. For sustain, we literally don't know from this test.",
             "replies": [],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10082,
@@ -18154,15 +21468,21 @@ const threads = [
                 "body": "Asteria barely moved in the screen. I would test an Ultimate specialist before deciding the refinement is worthless.",
                 "replies": [],
                 "time": 5,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990997000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10084,
@@ -18179,11 +21499,15 @@ const threads = [
             "body": "Check the event timeline. Without it, the percentage tells you the outcome but not the mechanism.",
             "replies": [],
             "time": 3,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10086,
@@ -18207,18 +21531,27 @@ const threads = [
                 "body": "Agreed. Vega is worth fixing if his intended conditions still lose.",
                 "replies": [],
                 "time": 0,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991297000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_forgotten"
+    "media": "eq_forgotten",
+    "createdAt": 1795990757000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Trailblaze team clinic",
@@ -18256,15 +21589,21 @@ const threads = [
                 "body": "This is a perfect gross AP versus refunds comparison. No-swap control, legal six-swap policy, actual opponent. Don't count stance entry as a paid departure unless it pays.",
                 "replies": [],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10092,
@@ -18281,7 +21620,9 @@ const threads = [
             "body": "I am available for all transportation needs provided I win the clover roll.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10094,
@@ -18298,18 +21639,27 @@ const threads = [
                 "body": "Are you okay? Who hacked your account?",
                 "replies": [],
                 "time": 0,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991297000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_banami3"
+    "media": "cut_rx_banami3",
+    "createdAt": 1795990697000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Genesis cold start",
@@ -18347,15 +21697,21 @@ const threads = [
                 "body": "I also want self-Eban to be useful in an actual party instead of giving up the carry's buff for my own rotation.",
                 "replies": [],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10099,
@@ -18386,22 +21742,33 @@ const threads = [
                     "body": "That's actually a reasonable point. A buff that needs you to play badly on purpose to see the gain is awkward.",
                     "replies": [],
                     "time": 0,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991297000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 1,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991237000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_genesis"
+    "media": "eq_genesis",
+    "createdAt": 1795990637000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Endgame team clinic",
@@ -18432,7 +21799,9 @@ const threads = [
             "body": "Try the paid swap cost in the rotation. If you move Planos off his kill chain for a buff, you could make it slower.",
             "replies": [],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10105,
@@ -18442,11 +21811,15 @@ const threads = [
             "body": "I would rather test that than keep smashing passive Regina.",
             "replies": [],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10106,
@@ -18463,11 +21836,15 @@ const threads = [
             "body": "Take me out if it helps. Just record DEF shred uptime and effective incoming damage. I don't want people assuming the result transfers to all summons.",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10108,
@@ -18484,11 +21861,15 @@ const threads = [
             "body": "Compare resistance and Effect RES separately. Lightning damage and status application aren't one variable.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10110,
@@ -18505,13 +21886,20 @@ const threads = [
             "body": "We need a kill-credit indicator for the clover. I keep looking at the wrong number.",
             "replies": [],
             "time": 0,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       }
-    ]
+    ],
+    "createdAt": 1795990577000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Fake private beta leak",
@@ -18563,19 +21951,27 @@ const threads = [
                         "body": "You guys are so jealous. You'll see.",
                         "replies": [],
                         "time": 5,
-                        "pinned": false
+                        "pinned": false,
+                        "createdAt": 1795990997000,
+                        "timestampSource": "reconstructed"
                       }
                     ],
                     "time": 6,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795990937000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10117,
@@ -18585,7 +21981,9 @@ const threads = [
             "body": "I want Lightning Spider but this is not evidence. Last time someone said chef had a summon from a mistranslated word.",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10118,
@@ -18609,19 +22007,27 @@ const threads = [
                     "body": "It wasn't. Thanks for confirming. Marking false.",
                     "replies": [],
                     "time": 1,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991237000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 2,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 3,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10121,
@@ -18631,9 +22037,14 @@ const threads = [
         "body": "Update: claim withdrawn by OP. No new kit, signature hotfix or release date established. Thread kept as a receipt.",
         "replies": [],
         "time": 0,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795991297000,
+        "timestampSource": "reconstructed"
       }
-    ]
+    ],
+    "createdAt": 1795990517000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Animation receipt",
@@ -18664,11 +22075,15 @@ const threads = [
             "body": "I'd honestly be happy with cleaner transitions between stages, even if the animation isn't new.",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10124,
@@ -18685,7 +22100,9 @@ const threads = [
             "body": "I appreciate the distinction. I have seen concept art called model screenshots twice this week.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10126,
@@ -18702,18 +22119,27 @@ const threads = [
                 "body": "You have a very busy friend. Source or label speculation.",
                 "replies": [],
                 "time": 0,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991297000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_rien1"
+    "media": "cut_rx_rien1",
+    "createdAt": 1795990457000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Excision and Genesis",
@@ -18751,15 +22177,21 @@ const threads = [
                 "body": "That's the unresolved question. A definitive native/grafted register and who knows it would make the argument much richer.",
                 "replies": [],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991057000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10131,
@@ -18776,11 +22208,15 @@ const threads = [
             "body": "Possible theory. No canon confirmation of that specific interpretation.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10133,
@@ -18797,14 +22233,21 @@ const threads = [
             "body": "YES. The same region doesn't mean identical faction culture or historical memory.",
             "replies": [],
             "time": 0,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "spider"
+    "media": "spider",
+    "createdAt": 1795990397000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Finality discussion",
@@ -18842,15 +22285,21 @@ const threads = [
                 "body": "Same. If Serre could recognize a repeated historical pattern without understanding the machine, they could both be right about a fragment.",
                 "replies": [],
                 "time": 3,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10138,
@@ -18867,11 +22316,15 @@ const threads = [
             "body": "I want them to interact in lore for a reason other than sharing an element.",
             "replies": [],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10140,
@@ -18881,10 +22334,15 @@ const threads = [
         "body": "What if Finality is a necessary limit? Not automatically a villain Principle. Just a theory.",
         "replies": [],
         "time": 0,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991297000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_asteria2"
+    "media": "cut_rx_asteria2",
+    "createdAt": 1795990337000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Other games and combat design",
@@ -18922,15 +22380,21 @@ const threads = [
                 "body": "Agreed. I don't want a carbon copy. Imagine positioning and swap windows with resource consequences.",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990877000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990817000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990757000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10144,
@@ -18947,7 +22411,9 @@ const threads = [
             "body": "Meaningful signature vs alternative is a good first step. Making the exact same two supports optimal everywhere is the next problem.",
             "replies": [],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10146,
@@ -18957,11 +22423,15 @@ const threads = [
             "body": "And the modes need to reward different strengths. Finite waves for Planos, sustained pressure for Noue, not just infinite targets.",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10147,
@@ -18992,21 +22462,32 @@ const threads = [
                     "body": "That's a good distinction. A readable Iai state is more useful than extra particles.",
                     "replies": [],
                     "time": 0,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991297000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 1,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991237000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       }
-    ]
+    ],
+    "createdAt": 1795990277000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Husbando and waifu arguments",
@@ -19037,11 +22518,15 @@ const threads = [
             "body": "Finally someone respecting both sides of the stance selector.",
             "replies": [],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990577000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990517000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10153,
@@ -19065,15 +22550,21 @@ const threads = [
                 "body": "Vindell. White flame and soft color palette against that dramatic demon aesthetic. I refuse to choose based on damage.",
                 "replies": [],
                 "time": 9,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990757000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990697000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990637000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10156,
@@ -19090,7 +22581,9 @@ const threads = [
             "body": "Delia for the haughty expression. The fact that she is rude is character writing, not a flaw in my taste.",
             "replies": [],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10158,
@@ -19100,11 +22593,15 @@ const threads = [
             "body": "I have a soft spot for Gremory's glasses and orange hair. Also women in STEM with questionable lab safety.",
             "replies": [],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10159,
@@ -19121,7 +22618,9 @@ const threads = [
             "body": "My gender tells you nothing about whether my calculation is correct. Point to an error or stop.",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10161,
@@ -19145,19 +22644,27 @@ const threads = [
                     "body": "Everyone agrees on builds. The sexist part was unnecessary.",
                     "replies": [],
                     "time": 1,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991237000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 2,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991177000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 3,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10164,
@@ -19167,10 +22674,15 @@ const threads = [
         "body": "Keep aesthetic preference and criticism of game design separate from attacks on players. Sexist generalizations are not welcome.",
         "replies": [],
         "time": 0,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795991297000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_atena3"
+    "media": "cut_rx_atena3",
+    "createdAt": 1795990217000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Region prejudice in lore",
@@ -19201,11 +22713,15 @@ const threads = [
             "body": "Exactly. It gives us room for characters to disagree with their own institutions.",
             "replies": [],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990937000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990877000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10167,
@@ -19236,7 +22752,9 @@ const threads = [
                     "body": "A practical risk can be examined individually. Assuming an entire population is guilty is prejudice, not evidence.",
                     "replies": [],
                     "time": 2,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991177000,
+                    "timestampSource": "reconstructed"
                   },
                   {
                     "id": 10171,
@@ -19246,19 +22764,27 @@ const threads = [
                     "body": "Also the canon register isn't settled, so even your premise is uncertain.",
                     "replies": [],
                     "time": 1,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795991237000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 3,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10172,
@@ -19268,9 +22794,14 @@ const threads = [
         "body": "Discuss fictional faction prejudice critically. Do not turn fictional regional conflict into real-world racial attacks or harassment.",
         "replies": [],
         "time": 0,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795991297000,
+        "timestampSource": "reconstructed"
       }
-    ]
+    ],
+    "createdAt": 1795990157000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Agenda apology thread",
@@ -19308,15 +22839,21 @@ const threads = [
                 "body": "I will sign half the form. I stand by the rotation criticism.",
                 "replies": [],
                 "time": 6,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795990937000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990877000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990817000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10176,
@@ -19340,15 +22877,21 @@ const threads = [
                 "body": "Only until the tier list drops.",
                 "replies": [],
                 "time": 3,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991117000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10179,
@@ -19372,18 +22915,27 @@ const threads = [
                 "body": "This is the first time I am agreeing with you instead of asking you to shut up.",
                 "replies": [],
                 "time": 0,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795991297000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "cut_rx_nsoadult3"
+    "media": "cut_rx_nsoadult3",
+    "createdAt": 1795990097000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Concept art context",
@@ -19414,11 +22966,15 @@ const threads = [
             "body": "Same. I want a readable silhouette even if the character has invisibility mechanics. Camouflage in gameplay and muddy art are different things.",
             "replies": [],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991057000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990997000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10184,
@@ -19435,11 +22991,15 @@ const threads = [
             "body": "Merchant supplies rare ingredients, chef somehow loses them. Perfect side quest conflict.",
             "replies": [],
             "time": 2,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991177000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991117000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10186,
@@ -19456,11 +23016,15 @@ const threads = [
             "body": "Agreed. Origin and Excision uniform could both show without copying an existing character's identity.",
             "replies": [],
             "time": 0,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991297000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991237000,
+        "timestampSource": "reconstructed"
       }
     ],
     "media": "chameleon",
@@ -19475,7 +23039,10 @@ const threads = [
       "Excision alternate concepts",
       "Camouflage redesign",
       "Chef concepts"
-    ]
+    ],
+    "createdAt": 1795990037000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "What remains before acceptance",
@@ -19506,11 +23073,15 @@ const threads = [
             "body": "Also don't count overheal as useful recovery. Kallen's gear screen had zero effective healing.",
             "replies": [],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795990997000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795990937000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10190,
@@ -19527,11 +23098,15 @@ const threads = [
             "body": "Same with Follow-Up damage tags vs genuine events. Correcting window snapshots makes it easier to compare the right quantities.",
             "replies": [],
             "time": 3,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991117000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991057000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10192,
@@ -19548,11 +23123,15 @@ const threads = [
             "body": "Renault needs four-leaf spending and Basic-led play tested. I don't want our two Hunt units doing the same job.",
             "replies": [],
             "time": 1,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795991237000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991177000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10194,
@@ -19562,10 +23141,15 @@ const threads = [
         "body": "Let's get each slot an explicit retain, improve, rework or fix decision. A retain decision is valid. Pending is not a release decision.",
         "replies": [],
         "time": 0,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795991297000,
+        "timestampSource": "reconstructed"
       }
     ],
-    "media": "eq_forgotten"
+    "media": "eq_forgotten",
+    "createdAt": 1795989977000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795991297000
   },
   {
     "tab": "Carry falloff debate",
@@ -19596,7 +23180,9 @@ const threads = [
             "body": "Former? Check the dual-Elation receipts before speaking. We are CURRENTLY terrorizing it.",
             "replies": [],
             "time": 33,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993729000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10198,
@@ -19613,7 +23199,9 @@ const threads = [
                 "body": "the immortal enemy isn't stopping your attacks. your healer is",
                 "replies": [],
                 "time": 44,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994329000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10197,
@@ -19623,15 +23211,21 @@ const threads = [
                 "body": "Don't drag me into this again. You pressed the Ultimate and healed yourself.",
                 "replies": [],
                 "time": 32,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994329000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 4,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795994329000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795993729000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10206,
@@ -19655,7 +23249,9 @@ const threads = [
                 "body": "the actual rotation transformed at 496 both times. I am talking about the actual fucking character not your imaginary Basic ATK challenge",
                 "replies": [],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994329000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10203,
@@ -19672,7 +23268,9 @@ const threads = [
                     "body": "Thank you. Someone who can read two numbers without having a spiritual crisis.",
                     "replies": [],
                     "time": 28,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795993609000,
+                    "timestampSource": "reconstructed"
                   },
                   {
                     "id": 10202,
@@ -19682,15 +23280,21 @@ const threads = [
                     "body": "i can read 496 twice",
                     "replies": [],
                     "time": 10,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1795993969000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 16,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795993609000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 38,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795992889000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10205,
@@ -19701,11 +23305,15 @@ const threads = [
             "replies": [],
             "time": 43,
             "pinned": false,
-            "image": "cut_rx_lua3"
+            "image": "cut_rx_lua3",
+            "createdAt": 1795992889000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 28,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795992889000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10213,
@@ -19722,7 +23330,9 @@ const threads = [
             "body": "At this point I don't care if she clears at the same AV as long as I get to use the summons I pulled her for.",
             "replies": [],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795994089000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10208,
@@ -19732,7 +23342,9 @@ const threads = [
             "body": "Same. But if I spend six imaginary fortunes on Vows I'd like something more than a nice animation.",
             "replies": [],
             "time": 44,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795992349000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10212,
@@ -19749,7 +23361,9 @@ const threads = [
                 "body": "because the question is about expectations and relative decline. Lua has a completely different deployment curve.",
                 "replies": [],
                 "time": 30,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795993489000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10210,
@@ -19759,7 +23373,9 @@ const threads = [
                 "body": "That sounds like a very expensive way of saying my unit got there first.",
                 "replies": [],
                 "time": 31,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795993489000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10211,
@@ -19769,15 +23385,21 @@ const threads = [
                 "body": "Girl we can enjoy the cannon without fighting the elf every day",
                 "replies": [],
                 "time": 43,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795993489000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993489000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 37,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795992349000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10218,
@@ -19794,7 +23416,9 @@ const threads = [
             "body": "bro has been waiting for the endgame to stabilize since the first 250 AV study",
             "replies": [],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993309000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10217,
@@ -19811,7 +23435,9 @@ const threads = [
                 "body": "Fair. Grix should be good at Skills and Renault should be good at Basics. Stop trying to make both win the same test.",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994149000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10216,
@@ -19821,15 +23447,21 @@ const threads = [
                 "body": "do NOT put common sense under my joke i was enjoying myself",
                 "replies": [],
                 "time": 16,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795993609000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 21,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993309000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795993309000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10225,
@@ -19846,7 +23478,9 @@ const threads = [
             "body": "450 AV V0 personal 8.52M -> 9.00M, V6 10.48 -> 11.20. I still hate the Energy bar but at least completing a chain pays something back.",
             "replies": [],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993789000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10224,
@@ -19863,7 +23497,9 @@ const threads = [
                 "body": "9 million and you people still want buffs? my support does 0.2m",
                 "replies": [],
                 "time": 4,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994329000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10221,
@@ -19873,7 +23509,9 @@ const threads = [
                 "body": "A sustain slot's personal damage is not the baseline for a dedicated damage dealer. Please never design a tier list.",
                 "replies": [],
                 "time": 38,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795993789000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10222,
@@ -19883,7 +23521,9 @@ const threads = [
                 "body": "You can still ask whether the effort is disproportionate to the result. I don't want every unit to require an eight-step combo.",
                 "replies": [],
                 "time": 16,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795993789000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10223,
@@ -19893,15 +23533,21 @@ const threads = [
                 "body": "That last point is actually fair. I like the inputs but the UI needs to communicate the next step and Energy cost.",
                 "replies": [],
                 "time": 44,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795993789000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 18,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993789000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795993789000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10231,
@@ -19918,7 +23564,9 @@ const threads = [
             "body": "You finally learned the distinction. I'm proud of you.",
             "replies": [],
             "time": 39,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795994029000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10230,
@@ -19935,7 +23583,9 @@ const threads = [
                 "body": "why does every single conversation turn into you begging for a comparison with gremory",
                 "replies": [],
                 "time": 32,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994029000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10228,
@@ -19945,7 +23595,9 @@ const threads = [
                 "body": "because the image literally has both of them in it",
                 "replies": [],
                 "time": 31,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994029000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10229,
@@ -19955,15 +23607,21 @@ const threads = [
                 "body": "oh",
                 "replies": [],
                 "time": 27,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994029000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795994029000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795994029000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10234,
@@ -19980,7 +23638,9 @@ const threads = [
             "body": "He still cleared that finite two-wave comparison at 600 AV on both versions. Don't delete the Halo loop to make the short chart look prettier.",
             "replies": [],
             "time": 5,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795994269000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10233,
@@ -19990,11 +23650,15 @@ const threads = [
             "body": "Same problem with reactive kits. A roster ranking that ignores encounter structure will look very different to players who actually switch teams.",
             "replies": [],
             "time": 17,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795994029000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795994029000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10238,
@@ -20011,7 +23675,9 @@ const threads = [
             "body": "It isn't a power ranking. The collage is the image accompanying the question. The values are from different screenshots and the graphic is a UI concept.",
             "replies": [],
             "time": 30,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993729000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10236,
@@ -20021,7 +23687,9 @@ const threads = [
             "body": "i rank by aura and the elf is bankrupt",
             "replies": [],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993729000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10237,
@@ -20031,11 +23699,15 @@ const threads = [
             "body": "Your flair is Neutral because you cannot afford an agenda of your own.",
             "replies": [],
             "time": 42,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993729000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795993729000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10243,
@@ -20052,7 +23724,9 @@ const threads = [
             "body": "8.29M team vs 6.54M at V6. We still need matched authentic pressure, especially for the HP costs. Don't spend based on one held-out seed.",
             "replies": [],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993729000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10242,
@@ -20069,7 +23743,9 @@ const threads = [
                 "body": "Also test Noue instead of me if you want to preserve low HP. Shields could be a better pairing depending on pressure.",
                 "replies": [],
                 "time": 29,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795992949000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10241,
@@ -20079,15 +23755,21 @@ const threads = [
                 "body": "This is why I want a healer setting that lets me choose when to recover. Do not universally nerf healing for my guy.",
                 "replies": [],
                 "time": 13,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795993789000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 27,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795992949000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 27,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795992949000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10251,
@@ -20104,7 +23786,9 @@ const threads = [
             "body": "Forecast and Convergence need different visual states. A counter without a label makes a screenshot useless to someone who doesn't already know the kit.",
             "replies": [],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795994269000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10245,
@@ -20114,7 +23798,9 @@ const threads = [
             "body": "For Rien I want the active chain step, 28 Energy cost and whether the next input is legal. Doesn't need a giant glowing Iai symbol that obscures her face.",
             "replies": [],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795994269000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10246,
@@ -20124,7 +23810,9 @@ const threads = [
             "body": "PLEASE give Himi/Tulia independent readable turns and the actual Habari number. My two fish are practically running a second party under the party.",
             "replies": [],
             "time": 25,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795994269000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10250,
@@ -20141,7 +23829,9 @@ const threads = [
                 "body": "Stance and internal swap cooldown need to be distinct from regular party swap readiness.",
                 "replies": [],
                 "time": 36,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994269000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10248,
@@ -20151,7 +23841,9 @@ const threads = [
                 "body": "and make the fourth clover play a cash register sound. this is a serious UX proposal",
                 "replies": [],
                 "time": 23,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994269000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10249,
@@ -20161,15 +23853,21 @@ const threads = [
                 "body": "honestly the sound cue would help",
                 "replies": [],
                 "time": 28,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994269000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 36,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795994269000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795994269000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10256,
@@ -20186,7 +23884,9 @@ const threads = [
             "body": "You can offer simple characters without deleting the complicated ones. Kallen and Malcoda have readable support loops. Why take away Rien for people who enjoy her?",
             "replies": [],
             "time": 41,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993789000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10255,
@@ -20203,7 +23903,9 @@ const threads = [
                 "body": "The production workload argument is stronger than the casual-player argument. Smaller content scope could help. But the current owner has chosen to validate all 21 and the patch should honor that.",
                 "replies": [],
                 "time": 7,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795994149000,
+                "timestampSource": "reconstructed"
               },
               {
                 "id": 10254,
@@ -20213,15 +23915,21 @@ const threads = [
                 "body": "don't cut my general to give a resource icon two extra pixels",
                 "replies": [],
                 "time": 18,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1795993789000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993789000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795993789000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10259,
@@ -20238,7 +23946,9 @@ const threads = [
             "body": "Exactly. The lore still matters regardless of the test score.",
             "replies": [],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993009000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10258,
@@ -20248,11 +23958,15 @@ const threads = [
             "body": "yes and he still has the audacity to lose the spreadsheet",
             "replies": [],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1795993729000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 26,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1795993009000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10260,
@@ -20262,11 +23976,16 @@ const threads = [
         "body": "This is a fictional beta discussion and fan HUD concept. No official flagship designation, new tier ranking or UI redesign has been announced. The displayed values come from different supplied battle screenshots; the graphic is not a single party or benchmark. Keep real-person harassment out of the thread.",
         "replies": [],
         "time": 5,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1795994269000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1795991929000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1795994569000
   },
   {
     "tab": "Sortition edition 1",
@@ -20294,7 +24013,9 @@ const threads = [
             "body": "75/25 instead of 50/50? I can lose that. Watch me.",
             "replies": [],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033387000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10263,
@@ -20311,15 +24032,21 @@ const threads = [
                 "body": "we are about to experience generational wealth and still ask for apologems",
                 "replies": [],
                 "time": 36,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796033387000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033387000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033387000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10265,
@@ -20329,7 +24056,9 @@ const threads = [
         "body": "My girl is literally on the first dispatch. No rerun waiting room for me.",
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033147000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10266,
@@ -20346,11 +24075,15 @@ const threads = [
             "body": "Nexus Link phone menu, Sortition tile. Chronicle replaces the old Combat tile.",
             "replies": [],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033627000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033627000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10268,
@@ -20360,11 +24093,16 @@ const threads = [
         "body": "The institution has a history. I am glad it isn't just a cosmic lottery.",
         "replies": [],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033567000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796031827000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 2",
@@ -20393,7 +24131,9 @@ const threads = [
             "body": "You are the reason inflation exists.",
             "replies": [],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033147000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10271,
@@ -20417,19 +24157,27 @@ const threads = [
                     "body": "I reject this financial advice.",
                     "replies": [],
                     "time": 39,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1796033267000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 20,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796033267000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033267000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032907000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10274,
@@ -20439,7 +24187,9 @@ const threads = [
         "body": "Stillglass named for the Stillness. Government printing it at light speed.",
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032667000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10275,
@@ -20449,7 +24199,9 @@ const threads = [
         "body": "Existing saves get topped up once. Reloading is not an infinite money glitch.",
         "replies": [],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032487000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10276,
@@ -20459,11 +24211,16 @@ const threads = [
         "body": "3750 opportunities to acquire equipment for science.",
         "replies": [],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033447000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796031647000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 3",
@@ -20484,7 +24241,9 @@ const threads = [
         "body": "The seeded 200k simulation reports about 3.2% consolidated character top rarity. Approximately 80% featured among 5★ results in the simulation, not the chance on a fresh unguaranteed 5★.",
         "replies": [],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033507000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10278,
@@ -20508,15 +24267,21 @@ const threads = [
                 "body": "So I shouldn't touch it if I'm saving for Moyin. Got it.",
                 "replies": [],
                 "time": 25,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796033627000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033627000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033627000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10281,
@@ -20540,15 +24305,21 @@ const threads = [
                 "body": "I meant a beginner guarantee. Fair point.",
                 "replies": [],
                 "time": 29,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796033327000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 28,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033327000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033327000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10284,
@@ -20565,15 +24336,22 @@ const threads = [
             "body": "One Writ. New owner decision supersedes the old spec paragraph.",
             "replies": [],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033567000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033567000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032067000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 4",
@@ -20595,7 +24373,9 @@ const threads = [
         "body": "The nacre wax detail is fantastic. I want the physical stationery as merch.",
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032667000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10287,
@@ -20626,19 +24406,27 @@ const threads = [
                     "body": "Both of you are banned from the wine cellar.",
                     "replies": [],
                     "time": 43,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1796032727000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 21,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796032727000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796032727000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032727000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10291,
@@ -20655,15 +24443,22 @@ const threads = [
             "body": "The full review retains kit and gear. Wait for integrated build and check the actual Vows.",
             "replies": [],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796032667000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032487000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796031407000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 5",
@@ -20705,19 +24500,27 @@ const threads = [
                     "body": "Vindell choosing work rather than being assigned it hits harder now.",
                     "replies": [],
                     "time": 39,
-                    "pinned": false
+                    "pinned": false,
+                    "createdAt": 1796033447000,
+                    "timestampSource": "reconstructed"
                   }
                 ],
                 "time": 37,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796033447000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 17,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033447000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033447000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10297,
@@ -20727,7 +24530,9 @@ const threads = [
         "body": "Sol would absolutely argue about which registry is legitimate. Please don't make every priest a cartoon villain.",
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032967000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10298,
@@ -20751,15 +24556,21 @@ const threads = [
                 "body": "And the people stranded on the wrong side get a vote, I hope.",
                 "replies": [],
                 "time": 39,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796033507000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 10,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033507000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033507000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10301,
@@ -20769,11 +24580,16 @@ const threads = [
         "body": "Glad the manufacture and Principle relationship of Stillglass are open. Not every mineral needs a god.",
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033387000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796031647000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 6",
@@ -20795,7 +24611,9 @@ const threads = [
         "body": "The teapot cloud is the most Asteria thing I've seen. Let her be weird and curious.",
         "replies": [],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032787000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10303,
@@ -20812,11 +24630,15 @@ const threads = [
             "body": "The man wants one expedition with a first aid kit. Is that so much to ask?",
             "replies": [],
             "time": 11,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033327000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 24,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032547000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10305,
@@ -20840,15 +24662,21 @@ const threads = [
                 "body": "I can fix her. The debt is unrelated.",
                 "replies": [],
                 "time": 17,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796033207000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 30,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033207000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033207000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10308,
@@ -20858,7 +24686,9 @@ const threads = [
         "body": "Rien giving precise instructions about the noodle shop is excellent characterization.",
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033387000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10309,
@@ -20868,11 +24698,16 @@ const threads = [
         "body": "Noue's request actually gives you a choice. More of this please.",
         "replies": [],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032487000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032187000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 7",
@@ -20894,7 +24729,9 @@ const threads = [
         "body": "She's right. The state of this subreddit is evidence.",
         "replies": [],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033267000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10311,
@@ -20918,15 +24755,21 @@ const threads = [
                 "body": "The palace has an ink budget. The palace also has a child who refuses to sit still.",
                 "replies": [],
                 "time": 24,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796033147000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033147000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033087000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10314,
@@ -20936,11 +24779,16 @@ const threads = [
         "body": "Her letter signoff still uses Frost Weaver. Canonical registry says Canopy's Cold Bloom. Could be descriptive or stale text; worth flagging.",
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033387000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032547000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 8",
@@ -20961,7 +24809,9 @@ const threads = [
         "body": "I thought I needed ten of each. Thank you.",
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032967000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10316,
@@ -20971,7 +24821,9 @@ const threads = [
         "body": "One of each is sufficient. Without Writs the two Draws cost 320 Stillglass.",
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033627000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10317,
@@ -20981,7 +24833,9 @@ const threads = [
         "body": "The important feature to me is the quest engine. Now we can build objectives around real interactions.",
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033147000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10318,
@@ -20998,11 +24852,15 @@ const threads = [
             "body": "Good feature request. Haven't checked archive behavior in a browser.",
             "replies": [],
             "time": 25,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033747000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033747000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10320,
@@ -21019,15 +24877,22 @@ const threads = [
             "body": "It's the first commission. Let the framework exist for five minutes.",
             "replies": [],
             "time": 32,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033327000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033327000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032067000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 9",
@@ -21048,7 +24913,9 @@ const threads = [
         "body": "Fixed Next button is the bigger win. Don't make me hunt for the next click because a letter is longer.",
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033087000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10323,
@@ -21058,7 +24925,9 @@ const threads = [
         "body": "I want the ring ratchet sound to be a nasty mechanical clunk, not generic sparkles.",
         "replies": [],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033327000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10324,
@@ -21068,7 +24937,9 @@ const threads = [
         "body": "Reduced motion matters. Too many menus look like a GPU benchmark.",
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032667000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10325,
@@ -21078,7 +24949,9 @@ const threads = [
         "body": "Letter paper matching character regions would be nice. It's in the asset wishlist.",
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032667000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10326,
@@ -21095,15 +24968,22 @@ const threads = [
             "body": "He's literally light between worlds. The gold is branding.",
             "replies": [],
             "time": 27,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033327000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033327000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032367000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 10",
@@ -21124,7 +25004,9 @@ const threads = [
         "body": "Shared register acknowledges the map without collapsing the factions.",
         "replies": [],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033567000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10329,
@@ -21134,7 +25016,9 @@ const threads = [
         "body": "Her station and origin aren't the same thing. Good.",
         "replies": [],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032847000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10330,
@@ -21151,11 +25035,15 @@ const threads = [
             "body": "Targeted acquisition remains open. Featured regional doesn't mean a specific character guarantee.",
             "replies": [],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033267000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032487000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10332,
@@ -21165,7 +25053,9 @@ const threads = [
         "body": "I want future Nkabom characters to have their own register art.",
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032667000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10333,
@@ -21175,11 +25065,16 @@ const threads = [
         "body": "I will pull Free League even when financially stupid.",
         "replies": [],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033327000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032487000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 11",
@@ -21200,7 +25095,9 @@ const threads = [
         "body": "Ipheion for Lightning/DoT. Review candidate fixes V6 repayment floor; not merged yet.",
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033147000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10335,
@@ -21210,7 +25107,9 @@ const threads = [
         "body": "Kallen for resource economy and sustain. Try Serre + Ipheion + Asteria alongside him, assuming survival is adequate.",
         "replies": [],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033567000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10336,
@@ -21220,7 +25119,9 @@ const threads = [
         "body": "Banami for swaps and Basics. If you hate tracking AP you won't enjoy her no matter the tier.",
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033087000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10337,
@@ -21237,11 +25138,15 @@ const threads = [
             "body": "i asked for four stars not a hostage negotiation with your flair",
             "replies": [],
             "time": 24,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033747000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033747000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10339,
@@ -21251,11 +25156,16 @@ const threads = [
         "body": "Beta has a starting Vow floor of two. Test V0 with a deliberately configured profile.",
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033387000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032547000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 12",
@@ -21277,7 +25187,9 @@ const threads = [
         "body": "her biggest nerf is the camera being allowed to look at someone else",
         "replies": [],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033207000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10341,
@@ -21287,7 +25199,9 @@ const threads = [
         "body": "Science demands attention.",
         "replies": [],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032787000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10342,
@@ -21297,7 +25211,9 @@ const threads = [
         "body": "The real five star was the camera operator.",
         "replies": [],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033267000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10343,
@@ -21307,7 +25223,9 @@ const threads = [
         "body": "Camera recovery isn't damage scaling. Full Roster candidate retains her Elation budget separately.",
         "replies": [],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033507000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10344,
@@ -21317,11 +25235,16 @@ const threads = [
         "body": "Scroll preservation is quietly huge. I got tired of returning to the top every time I changed gear.",
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033627000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032787000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 13",
@@ -21342,7 +25265,9 @@ const threads = [
         "body": "Language that reflects what a creature actually is takes work. Generic challenge dialogue is easy.",
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033147000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10346,
@@ -21352,7 +25277,9 @@ const threads = [
         "body": "I want bosses to be hostile without every one sounding like an angry duke.",
         "replies": [],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032907000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10347,
@@ -21362,7 +25289,9 @@ const threads = [
         "body": "Automation skipping dialogue is good. Don't let line length alter AV comparisons.",
         "replies": [],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032907000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10348,
@@ -21372,11 +25301,16 @@ const threads = [
         "body": "Would love phase-specific dialogue eventually. Not announced yet.",
         "replies": [],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033747000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032907000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 14",
@@ -21397,7 +25331,9 @@ const threads = [
         "body": "I want hidden trails and crossings that aren't just corridors to a chest.",
         "replies": [],
         "time": 24,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032547000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10350,
@@ -21407,7 +25343,9 @@ const threads = [
         "body": "World streaming plus combat needs lifecycle tests. Enter and exit several fights, cross a boundary, check listeners and assets.",
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033627000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10351,
@@ -21417,7 +25355,9 @@ const threads = [
         "body": "Can we get an actual chapel interior someday? The Data Bank does a lot of work for locations we can't visit yet.",
         "replies": [],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032787000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10352,
@@ -21427,7 +25367,9 @@ const threads = [
         "body": "Please don't add daily chores that take 45 minutes.",
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033147000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10353,
@@ -21437,11 +25379,16 @@ const threads = [
         "body": "The regions have different histories. Environmental storytelling should be different too.",
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033147000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032547000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 15",
@@ -21462,7 +25409,9 @@ const threads = [
         "body": "The 450 AV table uses different teams per character. Ranking team totals as a universal tier list is bad methodology.",
         "replies": [],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033267000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10355,
@@ -21472,7 +25421,9 @@ const threads = [
         "body": "The 1050 AV Delia 10x HP sandbox isn't a canonical clear. Good evidence hygiene.",
         "replies": [],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032607000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10356,
@@ -21489,11 +25440,15 @@ const threads = [
             "body": "Yes. The missing impact was a bug. We have been fighting with a broken button.",
             "replies": [],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796032847000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032847000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10358,
@@ -21503,7 +25458,9 @@ const threads = [
         "body": "The extra 189,399 in Iai-only was an extra real-time Basic and P2 copy. Combined refunds weren't secretly nerfing her.",
         "replies": [],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033447000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10359,
@@ -21513,7 +25470,9 @@ const threads = [
         "body": "Gremory retains her kit. Please update the 14-page indictment.",
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032967000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10360,
@@ -21523,11 +25482,16 @@ const threads = [
         "body": "Asteria wording and duo gear synergy are subsequent owner directions, not certified by old checks.",
         "replies": [],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032487000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032487000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 16",
@@ -21549,7 +25513,9 @@ const threads = [
         "body": "Finally a V6 payoff that survives longer than one attack.",
         "replies": [],
         "time": 24,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032547000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10362,
@@ -21559,7 +25525,9 @@ const threads = [
         "body": "Hanae economy stayed improved too. Summon nation is eating.",
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033087000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10363,
@@ -21576,11 +25544,15 @@ const threads = [
             "body": "Canonical gear retained in report. Need the build-review file to verify exact recommendations. Percentages aren't set rankings.",
             "replies": [],
             "time": 28,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033087000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033087000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10365,
@@ -21597,15 +25569,22 @@ const threads = [
             "body": "Thank you, Your Highness.",
             "replies": [],
             "time": 15,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033807000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033807000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032307000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 17",
@@ -21627,7 +25606,9 @@ const threads = [
         "body": "Congrats on finding the Z key.",
         "replies": [],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033807000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10368,
@@ -21637,7 +25618,9 @@ const threads = [
         "body": "A meaningful Basic spender instead of a weaker Skill carry. Four-leaf cost still matters.",
         "replies": [],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033567000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10369,
@@ -21647,7 +25630,9 @@ const threads = [
         "body": "Finally a carry who uses my Basic buffs without pretending his entire kit is a Skill.",
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033627000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10370,
@@ -21671,19 +25656,28 @@ const threads = [
                 "body": "And you are the reason I write guides.",
                 "replies": [],
                 "time": 37,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796033567000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 31,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033567000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033567000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796031767000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 18",
@@ -21704,7 +25698,9 @@ const threads = [
         "body": "Field Trip plus Farewell could restore 3 AP and 1 SP on an eligible internal Tag, if limits and caps permit.",
         "replies": [],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033747000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10374,
@@ -21721,11 +25717,15 @@ const threads = [
             "body": "That's the gimmick. Two characters share equipment; incoming one gets the bonus.",
             "replies": [],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033087000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033087000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10376,
@@ -21742,11 +25742,15 @@ const threads = [
             "body": "Explicitly separate in the owner instruction.",
             "replies": [],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033267000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032787000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10378,
@@ -21763,15 +25767,22 @@ const threads = [
             "body": "No. Wait for integration tests.",
             "replies": [],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033507000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033507000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032667000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 19",
@@ -21792,7 +25803,9 @@ const threads = [
         "body": "Artwork available for future variant registers doesn't establish a release date or approved playable version.",
         "replies": [],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033327000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10381,
@@ -21802,7 +25815,9 @@ const threads = [
         "body": "Adult Lua mains will be insufferable. I will be one of them.",
         "replies": [],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032847000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10382,
@@ -21812,7 +25827,9 @@ const threads = [
         "body": "Execution Mode splash exists. We don't need to split the current kit into two units.",
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033147000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10383,
@@ -21829,11 +25846,15 @@ const threads = [
             "body": "your source is a folder name",
             "replies": [],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033267000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033267000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10385,
@@ -21843,11 +25864,16 @@ const threads = [
         "body": "Fictional speculation. No verified new unit release or dispatch schedule.",
         "replies": [],
         "time": 4,
-        "pinned": true
+        "pinned": true,
+        "createdAt": 1796033747000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032847000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 20",
@@ -21869,7 +25895,9 @@ const threads = [
         "body": "Gremory's holo letterhead needs glitter and an unreadable waiver at the bottom.",
         "replies": [],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033267000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10387,
@@ -21879,7 +25907,9 @@ const threads = [
         "body": "Noue should use simple paper. The person asking for help is the emphasis.",
         "replies": [],
         "time": 24,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032547000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10388,
@@ -21889,7 +25919,9 @@ const threads = [
         "body": "Frost wax with woven crescent, fine pen strokes, a tiny botanical margin.",
         "replies": [],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033027000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10389,
@@ -21899,7 +25931,9 @@ const threads = [
         "body": "Rien's is plain text. Please don't turn it into RGB gamer wallpaper.",
         "replies": [],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033447000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10390,
@@ -21909,11 +25943,16 @@ const threads = [
         "body": "Grix's torn paper makes him more likeable than a dramatic bloodstained envelope would.",
         "replies": [],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033327000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032547000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 21",
@@ -21934,7 +25973,9 @@ const threads = [
         "body": "Build meaningful travel and reasons to revisit regions.",
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032667000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10392,
@@ -21944,7 +25985,9 @@ const threads = [
         "body": "Acquisition is necessary for the intended game. Doesn't mean it has to dominate the roadmap.",
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033627000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10393,
@@ -21954,7 +25997,9 @@ const threads = [
         "body": "Letters give quest hooks. Noue's missing traveler is a possible story direction, not a currently implemented quest.",
         "replies": [],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033807000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10394,
@@ -21964,7 +26009,9 @@ const threads = [
         "body": "i am begging the developers to let me go outside so i can stop calculating AV in my bedroom",
         "replies": [],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033747000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10395,
@@ -21974,11 +26021,16 @@ const threads = [
         "body": "Integration first. Combat state needs to survive world transitions.",
         "replies": [],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033027000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032667000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 22",
@@ -21999,7 +26051,9 @@ const threads = [
         "body": "No. Roster stays unlocked. First contact records message; repeat can raise Vow, at V6 you get a Writ.",
         "replies": [],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033567000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10397,
@@ -22009,7 +26063,9 @@ const threads = [
         "body": "Consignment gives a separate Lv1 R1 copy. Doesn't automatically refine an equipped item.",
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032667000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10398,
@@ -22019,7 +26075,9 @@ const threads = [
         "body": "Stillglass persists through nexus.sortition.v1. Progression and gear retain their existing save owners.",
         "replies": [],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032787000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10399,
@@ -22029,7 +26087,9 @@ const threads = [
         "body": "Thanks, thought new phone menu meant reset.",
         "replies": [],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033507000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10400,
@@ -22039,11 +26099,16 @@ const threads = [
         "body": "Never reset data just to test a grant on a save you care about.",
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033087000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032667000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 23",
@@ -22064,7 +26129,9 @@ const threads = [
         "body": "This is why reading the V6 text and assuming it works is a dangerous hobby.",
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033147000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10402,
@@ -22074,7 +26141,9 @@ const threads = [
         "body": "Previously ordinary 50% coefficient could multiply the minimum down. This is a correction, not an extra separate payout.",
         "replies": [],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032847000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10403,
@@ -22091,15 +26160,22 @@ const threads = [
             "body": "Yes. Asteria and Serre make sense; Kallen for sustain. Resistances and seal uptime matter.",
             "replies": [],
             "time": 21,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033567000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033567000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032727000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 24",
@@ -22120,7 +26196,9 @@ const threads = [
         "body": "I wanted the actual advertised V6 for months.",
         "replies": [],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033027000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10406,
@@ -22130,7 +26208,9 @@ const threads = [
         "body": "Temporary AP has lifecycle rules. Don't count it as permanent AP generation.",
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032667000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10407,
@@ -22140,7 +26220,9 @@ const threads = [
         "body": "Shields instead of overhealing my low HP carry? I'm listening.",
         "replies": [],
         "time": 24,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032547000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10408,
@@ -22150,11 +26232,16 @@ const threads = [
         "body": "The priest will protect your ridiculous HP threshold.",
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032967000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032547000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 25",
@@ -22176,7 +26263,9 @@ const threads = [
         "body": "The servants union asks that all six impacts be counted as work.",
         "replies": [],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033327000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10410,
@@ -22193,11 +26282,15 @@ const threads = [
             "body": "Test resource use and genuine companion event ownership. More hits don't automatically mean more independent triggers.",
             "replies": [],
             "time": 22,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796032667000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032487000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10412,
@@ -22214,15 +26307,22 @@ const threads = [
             "body": "saved",
             "replies": [],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796032787000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032727000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032487000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 26",
@@ -22244,7 +26344,9 @@ const threads = [
         "body": "At least the four star remains a viable option. I want the signature to have a reason to exist.",
         "replies": [],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033447000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10415,
@@ -22254,7 +26356,9 @@ const threads = [
         "body": "Matched pressure and HP at settlement are key. Prepared team totals don't answer every fight.",
         "replies": [],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032847000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10416,
@@ -22278,19 +26382,28 @@ const threads = [
                 "body": "I quit.",
                 "replies": [],
                 "time": 39,
-                "pinned": false
+                "pinned": false,
+                "createdAt": 1796033747000,
+                "timestampSource": "reconstructed"
               }
             ],
             "time": 17,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033747000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033747000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796031647000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 27",
@@ -22312,7 +26425,9 @@ const threads = [
         "body": "Need to test that delay survives normal rescheduling. Text correction alone isn't acceptance.",
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033147000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10420,
@@ -22329,11 +26444,15 @@ const threads = [
             "body": "Yes, assuming eligible trigger and no immunity. The full interval basis gives 15 AV.",
             "replies": [],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033687000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033687000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10422,
@@ -22350,15 +26469,22 @@ const threads = [
             "body": "Correct. Doomsday Device isn't the canonical title.",
             "replies": [],
             "time": 14,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796033147000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032487000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032487000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Sortition edition 28",
@@ -22379,7 +26505,9 @@ const threads = [
         "body": "Dividends of the Deep is the registry's canonical name. Tideborne Invitation is the implemented dispatch.",
         "replies": [],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032607000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10425,
@@ -22389,7 +26517,9 @@ const threads = [
         "body": "Would love a letter archive by character someday.",
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796033387000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10426,
@@ -22406,15 +26536,22 @@ const threads = [
             "body": "Characters = Correspondence. Gear = Consignment. That's the useful distinction.",
             "replies": [],
             "time": 31,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796032667000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796032667000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796032127000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796033987000
   },
   {
     "tab": "Integration review 1",
@@ -22435,7 +26572,9 @@ const threads = [
         "score": 212,
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037978000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10429,
@@ -22445,7 +26584,9 @@ const threads = [
         "score": 189,
         "replies": [],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037918000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10430,
@@ -22455,11 +26596,16 @@ const threads = [
         "score": 175,
         "replies": [],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037858000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796037858000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796038998000
   },
   {
     "tab": "Integration review 2",
@@ -22480,7 +26626,9 @@ const threads = [
         "score": 144,
         "replies": [],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038938000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10432,
@@ -22490,7 +26638,9 @@ const threads = [
         "score": 93,
         "replies": [],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038878000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10433,
@@ -22500,11 +26650,16 @@ const threads = [
         "score": 67,
         "replies": [],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038818000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038818000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796038998000
   },
   {
     "tab": "Integration review 3",
@@ -22525,7 +26680,9 @@ const threads = [
         "score": 104,
         "replies": [],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038758000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10435,
@@ -22535,11 +26692,16 @@ const threads = [
         "score": 78,
         "replies": [],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038698000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038698000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796038998000
   },
   {
     "tab": "Integration review 4",
@@ -22560,7 +26722,9 @@ const threads = [
         "score": 86,
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038638000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10437,
@@ -22570,11 +26734,16 @@ const threads = [
         "score": 65,
         "replies": [],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038578000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038578000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796038998000
   },
   {
     "tab": "Integration review 5",
@@ -22595,7 +26764,9 @@ const threads = [
         "score": 74,
         "replies": [],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038518000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10439,
@@ -22605,11 +26776,16 @@ const threads = [
         "score": 93,
         "replies": [],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038458000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038458000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796038998000
   },
   {
     "tab": "Integration review 6",
@@ -22630,7 +26806,9 @@ const threads = [
         "score": 107,
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038398000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10441,
@@ -22640,11 +26818,16 @@ const threads = [
         "score": 81,
         "replies": [],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038338000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038338000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796038998000
   },
   {
     "tab": "Integration review 7",
@@ -22665,7 +26848,9 @@ const threads = [
         "score": 63,
         "replies": [],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038278000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10443,
@@ -22675,11 +26860,16 @@ const threads = [
         "score": 53,
         "replies": [],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038218000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038218000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796038998000
   },
   {
     "tab": "Integration review 8",
@@ -22700,7 +26890,9 @@ const threads = [
         "score": 81,
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038158000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10445,
@@ -22710,11 +26902,16 @@ const threads = [
         "score": 22,
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038098000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038098000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796038998000
   },
   {
     "tab": "Integration review 9",
@@ -22735,7 +26932,9 @@ const threads = [
         "score": 97,
         "replies": [],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038038000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10447,
@@ -22745,7 +26944,9 @@ const threads = [
         "score": 122,
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037978000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10448,
@@ -22755,11 +26956,16 @@ const threads = [
         "score": 49,
         "replies": [],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037918000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796037918000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796038998000
   },
   {
     "tab": "Integration review 10",
@@ -22780,7 +26986,9 @@ const threads = [
         "score": 88,
         "replies": [],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037858000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10450,
@@ -22790,7 +26998,9 @@ const threads = [
         "score": 73,
         "replies": [],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038938000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10451,
@@ -22800,11 +27010,16 @@ const threads = [
         "score": 106,
         "replies": [],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038878000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796037858000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796038998000
   },
   {
     "tab": "Night shift 1",
@@ -22832,11 +27047,15 @@ const threads = [
             "score": 43,
             "replies": [],
             "time": 11,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796038562000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038502000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10454,
@@ -22846,7 +27065,9 @@ const threads = [
         "score": 168,
         "replies": [],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038442000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10455,
@@ -22856,7 +27077,9 @@ const threads = [
         "score": 91,
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038382000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10456,
@@ -22866,11 +27089,16 @@ const threads = [
         "score": 77,
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038322000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038322000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 2",
@@ -22898,7 +27126,9 @@ const threads = [
             "score": 61,
             "replies": [],
             "time": 16,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796038262000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10458,
@@ -22908,11 +27138,15 @@ const threads = [
             "score": 44,
             "replies": [],
             "time": 17,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796038202000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038142000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10460,
@@ -22922,7 +27156,9 @@ const threads = [
         "score": 81,
         "replies": [],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038082000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10461,
@@ -22932,11 +27168,16 @@ const threads = [
         "score": 53,
         "replies": [],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038022000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038022000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 3",
@@ -22964,11 +27205,15 @@ const threads = [
             "score": 65,
             "replies": [],
             "time": 21,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796037962000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037902000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10464,
@@ -22978,7 +27223,9 @@ const threads = [
         "score": 95,
         "replies": [],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037842000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10465,
@@ -22988,7 +27235,9 @@ const threads = [
         "score": 84,
         "replies": [],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796039162000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10466,
@@ -22998,11 +27247,16 @@ const threads = [
         "score": 27,
         "replies": [],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796039102000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796037842000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 4",
@@ -23023,7 +27277,9 @@ const threads = [
         "score": 72,
         "replies": [],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796039042000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10468,
@@ -23033,7 +27289,9 @@ const threads = [
         "score": 101,
         "replies": [],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038982000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10469,
@@ -23043,12 +27301,17 @@ const threads = [
         "score": 32,
         "replies": [],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038922000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_asteria2"
+    "media": "cut_asteria2",
+    "createdAt": 1796038922000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 5",
@@ -23076,7 +27339,9 @@ const threads = [
             "score": 67,
             "replies": [],
             "time": 6,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796038862000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10471,
@@ -23086,11 +27351,15 @@ const threads = [
             "score": 83,
             "replies": [],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796038802000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038742000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10473,
@@ -23100,7 +27369,9 @@ const threads = [
         "score": 125,
         "replies": [],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038682000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10474,
@@ -23110,7 +27381,9 @@ const threads = [
         "score": 93,
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038622000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10475,
@@ -23120,11 +27393,16 @@ const threads = [
         "score": 74,
         "replies": [],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038562000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038562000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 6",
@@ -23152,11 +27430,15 @@ const threads = [
             "score": 57,
             "replies": [],
             "time": 12,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796038502000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038442000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10478,
@@ -23166,7 +27448,9 @@ const threads = [
         "score": 98,
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038382000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10479,
@@ -23176,7 +27460,9 @@ const threads = [
         "score": 69,
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038322000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10480,
@@ -23186,12 +27472,17 @@ const threads = [
         "score": 11,
         "replies": [],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038262000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_renault4"
+    "media": "cut_renault4",
+    "createdAt": 1796038262000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 7",
@@ -23212,7 +27503,9 @@ const threads = [
         "score": 112,
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038202000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10482,
@@ -23222,7 +27515,9 @@ const threads = [
         "score": 86,
         "replies": [],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038142000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10484,
@@ -23239,15 +27534,22 @@ const threads = [
             "score": 39,
             "replies": [],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796038082000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038022000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038022000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 8",
@@ -23268,7 +27570,9 @@ const threads = [
         "score": 88,
         "replies": [],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037962000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10486,
@@ -23278,7 +27582,9 @@ const threads = [
         "score": 53,
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037902000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10487,
@@ -23288,12 +27594,17 @@ const threads = [
         "score": 65,
         "replies": [],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037842000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_moyin2"
+    "media": "cut_moyin2",
+    "createdAt": 1796037842000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 9",
@@ -23314,7 +27625,9 @@ const threads = [
         "score": 82,
         "replies": [],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796039162000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10489,
@@ -23324,7 +27637,9 @@ const threads = [
         "score": 54,
         "replies": [],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796039102000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10490,
@@ -23334,12 +27649,17 @@ const threads = [
         "score": 36,
         "replies": [],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796039042000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_malcoda2"
+    "media": "cut_malcoda2",
+    "createdAt": 1796039042000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 10",
@@ -23360,7 +27680,9 @@ const threads = [
         "score": 67,
         "replies": [],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038982000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10492,
@@ -23370,7 +27692,9 @@ const threads = [
         "score": 75,
         "replies": [],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038922000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10493,
@@ -23380,12 +27704,17 @@ const threads = [
         "score": 55,
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038862000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_gremory2"
+    "media": "cut_gremory2",
+    "createdAt": 1796038862000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 11",
@@ -23406,7 +27735,9 @@ const threads = [
         "score": 127,
         "replies": [],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038802000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10495,
@@ -23416,7 +27747,9 @@ const threads = [
         "score": 54,
         "replies": [],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038742000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10496,
@@ -23426,7 +27759,9 @@ const threads = [
         "score": 95,
         "replies": [],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038682000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10497,
@@ -23436,11 +27771,16 @@ const threads = [
         "score": 76,
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038622000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038622000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 12",
@@ -23468,11 +27808,15 @@ const threads = [
             "score": 33,
             "replies": [],
             "time": 11,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796038562000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038502000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10500,
@@ -23482,7 +27826,9 @@ const threads = [
         "score": 48,
         "replies": [],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038442000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10501,
@@ -23492,12 +27838,17 @@ const threads = [
         "score": 44,
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038382000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_lua4"
+    "media": "cut_lua4",
+    "createdAt": 1796038382000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 13",
@@ -23518,7 +27869,9 @@ const threads = [
         "score": 84,
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038322000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10503,
@@ -23528,7 +27881,9 @@ const threads = [
         "score": 70,
         "replies": [],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038262000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10504,
@@ -23538,11 +27893,16 @@ const threads = [
         "score": 51,
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038202000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038202000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 14",
@@ -23563,7 +27923,9 @@ const threads = [
         "score": 62,
         "replies": [],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038142000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10506,
@@ -23573,7 +27935,9 @@ const threads = [
         "score": 85,
         "replies": [],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038082000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10507,
@@ -23583,12 +27947,17 @@ const threads = [
         "score": 42,
         "replies": [],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038022000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_nsoasc"
+    "media": "cut_nsoasc",
+    "createdAt": 1796038022000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 15",
@@ -23609,7 +27978,9 @@ const threads = [
         "score": 84,
         "replies": [],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037962000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10509,
@@ -23619,7 +27990,9 @@ const threads = [
         "score": 68,
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037902000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10510,
@@ -23629,12 +28002,17 @@ const threads = [
         "score": 55,
         "replies": [],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796037842000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_lua2"
+    "media": "cut_lua2",
+    "createdAt": 1796037842000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 16",
@@ -23655,7 +28033,9 @@ const threads = [
         "score": 76,
         "replies": [],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796039162000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10512,
@@ -23665,7 +28045,9 @@ const threads = [
         "score": 89,
         "replies": [],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796039102000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10513,
@@ -23675,11 +28057,16 @@ const threads = [
         "score": 57,
         "replies": [],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796039042000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796039042000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 17",
@@ -23700,7 +28087,9 @@ const threads = [
         "score": 61,
         "replies": [],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038982000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10515,
@@ -23710,7 +28099,9 @@ const threads = [
         "score": 74,
         "replies": [],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038922000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10516,
@@ -23720,11 +28111,16 @@ const threads = [
         "score": 39,
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038862000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038862000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 18",
@@ -23752,7 +28148,9 @@ const threads = [
             "score": 99,
             "replies": [],
             "time": 7,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796038802000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10518,
@@ -23762,11 +28160,15 @@ const threads = [
             "score": 67,
             "replies": [],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796038742000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038682000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10520,
@@ -23776,7 +28178,9 @@ const threads = [
         "score": 55,
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038622000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10521,
@@ -23786,11 +28190,16 @@ const threads = [
         "score": 86,
         "replies": [],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038562000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038562000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 19",
@@ -23811,7 +28220,9 @@ const threads = [
         "score": 67,
         "replies": [],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038502000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10523,
@@ -23821,7 +28232,9 @@ const threads = [
         "score": 92,
         "replies": [],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038442000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10524,
@@ -23831,11 +28244,16 @@ const threads = [
         "score": 54,
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038382000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038382000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Night shift 20",
@@ -23856,7 +28274,9 @@ const threads = [
         "score": 83,
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038322000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10526,
@@ -23866,7 +28286,9 @@ const threads = [
         "score": 76,
         "replies": [],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038262000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10527,
@@ -23876,11 +28298,16 @@ const threads = [
         "score": 65,
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796038202000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796038202000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796039222000
   },
   {
     "tab": "Different perspectives 1",
@@ -23901,7 +28328,9 @@ const threads = [
         "score": 39,
         "replies": [],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055716000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10530,
@@ -23918,11 +28347,15 @@ const threads = [
             "score": 21,
             "replies": [],
             "time": 3,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796055656000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055596000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10531,
@@ -23932,7 +28365,9 @@ const threads = [
         "score": 52,
         "replies": [],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055536000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10532,
@@ -23942,12 +28377,17 @@ const threads = [
         "score": 28,
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055476000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_rien1"
+    "media": "cut_rien1",
+    "createdAt": 1796055476000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 2",
@@ -23968,7 +28408,9 @@ const threads = [
         "score": 47,
         "replies": [],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055416000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10535,
@@ -23985,11 +28427,15 @@ const threads = [
             "score": 33,
             "replies": [],
             "time": 8,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796055356000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055296000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10536,
@@ -23999,7 +28445,9 @@ const threads = [
         "score": 25,
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055236000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10537,
@@ -24009,11 +28457,16 @@ const threads = [
         "score": 34,
         "replies": [],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055176000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796055176000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 3",
@@ -24034,7 +28487,9 @@ const threads = [
         "score": 63,
         "replies": [],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055116000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10540,
@@ -24051,11 +28506,15 @@ const threads = [
             "score": 19,
             "replies": [],
             "time": 13,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796055056000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054996000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10541,
@@ -24065,7 +28524,9 @@ const threads = [
         "score": 45,
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054936000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10542,
@@ -24075,11 +28536,16 @@ const threads = [
         "score": 29,
         "replies": [],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054876000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796054876000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 4",
@@ -24100,7 +28566,9 @@ const threads = [
         "score": 32,
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054816000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10544,
@@ -24110,7 +28578,9 @@ const threads = [
         "score": 27,
         "replies": [],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054756000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10545,
@@ -24120,7 +28590,9 @@ const threads = [
         "score": 39,
         "replies": [],
         "time": 19,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054696000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10546,
@@ -24130,12 +28602,17 @@ const threads = [
         "score": 18,
         "replies": [],
         "time": 20,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054636000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_hanae2"
+    "media": "cut_hanae2",
+    "createdAt": 1796054636000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 5",
@@ -24156,7 +28633,9 @@ const threads = [
         "score": 42,
         "replies": [],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054576000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10548,
@@ -24166,7 +28645,9 @@ const threads = [
         "score": 28,
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054516000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10549,
@@ -24176,7 +28657,9 @@ const threads = [
         "score": 19,
         "replies": [],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054456000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10550,
@@ -24186,12 +28669,17 @@ const threads = [
         "score": 36,
         "replies": [],
         "time": 24,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054396000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_planos1"
+    "media": "cut_planos1",
+    "createdAt": 1796054396000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 6",
@@ -24212,7 +28700,9 @@ const threads = [
         "score": 96,
         "replies": [],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054336000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10553,
@@ -24229,11 +28719,15 @@ const threads = [
             "score": 31,
             "replies": [],
             "time": 26,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796054276000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 27,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054216000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10554,
@@ -24243,7 +28737,9 @@ const threads = [
         "score": 42,
         "replies": [],
         "time": 28,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054156000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10555,
@@ -24253,11 +28749,16 @@ const threads = [
         "score": 28,
         "replies": [],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054096000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796054096000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 7",
@@ -24278,7 +28779,9 @@ const threads = [
         "score": 39,
         "replies": [],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055776000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10557,
@@ -24288,7 +28791,9 @@ const threads = [
         "score": 52,
         "replies": [],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055716000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10558,
@@ -24298,7 +28803,9 @@ const threads = [
         "score": 29,
         "replies": [],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055656000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10559,
@@ -24308,12 +28815,17 @@ const threads = [
         "score": 22,
         "replies": [],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055596000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_astarte1"
+    "media": "cut_astarte1",
+    "createdAt": 1796055596000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 8",
@@ -24334,7 +28846,9 @@ const threads = [
         "score": 91,
         "replies": [],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055536000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10561,
@@ -24344,7 +28858,9 @@ const threads = [
         "score": 48,
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055476000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10562,
@@ -24354,7 +28870,9 @@ const threads = [
         "score": 36,
         "replies": [],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055416000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10563,
@@ -24364,7 +28882,9 @@ const threads = [
         "score": 63,
         "replies": [],
         "time": 8,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055356000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10564,
@@ -24374,11 +28894,16 @@ const threads = [
         "score": 29,
         "replies": [],
         "time": 9,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055296000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796055296000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 9",
@@ -24399,7 +28924,9 @@ const threads = [
         "score": 53,
         "replies": [],
         "time": 10,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055236000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10566,
@@ -24409,7 +28936,9 @@ const threads = [
         "score": 37,
         "replies": [],
         "time": 11,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055176000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10567,
@@ -24419,7 +28948,9 @@ const threads = [
         "score": 31,
         "replies": [],
         "time": 12,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055116000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10568,
@@ -24429,11 +28960,16 @@ const threads = [
         "score": 24,
         "replies": [],
         "time": 13,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055056000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796055056000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 10",
@@ -24454,7 +28990,9 @@ const threads = [
         "score": 43,
         "replies": [],
         "time": 14,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054996000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10570,
@@ -24464,7 +29002,9 @@ const threads = [
         "score": 32,
         "replies": [],
         "time": 15,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054936000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10571,
@@ -24474,7 +29014,9 @@ const threads = [
         "score": 28,
         "replies": [],
         "time": 16,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054876000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10572,
@@ -24484,12 +29026,17 @@ const threads = [
         "score": 34,
         "replies": [],
         "time": 17,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054816000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_asteria2"
+    "media": "cut_asteria2",
+    "createdAt": 1796054816000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 11",
@@ -24510,7 +29057,9 @@ const threads = [
         "score": 88,
         "replies": [],
         "time": 18,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054756000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10576,
@@ -24527,7 +29076,9 @@ const threads = [
             "score": 72,
             "replies": [],
             "time": 19,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796054696000,
+            "timestampSource": "reconstructed"
           },
           {
             "id": 10575,
@@ -24537,11 +29088,15 @@ const threads = [
             "score": 43,
             "replies": [],
             "time": 20,
-            "pinned": false
+            "pinned": false,
+            "createdAt": 1796054636000,
+            "timestampSource": "reconstructed"
           }
         ],
         "time": 21,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054576000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10577,
@@ -24551,7 +29106,9 @@ const threads = [
         "score": 46,
         "replies": [],
         "time": 22,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054516000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10578,
@@ -24561,11 +29118,16 @@ const threads = [
         "score": 119,
         "replies": [],
         "time": 23,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054456000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796054456000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 12",
@@ -24586,7 +29148,9 @@ const threads = [
         "score": 46,
         "replies": [],
         "time": 24,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054396000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10580,
@@ -24596,7 +29160,9 @@ const threads = [
         "score": 38,
         "replies": [],
         "time": 25,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054336000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10581,
@@ -24606,7 +29172,9 @@ const threads = [
         "score": 29,
         "replies": [],
         "time": 26,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054276000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10582,
@@ -24616,11 +29184,16 @@ const threads = [
         "score": 52,
         "replies": [],
         "time": 27,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054216000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796054216000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 13",
@@ -24641,7 +29214,9 @@ const threads = [
         "score": 52,
         "replies": [],
         "time": 28,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054156000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10584,
@@ -24651,7 +29226,9 @@ const threads = [
         "score": 63,
         "replies": [],
         "time": 29,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796054096000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10585,
@@ -24661,7 +29238,9 @@ const threads = [
         "score": 74,
         "replies": [],
         "time": 1,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055776000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10586,
@@ -24671,12 +29250,17 @@ const threads = [
         "score": 28,
         "replies": [],
         "time": 2,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055716000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
     "archived": false,
-    "media": "cut_atena3"
+    "media": "cut_atena3",
+    "createdAt": 1796054096000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   },
   {
     "tab": "Different perspectives 14",
@@ -24697,7 +29281,9 @@ const threads = [
         "score": 51,
         "replies": [],
         "time": 3,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055656000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10588,
@@ -24707,7 +29293,9 @@ const threads = [
         "score": 45,
         "replies": [],
         "time": 4,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055596000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10589,
@@ -24717,7 +29305,9 @@ const threads = [
         "score": 37,
         "replies": [],
         "time": 5,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055536000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10590,
@@ -24727,7 +29317,9 @@ const threads = [
         "score": 32,
         "replies": [],
         "time": 6,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055476000,
+        "timestampSource": "reconstructed"
       },
       {
         "id": 10591,
@@ -24737,10 +29329,15 @@ const threads = [
         "score": 24,
         "replies": [],
         "time": 7,
-        "pinned": false
+        "pinned": false,
+        "createdAt": 1796055416000,
+        "timestampSource": "reconstructed"
       }
     ],
     "age": 0,
-    "archived": false
+    "archived": false,
+    "createdAt": 1796055416000,
+    "timestampSource": "reconstructed",
+    "publishedAt": 1796055836000
   }
 ];
