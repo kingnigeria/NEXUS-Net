@@ -45,7 +45,7 @@ function create({client,storage,clock=()=>Date.now(),ask=msg=>confirm(msg)}){
   else{result=await client.from('nexus_accounts').update({state:snapshot,revision:base+1,updated_at:new Date(clock()).toISOString()}).eq('user_id',user.id).eq('revision',base).select('revision').maybeSingle()}
   if(result.error){if(result.error.code==='23505'){conflict=true;say('Cloud account already exists. Export local backup before resolving.');return false}throw result.error}
   if(!result.data){conflict=true;say('Another device saved first. Local changes preserved; export before resolving.');return false}
-  cache.revision=Number(result.data.revision);cache.dirty=JSON.stringify(cache.state)!==JSON.stringify(snapshot);saveCache();return true
+  if(storage.getItem(cacheKey())!==knownRaw){conflict=true;storage.setItem(cacheKey()+':conflict:'+clock(),JSON.stringify({format:'nexus-net-backup-v1',data:cache.state}));say('Another tab changed the cache during sync. Cloud write completed, local recovery copy retained. Reload before continuing.');return false}cache.revision=Number(result.data.revision);cache.dirty=JSON.stringify(cache.state)!==JSON.stringify(snapshot);saveCache();return true
  }
  async function sync(){
   if(!user||!client||busy||conflict||remoteAhead||stopped)return false;busy=true;
