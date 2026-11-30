@@ -7,7 +7,8 @@ const clean=(x,n)=>String(x??'').trim().slice(0,n), roles=['','Game Dev','Beta T
 const uid=()=>Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12);
 const empty=()=>({version:VERSION,accountId:uid(),profile:{username:'You',displayName:'',main:'Neutral',bio:'',role:'',auto:true},posts:[],comments:[],jobs:[],notices:[],applied:[],seq:0});
 const flat=cs=>cs.flatMap(c=>[c,...flat(c.replies||[])]);
-function create({threads,assets,storage,now=()=>Date.now(),random=Math.random}){
+function create({threads,assets,storage,now=()=>Date.now(),random=Math.random,isVerifiedDeveloper=()=>false}){
+ const roleAllowed=r=>roles.includes(r)||(r==='Verified Developer'&&isVerifiedDeveloper());
  const publicCount=threads.length, names=['Neutral',...Object.keys(assets.avatars).filter(n=>!['Aiax','Atena','Lua teen','Lua adult','Nsoromma adult'].includes(n)&&n!=='Neutral')];
  const publicUsers=new Set(threads.flatMap(t=>[t.author,...flat(t.comments).map(c=>c.user)]));
  let state=empty(), warning='', ui=null, panel=null;
@@ -27,8 +28,8 @@ function create({threads,assets,storage,now=()=>Date.now(),random=Math.random}){
  }
  migrateReplies();restore();
  function nextId(){state.seq=Math.max(Number(state.seq)||0,now()*100)+1;return state.seq}
- function snapshot(){const p=state.profile;return {user:p.username,main:validMain(p.main),displayName:p.displayName,role:roles.includes(p.role)?p.role:'',localMine:true}}
- function setProfile(p){const name=clean(p.username,32);if(!/^[A-Za-z0-9_.-]{2,32}$/.test(name))throw Error('Username: 2–32 letters, numbers, dots, underscores or hyphens.');if(publicUsers.has(name)&&name!==state.profile.username)throw Error('That username belongs to a fictional community member.');state.profile={username:name,displayName:clean(p.displayName,60),main:validMain(p.main),bio:clean(p.bio,500),role:roles.includes(p.role)?p.role:'',auto:!!p.auto};persist()}
+ function snapshot(){const p=state.profile;return {user:p.username,main:validMain(p.main),displayName:p.displayName,role:roleAllowed(p.role)?p.role:p.role==='Verified Developer'?'Game Dev':'',localMine:true}}
+ function setProfile(p){const name=clean(p.username,32);if(!/^[A-Za-z0-9_.-]{2,32}$/.test(name))throw Error('Username: 2–32 letters, numbers, dots, underscores or hyphens.');if(publicUsers.has(name)&&name!==state.profile.username)throw Error('That username belongs to a fictional community member.');state.profile={username:name,displayName:clean(p.displayName,60),main:validMain(p.main),bio:clean(p.bio,500),role:roleAllowed(p.role)?p.role:p.role==='Verified Developer'?'Game Dev':'',auto:!!p.auto};persist()}
  function queue(id,thread){if(!state.profile.auto)return;const n=now(),post=String(id).startsWith('local-'),t=target(id),body=(t?.stored.title||'')+' '+(t?.stored.body||''),r=random(),scale=post?(r<.12?.35:r>.93?4.8:r>.72?2.2:1):(r<.15?.35:r>.95?3.5:r>.75?1.7:1),waves=post?3+Math.floor(random()*3):2+Math.floor(random()*2);
  for(let k=0;k<waves;k++)state.jobs.push({id:uid(),target:String(id),thread,kind:'vote',due:n+8000+k*(post?140000:85000)+Math.floor(random()*40000),scale,polarity:/fraud|trash|garbage|hate|worst|overrated|stupid/i.test(body)?.42:.23})
  }
@@ -65,7 +66,7 @@ function create({threads,assets,storage,now=()=>Date.now(),random=Math.random}){
  function jump(k,id){const i=index(k);if(i<0)return;close();ui.open(i,id)}
  function mount(adapter){ui=adapter;const d=document.createElement('dialog');d.id='netAccountDialog';d.className='net-dialog';document.body.appendChild(d);d.addEventListener('close',()=>{panel=null});d.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.net;if(k==='close')close();else if(k==='readall'){state.notices.forEach(n=>n.read=true);persist();badge();renderPanel()}else if(k==='export')download(exportActivity(),'nexus-net-activity.json');else if(k==='backup')download(exportBackup(),'nexus-net-account-backup.json');else if(k){panel=k;renderPanel()}else if(b.dataset.netNotice){const n=state.notices.find(x=>x.id===b.dataset.netNotice);if(n){n.read=true;persist();badge();jump(n.thread,n.commentId)}}else if(b.dataset.netTarget){const t=target(b.dataset.netTarget);if(t)jump(t.thread,t.kind==='comment'?t.stored.id:null)}});
  document.getElementById('netProfile').onclick=()=>open('profile');document.getElementById('netCreate').onclick=()=>open('post');document.getElementById('netInbox').onclick=()=>open('inbox');badge();process();badge();setInterval(()=>{if(process()){badge();if(panel==='inbox')renderPanel();if(!d.open&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||''))ui.refresh()}},10000)}
- return {ref,index,add,publish,setProfile,process,target,exportActivity,exportBackup,importResponses,importBackup,markNotices,find,download,mount,unread,get profile(){return clone(state.profile)},get state(){return clone(state)}};
+ return {ref,index,add,publish,setProfile,process,target,exportActivity,exportBackup,importResponses,importBackup,markNotices,find,download,mount,unread,get profile(){const p=clone(state.profile);if(p.role==='Verified Developer'&&!isVerifiedDeveloper())p.role='Game Dev';return p},get state(){return clone(state)}};
 }
 global.NexusLocalAccount={create};
 })(typeof window!=='undefined'?window:globalThis);
