@@ -45,6 +45,8 @@ function create({threads,assets,storage,now=()=>Date.now(),random=Math.random}){
  else if(/\?/.test(body))pool=[['DataBankIntern','Neutral','I was wondering about this too. Has anyone tested it on the current build?'],['NotAnActualTC','Serre','I would check the actual source or guide before assuming. What part is unclear?']];
  else pool=[['LetterboxLurker','Neutral','I can see where you are coming from. What made you settle on that?'],['CritRateApologist','Neutral','I have a slightly different take, but I want to see how it plays out in the next update.'],['WestermarkLocal','Banami','Fair. I am curious how this feels in an actual encounter.']];
  // Fictional authors are ordinary participants; tags do not confer automatic approval.
+ if(t.stored.role==='Game Dev'&&random()<.35)return pick([['UIUnpaidIntern','Neutral','Since you have the dev tag on: is that intended behavior or a proposal you are considering?'],['AV_Janitor','Neutral','Can we get the source version or a reproducible setup for that? The dev tag alone is not evidence.']]);
+ if(t.stored.role==='Beta Tester'&&random()<.35)return pick([['TwoSeedConfidence','Neutral','Which beta build and setup did you use? I would like to see if I can reproduce it.'],['ResourceSeamIntern','Kallen','Did you encounter that during normal play or a prepared test profile?']]);
  return pick(pool);
  }
  function reply(t,user,main,body,score){const c={id:nextId(),user:clean(user,40),main:validMain(main),body:clean(body,6000),score:Math.trunc(Number(score)||1),replies:[],time:0,createdAt:now(),pinned:false,simulated:true};const r={thread:t.thread,parent:t.kind==='comment'?t.stored.id:null,comment:c};state.comments.push(r);attachComment(r);notify(t,'u/'+c.user+' replied to your '+t.kind,c.id);return c}
