@@ -23881,5 +23881,866 @@ const threads = [
     ],
     "age": 0,
     "archived": false
+  },
+  {
+    "tab": "Different perspectives 1",
+    "sub": "NexusMains",
+    "author": "RienInputBuffer",
+    "title": "I like Rien because she's precise, not because I enjoy taking an exam on my keyboard",
+    "body": "The detail I like about Rien is how deliberate she is. Her animations and terse dialogue sell that personality. I want an input-intensive kit to feel like making meaningful choices. Accessibility options, buffered inputs and clearer feedback would help me enjoy it without reducing her to a generic damage button.",
+    "votes": 284,
+    "flair": "Discussion",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10528,
+        "user": "KataAccounting",
+        "main": "Rien",
+        "body": "A buffer should not make the skill fire twice. If they add one, the resource event must still settle once.",
+        "score": 39,
+        "replies": [],
+        "time": 2,
+        "pinned": false
+      },
+      {
+        "id": 10530,
+        "user": "PleaseFixMyKata",
+        "main": "Rien",
+        "body": "i'd be happy if i could tell which Iai stage i'm on without staring at the bottom left of the screen.",
+        "score": 67,
+        "replies": [
+          {
+            "id": 10529,
+            "user": "EnergyIsNotFree",
+            "main": "Rien",
+            "body": "Same. I finally stop looking at the Energy bill and immediately miss the next payment.",
+            "score": 21,
+            "replies": [],
+            "time": 3,
+            "pinned": false
+          }
+        ],
+        "time": 4,
+        "pinned": false
+      },
+      {
+        "id": 10531,
+        "user": "RienComboSurvivor",
+        "main": "Rien",
+        "body": "I actually like the execution demand. Just give me a reliable window. Losing the whole sequence to a misread icon is a different kind of difficulty.",
+        "score": 52,
+        "replies": [],
+        "time": 5,
+        "pinned": false
+      },
+      {
+        "id": 10532,
+        "user": "GlintAccountant",
+        "main": "Planos",
+        "body": "Sound cues or a distinct symbol would help. Colour alone won't do it.",
+        "score": 28,
+        "replies": [],
+        "time": 6,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_rien1"
+  },
+  {
+    "tab": "Different perspectives 2",
+    "sub": "NexusLore",
+    "author": "NightshadeLoreNerd",
+    "title": "Serre and Delia living on the same regional map could make their historical disagreements interesting",
+    "body": "I would like accounts of a historical event from Eclipse scholars and Nightshade residents to disagree over what was important. They can share a physical homeland while having different institutions. I don't want a quest to announce that an entire faction is ignorant or malicious. This is a story preference, not a claim that a particular past conflict is canon.",
+    "votes": 315,
+    "flair": "Lore",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10533,
+        "user": "FoggyGlasses",
+        "main": "Serre",
+        "body": "Serre probably has to deal with missing records. Delia could know exactly what people remember and still resent the archive's interpretation. As a hypothetical scene that works for me.",
+        "score": 47,
+        "replies": [],
+        "time": 7,
+        "pinned": false
+      },
+      {
+        "id": 10535,
+        "user": "CanopyCFO",
+        "main": "Delia",
+        "body": "I want Delia to be capable of being wrong. The internet will make that everybody else's problem.",
+        "score": 71,
+        "replies": [
+          {
+            "id": 10534,
+            "user": "ColdShoulderElf",
+            "main": "Delia",
+            "body": "Finally a reason to argue about her actual character instead of whether two summons are worth six copies.",
+            "score": 33,
+            "replies": [],
+            "time": 8,
+            "pinned": false
+          }
+        ],
+        "time": 9,
+        "pinned": false
+      },
+      {
+        "id": 10536,
+        "user": "GoldLeafScholar",
+        "main": "Malcoda",
+        "body": "A region can preserve several accounts of an event without each one being equally accurate. Someone has an interest in how it is remembered.",
+        "score": 25,
+        "replies": [],
+        "time": 10,
+        "pinned": false
+      },
+      {
+        "id": 10537,
+        "user": "ArteaTranslationTeam",
+        "main": "Neutral",
+        "body": "Important caveat: don't turn our theories about the precise grafting chronology into wiki facts.",
+        "score": 34,
+        "replies": [],
+        "time": 11,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Different perspectives 3",
+    "sub": "NexusTheorycrafting",
+    "author": "Kallen2ndOpinion",
+    "title": "What does an effective support rotation look like if your carry wants to lose HP?",
+    "body": "I see players evaluate healing by how much of the bar goes up. For a low-HP build, the useful question is when the heal arrives. A support can be extremely helpful and still require you to adjust how you spend HP. I want to compare ordinary rotations with recovery after enemy pressure rather than declare one healer incompatible from a single showcase.",
+    "votes": 243,
+    "flair": "Theorycrafting",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10538,
+        "user": "PinkFlameNurse",
+        "main": "Vindell",
+        "body": "Some people expect me to catch them after they walk directly into the boss's attack. I am doing my best.",
+        "score": 63,
+        "replies": [],
+        "time": 12,
+        "pinned": false
+      },
+      {
+        "id": 10540,
+        "user": "WhitefireApologist",
+        "main": "Vega",
+        "body": "My complaint is timing. If I have to spend two actions restoring the condition I lost then the healing cost me an opportunity.",
+        "score": 58,
+        "replies": [
+          {
+            "id": 10539,
+            "user": "Kallen2ndOpinion",
+            "main": "Kallen",
+            "body": "Exactly. The question is whether the extra spend is available before the next relevant hit. I would measure both.",
+            "score": 19,
+            "replies": [],
+            "time": 13,
+            "pinned": false
+          }
+        ],
+        "time": 14,
+        "pinned": false
+      },
+      {
+        "id": 10541,
+        "user": "RefusalToCope",
+        "main": "Vindell",
+        "body": "Compare failure rate too. Preventing a wipe has value even if a perfect screenshot would have been larger.",
+        "score": 45,
+        "replies": [],
+        "time": 15,
+        "pinned": false
+      },
+      {
+        "id": 10542,
+        "user": "ParryStandard",
+        "main": "Noue",
+        "body": "And try a shield alternative as its own matchup instead of treating sustain as one interchangeable stat.",
+        "score": 29,
+        "replies": [],
+        "time": 16,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Different perspectives 4",
+    "sub": "NexusFanart",
+    "author": "HanaeWardrobe",
+    "title": "I wish summon designs received the same care as the character costumes",
+    "body": "Hanae's palette is one of my favorites. If seasonal outfits ever become a thing, I'd love small matching changes for her summoned companions. They could preserve readable silhouettes while adding a little visual continuity. Cosmetic idea only.",
+    "votes": 201,
+    "flair": "Art discussion",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10543,
+        "user": "AtenaEnthusiast",
+        "main": "Aiax & Atena",
+        "body": "Yes. I have the same wish for both stances of the duo. One seasonal appearance and one untouched default would look odd to me.",
+        "score": 32,
+        "replies": [],
+        "time": 17,
+        "pinned": false
+      },
+      {
+        "id": 10544,
+        "user": "SankofaAnimationClub",
+        "main": "Nsoromma",
+        "body": "Transformation art especially. The transition into the alternate look matters as much as the outfit itself.",
+        "score": 27,
+        "replies": [],
+        "time": 18,
+        "pinned": false
+      },
+      {
+        "id": 10545,
+        "user": "SerreWardrobe",
+        "main": "Serre",
+        "body": "A simple color accent might be enough. It would be nice if artists could avoid redesigning the entire summon just to match an outfit.",
+        "score": 39,
+        "replies": [],
+        "time": 19,
+        "pinned": false
+      },
+      {
+        "id": 10546,
+        "user": "NoMoreCaps",
+        "main": "Hanae",
+        "body": "I will be the boring person asking whether the different summon states still look different at normal zoom.",
+        "score": 18,
+        "replies": [],
+        "time": 20,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_hanae2"
+  },
+  {
+    "tab": "Different perspectives 5",
+    "sub": "NexusMains",
+    "author": "GlintAccountant",
+    "title": "Planos mains who actually enjoy the wanderer part of his character",
+    "body": "The kill-chain discussion is useful, but my favorite part is the blindfold and the wandering visual identity. A quiet travel scene with him would do more for my attachment to the character than a new damage chart. I don't want the blindfold treated like a costume accessory he takes off for a reveal.",
+    "votes": 172,
+    "flair": "Character discussion",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10547,
+        "user": "NoEyesStillHits",
+        "main": "Planos",
+        "body": "I can want a well-written traveler and want him to clear five waves. These are compatible interests.",
+        "score": 42,
+        "replies": [],
+        "time": 21,
+        "pinned": false
+      },
+      {
+        "id": 10548,
+        "user": "SolarFlareDefender",
+        "main": "Planos",
+        "body": "I like him most in encounters that reward momentum. The wandering characterization and the gameplay feel connected to me.",
+        "score": 28,
+        "replies": [],
+        "time": 22,
+        "pinned": false
+      },
+      {
+        "id": 10549,
+        "user": "ShipTaxCollector",
+        "main": "Malcoda",
+        "body": "Put him at a dinner table with Malcoda. He leaves before the invoice arrives. There is your quiet travel scene.",
+        "score": 19,
+        "replies": [],
+        "time": 23,
+        "pinned": false
+      },
+      {
+        "id": 10550,
+        "user": "GrixDefenseLeague",
+        "main": "Grix",
+        "body": "A friendly training rivalry would be fun without having to make them personal enemies.",
+        "score": 36,
+        "replies": [],
+        "time": 24,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_planos1"
+  },
+  {
+    "tab": "Different perspectives 6",
+    "sub": "NexusTheorycrafting",
+    "author": "DebtTimingLab",
+    "title": "Execution timing deserves a reproducibility discussion of its own",
+    "body": "When the player can make real-time inputs, two runs can differ even if their nominal equipment is identical. I want the timeline to include the actual accepted inputs and damage settlements. Moyin's ceiling is interesting; I also want to know how much of the difference comes from pilot behavior.",
+    "votes": 356,
+    "flair": "Methodology",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10551,
+        "user": "FrenzyFingerPain",
+        "main": "Xie Moyin",
+        "body": "THANK YOU. My wrist is a variable.",
+        "score": 96,
+        "replies": [],
+        "time": 25,
+        "pinned": false
+      },
+      {
+        "id": 10553,
+        "user": "DebtNation",
+        "main": "Xie Moyin",
+        "body": "There should be a clean baseline sequence. I still want expressive manual play to have room to matter.",
+        "score": 57,
+        "replies": [
+          {
+            "id": 10552,
+            "user": "EnergyIsNotFree",
+            "main": "Rien",
+            "body": "same. high effort is fine. hidden input debt is the part i hate.",
+            "score": 31,
+            "replies": [],
+            "time": 26,
+            "pinned": false
+          }
+        ],
+        "time": 27,
+        "pinned": false
+      },
+      {
+        "id": 10554,
+        "user": "DoTDoesNotCrit",
+        "main": "Ipheion",
+        "body": "Separate an accepted input from its triggered events. A callback can produce additional damage without a second valid action.",
+        "score": 42,
+        "replies": [],
+        "time": 28,
+        "pinned": false
+      },
+      {
+        "id": 10555,
+        "user": "NotAnActualTC",
+        "main": "Serre",
+        "body": "Publish the variation across several runs before attributing all of a difference to gear.",
+        "score": 28,
+        "replies": [],
+        "time": 29,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Different perspectives 7",
+    "sub": "NexusLore",
+    "author": "AstarteFrontline",
+    "title": "I'd rather see border soldiers disagree about the war than get a monolithic faction speech",
+    "body": "Astarte interests me because her loyalties and military duties can be complicated. A scene involving ordinary soldiers who disagree over their orders could reveal that. Give me an actual difficult choice rather than a speech explaining why one side is righteous. I'm talking about the kind of writing I'd like to see.",
+    "votes": 275,
+    "flair": "Lore discussion",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10556,
+        "user": "AshveilHeart",
+        "main": "Vega",
+        "body": "I like the idea of Vega and Astarte having professional respect even if they disagree. It makes the tension feel like something people actually live with.",
+        "score": 39,
+        "replies": [],
+        "time": 1,
+        "pinned": false
+      },
+      {
+        "id": 10557,
+        "user": "CrownOfAshes",
+        "main": "Vega",
+        "body": "I want the commander to be responsible for bad decisions sometimes. Being sympathetic shouldn't mean the orders always work.",
+        "score": 52,
+        "replies": [],
+        "time": 2,
+        "pinned": false
+      },
+      {
+        "id": 10558,
+        "user": "GoldLeafScholar",
+        "main": "Malcoda",
+        "body": "The people moving food and supplies across a border have their own perspective. That could complicate what officers consider an acceptable cost.",
+        "score": 29,
+        "replies": [],
+        "time": 3,
+        "pinned": false
+      },
+      {
+        "id": 10559,
+        "user": "RetaliationLobby",
+        "main": "Astarte",
+        "body": "I'd enjoy a military story that actually makes sense of her priorities. I'd also like to know why she's so angry at enemies for moving.",
+        "score": 22,
+        "replies": [],
+        "time": 4,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_astarte1"
+  },
+  {
+    "tab": "Different perspectives 8",
+    "sub": "NexusMains",
+    "author": "OneEffigyTooFew",
+    "title": "Budget mains thread: which investments do you actually notice?",
+    "body": "Even with generous beta resources, I like testing low-investment setups because I want to understand what the base kit feels like. A powerful late upgrade is great; a character who only becomes comfortable after several copies worries me. I'd like to hear from people who deliberately use modest gear.",
+    "votes": 486,
+    "flair": "Build discussion",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10560,
+        "user": "NightshadeSavingsAccount",
+        "main": "Delia",
+        "body": "Availability of summons matters to me more than a huge number at the end of an expensive chain.",
+        "score": 91,
+        "replies": [],
+        "time": 5,
+        "pinned": false
+      },
+      {
+        "id": 10561,
+        "user": "QuarryTax",
+        "main": "Renault",
+        "body": "Four-leaf spending that works in an ordinary encounter. A whole fancy build means nothing if I cash out on the wrong target.",
+        "score": 48,
+        "replies": [],
+        "time": 6,
+        "pinned": false
+      },
+      {
+        "id": 10562,
+        "user": "ResourceSeamIntern",
+        "main": "Kallen",
+        "body": "A clear support loop is the first thing I'd check. Then ask whether the extra investment changes the team or merely the tooltip.",
+        "score": 36,
+        "replies": [],
+        "time": 7,
+        "pinned": false
+      },
+      {
+        "id": 10563,
+        "user": "TwentyPercentAndADream",
+        "main": "Banami",
+        "body": "F2P BUS DRIVER REPRESENTATION. I am here to transport everybody else's investments.",
+        "score": 63,
+        "replies": [],
+        "time": 8,
+        "pinned": false
+      },
+      {
+        "id": 10564,
+        "user": "LuasLegalGuardian",
+        "main": "Lua",
+        "body": "I have a perfectly reasonable objection to being told the gold border is the only meaningful upgrade.",
+        "score": 29,
+        "replies": [],
+        "time": 9,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Different perspectives 9",
+    "sub": "NexusFandom",
+    "author": "DEFMathEnjoyer",
+    "title": "Can we get a simple in-game explanation of shield absorption versus the shield's displayed value?",
+    "body": "I misunderstood an earlier Noue calculation and had to be corrected. A shield's total capacity, how much damage actually gets absorbed and how much is stored for a later attack are different values. A small example in the detailed tooltip would help people like me. Please don't make the basic tooltip a textbook.",
+    "votes": 192,
+    "flair": "Question",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10565,
+        "user": "MrSanctuary",
+        "main": "Noue",
+        "body": "The shield can be large and the enemy can hit it for very little. You don't automatically get credit for the unused part.",
+        "score": 53,
+        "replies": [],
+        "time": 10,
+        "pinned": false
+      },
+      {
+        "id": 10566,
+        "user": "CrackedShieldEnjoyer",
+        "main": "Aiax & Atena",
+        "body": "An actual damage instance example would be useful. Include a cap separately so we can see what happens when it fills.",
+        "score": 37,
+        "replies": [],
+        "time": 11,
+        "pinned": false
+      },
+      {
+        "id": 10567,
+        "user": "UIUnpaidIntern",
+        "main": "Neutral",
+        "body": "Short description first, expandable details underneath. That's a reasonable division.",
+        "score": 31,
+        "replies": [],
+        "time": 12,
+        "pinned": false
+      },
+      {
+        "id": 10568,
+        "user": "APBudgetOffice",
+        "main": "Kallen",
+        "body": "Same problem with AP spend and refund. Put the event in the log.",
+        "score": 24,
+        "replies": [],
+        "time": 13,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Different perspectives 10",
+    "sub": "NexusLore",
+    "author": "AsteriaCalendarClub",
+    "title": "Asteria's ordinary routine is more interesting to me than another apocalypse theory",
+    "body": "The android imagery and her relationship with time are compelling. I would love more small moments where she tries to understand a human routine, even if the cosmic mystery remains unresolved. An afternoon spent with a watchmaker could tell us a lot about her perspective. I don't want to turn every unusual line into a prophecy.",
+    "votes": 259,
+    "flair": "Character discussion",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10569,
+        "user": "Timeline.exe",
+        "main": "Asteria",
+        "body": "The mysterious calculations are interesting precisely because the character can't easily explain them. Let the ordinary moments breathe.",
+        "score": 43,
+        "replies": [],
+        "time": 14,
+        "pinned": false
+      },
+      {
+        "id": 10570,
+        "user": "GodEngineLeaker",
+        "main": "Asteria",
+        "body": "I will eventually find a way to make the tea kettle a Lightning support. Until then I am happy with a quiet scene.",
+        "score": 32,
+        "replies": [],
+        "time": 15,
+        "pinned": false
+      },
+      {
+        "id": 10571,
+        "user": "FoggyGlasses",
+        "main": "Serre",
+        "body": "I like when one person's mundane memory means something different to another character. The archive isn't the only way to preserve time.",
+        "score": 28,
+        "replies": [],
+        "time": 16,
+        "pinned": false
+      },
+      {
+        "id": 10572,
+        "user": "ArchiveCartographer",
+        "main": "Serre",
+        "body": "Be careful with conclusions about Finality. An unexplained equation is evidence of an anomaly, not a settled explanation.",
+        "score": 34,
+        "replies": [],
+        "time": 17,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_asteria2"
+  },
+  {
+    "tab": "Different perspectives 11",
+    "sub": "NexusAgenda",
+    "author": "GremoryLabEthics",
+    "title": "The alchemy ethics committee has reviewed the community's allegations",
+    "body": "The committee has found that 'my main lost a screenshot competition' is insufficient evidence of misconduct. Applications to investigate actual trigger duplication will be accepted with documentation. The laboratory's legal department is one person and a very expensive notebook.",
+    "votes": 764,
+    "flair": "Meme",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10573,
+        "user": "ReagentSafetyInspector",
+        "main": "Gremory",
+        "body": "i would like the lawyer to have a lawyer",
+        "score": 88,
+        "replies": [],
+        "time": 18,
+        "pinned": false
+      },
+      {
+        "id": 10576,
+        "user": "RiggedSinceDayOne",
+        "main": "Gremory",
+        "body": "FINALLY DUE PROCESS.",
+        "score": 102,
+        "replies": [
+          {
+            "id": 10574,
+            "user": "NotAnActualTC",
+            "main": "Serre",
+            "body": "Due process means checking your main too.",
+            "score": 72,
+            "replies": [],
+            "time": 19,
+            "pinned": false
+          },
+          {
+            "id": 10575,
+            "user": "RiggedSinceDayOne",
+            "main": "Gremory",
+            "body": "I object to the tone of the prosecution.",
+            "score": 43,
+            "replies": [],
+            "time": 20,
+            "pinned": false
+          }
+        ],
+        "time": 21,
+        "pinned": false
+      },
+      {
+        "id": 10577,
+        "user": "DebtCollector_200",
+        "main": "Xie Moyin",
+        "body": "We would like to discuss unpaid debt as a separate case.",
+        "score": 46,
+        "replies": [],
+        "time": 22,
+        "pinned": false
+      },
+      {
+        "id": 10578,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "fraudwatch has evolved into a judicial system. we are approaching civilization",
+        "score": 119,
+        "replies": [],
+        "time": 23,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Different perspectives 12",
+    "sub": "NexusTheorycrafting",
+    "author": "DoTDoesNotCrit",
+    "title": "Please label what a combat chart actually counts",
+    "body": "An attack tag can determine what buffs apply, while its actual event timing determines when damage settles. Two different things can share a chart category. I would like analytics to expose the damage source, event type and relevant tag without assuming one label tells the whole story.",
+    "votes": 322,
+    "flair": "Mechanics",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10579,
+        "user": "JellyfishPropaganda",
+        "main": "Hanae",
+        "body": "Exactly why I care how the direct hits get classified. My support can work with a surprising range of actions if the intended tags are applied.",
+        "score": 46,
+        "replies": [],
+        "time": 24,
+        "pinned": false
+      },
+      {
+        "id": 10580,
+        "user": "KataAccounting",
+        "main": "Rien",
+        "body": "Same issue with resource events. An Energy payment does not automatically mean an Ultimate event was consumed.",
+        "score": 38,
+        "replies": [],
+        "time": 25,
+        "pinned": false
+      },
+      {
+        "id": 10581,
+        "user": "FuinWitness",
+        "main": "Ipheion",
+        "body": "Make elemental and status behavior independently readable too. Lightning is not a single support category.",
+        "score": 29,
+        "replies": [],
+        "time": 26,
+        "pinned": false
+      },
+      {
+        "id": 10582,
+        "user": "FourKarmaAndNoBitches",
+        "main": "Ipheion",
+        "body": "look at all these useful categories and somehow i still don't have a dedicated partner",
+        "score": 52,
+        "replies": [],
+        "time": 27,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Different perspectives 13",
+    "sub": "NexusMains",
+    "author": "AtenaEnthusiast",
+    "title": "What if we judged the duo on how both stances feel to play?",
+    "body": "The equipment compatibility discussion is good news. I'm more interested in whether both characters feel like they contribute a meaningful choice. If one stance is always just a short visit to trigger a buff, I worry the other character becomes a menu option. No claim about a solved rotation here.",
+    "votes": 336,
+    "flair": "Mains",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10583,
+        "user": "AperturaEnjoyer",
+        "main": "Aiax & Atena",
+        "body": "Good reason to test actual time and actions in each stance. A strong entry proc doesn't answer the whole question.",
+        "score": 52,
+        "replies": [],
+        "time": 28,
+        "pinned": false
+      },
+      {
+        "id": 10584,
+        "user": "AtenaApologist",
+        "main": "Aiax & Atena",
+        "body": "I simply want to see her on screen for more than two seconds. I have very sophisticated priorities.",
+        "score": 63,
+        "replies": [],
+        "time": 29,
+        "pinned": false
+      },
+      {
+        "id": 10585,
+        "user": "AiaxGymMembership",
+        "main": "Aiax & Atena",
+        "body": "Counterpoint: Aiax is on screen for an insufficient number of seconds too. We are facing a shared family emergency.",
+        "score": 74,
+        "replies": [],
+        "time": 1,
+        "pinned": false
+      },
+      {
+        "id": 10586,
+        "user": "SwapEconomist",
+        "main": "Banami",
+        "body": "It's a real decision when the alternative has value. The cooldown and opportunity cost should matter.",
+        "score": 28,
+        "replies": [],
+        "time": 2,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_atena3"
+  },
+  {
+    "tab": "Different perspectives 14",
+    "sub": "NexusFandom",
+    "author": "GoldenSpoonEnjoyer",
+    "title": "Small side quests that aren't about saving reality",
+    "body": "I want Malcoda bargaining over something ridiculous, Hanae taking care of a local problem, or travelers getting lost because the directions are terrible. Big lore has its place. Ordinary problems let us see who these people are when the stakes aren't cosmic. These are wish-list examples.",
+    "votes": 406,
+    "flair": "Discussion",
+    "subtitle": "November 30 · Community conversations",
+    "status": "Fictional community · published mechanics and clearly labeled proposals",
+    "comments": [
+      {
+        "id": 10587,
+        "user": "ShipTaxCollector",
+        "main": "Malcoda",
+        "body": "give me a dinner reservation gone wrong and i will write 80k words",
+        "score": 51,
+        "replies": [],
+        "time": 3,
+        "pinned": false
+      },
+      {
+        "id": 10588,
+        "user": "ResourceSeamIntern",
+        "main": "Kallen",
+        "body": "An actual small healing quest would be nice. Let a medic solve a problem with ordinary expertise.",
+        "score": 45,
+        "replies": [],
+        "time": 4,
+        "pinned": false
+      },
+      {
+        "id": 10589,
+        "user": "WestermarkLocal",
+        "main": "Banami",
+        "body": "I will gladly spend ten minutes getting lost in an interesting town. I just don't want a mandatory daily route.",
+        "score": 37,
+        "replies": [],
+        "time": 5,
+        "pinned": false
+      },
+      {
+        "id": 10590,
+        "user": "SerreWardrobe",
+        "main": "Serre",
+        "body": "A local festival would be an excuse to show how people dress outside of combat.",
+        "score": 32,
+        "replies": [],
+        "time": 6,
+        "pinned": false
+      },
+      {
+        "id": 10591,
+        "user": "GoldLeafScholar",
+        "main": "Malcoda",
+        "body": "Small stories can establish the consequences of bigger events through the people living with them.",
+        "score": 24,
+        "replies": [],
+        "time": 7,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
   }
 ];
