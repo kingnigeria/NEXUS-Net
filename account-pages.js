@@ -11,7 +11,7 @@ const voteMatch=n=>String(n.message||'').match(/^([+-]\d+)\s+net (?:simulated|ed
 function groups(notices){
  const sorted=[...notices].sort((a,b)=>b.at-a.at),result=[],byKey=new Map();
  for(const n of sorted){const v=voteMatch(n),kind=v?'votes':n.kind==='reply'||/replied to your|joined the discussion/i.test(n.message)?'replies':/\bmention/i.test(n.message)?'mentions':/\bpost\b/i.test(n.message)?'posts':'system';
-  const key=v?JSON.stringify([n.thread,n.targetId??n.commentId??'post',date(n.at)]):null;
+  const key=v?JSON.stringify([String(n.thread),String(n.targetId??n.commentId??n.thread),date(n.at)]):null;
   let g=key?byKey.get(key):null;
   if(g){g.net+=Number(v[1]);g.positive+=Math.max(0,Number(v[1]));g.negative+=Math.min(0,Number(v[1]));g.ids.push(n.id);g.unread||=!n.read;continue}
   g={kind,n,ids:[n.id],unread:!n.read,net:v?Number(v[1]):0,positive:v?Math.max(0,Number(v[1])):0,negative:v?Math.min(0,Number(v[1])):0};
@@ -36,7 +36,7 @@ function create({account,threads,assets,storage,cloud,ui}){
  function shell(body){return '<section class="np-page"><nav class="np-nav" aria-label="Personal workspace">'+routes.map(k=>'<button data-np-route="'+k+'" '+(route===k?'aria-current="page"':'')+'>'+esc(routeNames[k])+(k==='notifications'&&account.unread()?' <span class="np-count">'+account.unread()+'</span>':'')+'</button>').join('')+'</nav>'+body+'</section>'}
  function sideProfile(){const p=account.profile,a=account.exportActivity().activity,score=a.reduce((n,x)=>n+(Number(x.score)||0),0),subs=[...new Set(a.map(x=>x.sub||getThread(x.thread)?.sub).filter(Boolean))];return '<section class="np-side"><div class="np-cover"></div><div class="np-side-avatar">'+avatar(p.main,p.username[0]?.toUpperCase()||'✦')+'</div><h2>'+esc(p.displayName||p.username)+'</h2><p>u/'+esc(p.username)+' · '+meta(p)+'</p>'+(p.bio?'<p class="np-bio">'+esc(p.bio)+'</p>':'')+'<div class="np-stats"><div><b>'+score+'</b><small>Net score</small></div><div><b>'+a.length+'</b><small>Contributions</small></div><div><b>'+a.filter(x=>x.kind==='post').length+'</b><small>Posts</small></div><div><b>'+a.filter(x=>x.kind==='comment').length+'</b><small>Comments</small></div></div><button class="np-btn" data-np-route="settings">Edit profile & settings</button><hr><h3>Account</h3><p>'+esc(cloud?.user?'Private cloud account':'Local browser account')+'</p><p class="np-muted">'+esc(cloud?.status||'Local mode')+'</p><hr><h3>Active communities</h3>'+(subs.length?subs.map(x=>'<button class="sidebtn" data-community="'+esc(x)+'">r/'+esc(x)+'</button>').join(''):'<p>No contributions yet.</p>')+'</section>'}
  function notificationRows(){
-  const items=groups(account.state.notices).filter(g=>(inboxFilter==='all'||g.kind===inboxFilter||(inboxFilter==='posts'&&g.n.commentId==null&&g.kind==='votes'))&&(!unreadOnly||g.unread));
+  const items=groups(account.state.notices).filter(g=>(inboxFilter==='all'||g.kind===inboxFilter||(inboxFilter==='posts'&&((g.n.commentId==null&&g.kind==='votes')||(g.kind==='replies'&&/your post/.test(g.n.message)))))&&(!unreadOnly||g.unread));
   const page=items.slice(0,limit);return {items,page}
  }
  function renderNotice(g){const n=g.n,t=getThread(n.thread),reply=n.commentId==null?null:account.find(n.thread,n.commentId),target=n.targetId?account.target(n.targetId):null;
