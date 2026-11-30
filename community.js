@@ -22805,5 +22805,1081 @@ const threads = [
     ],
     "age": 0,
     "archived": false
+  },
+  {
+    "tab": "Night shift 1",
+    "sub": "NexusFandom",
+    "author": "UIUnpaidIntern",
+    "title": "0.2.5 wish list: I want to play the game without becoming its QA department",
+    "body": "The next proposed cycle focuses on ordinary exploration, repeated fights, progression, navigation and old save compatibility. Please resist the urge to make a fourth combat architecture inside the other three. Integration is still awaiting publication approval.",
+    "votes": 1187,
+    "flair": "Discussion",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10453,
+        "user": "WestermarkLocal",
+        "main": "Banami",
+        "body": "A map that remembers where I came from would make me absurdly happy.",
+        "score": 142,
+        "replies": [
+          {
+            "id": 10452,
+            "user": "ArchiveCartographer",
+            "main": "Serre",
+            "body": "And a return route that makes geographical sense. Teleport convenience is fine; the world should still have a layout.",
+            "score": 43,
+            "replies": [],
+            "time": 11,
+            "pinned": false
+          }
+        ],
+        "time": 12,
+        "pinned": false
+      },
+      {
+        "id": 10454,
+        "user": "HUDGrievance",
+        "main": "Asteria",
+        "body": "The back button should have one job. I should not need to calculate where it will send me.",
+        "score": 168,
+        "replies": [],
+        "time": 13,
+        "pinned": false
+      },
+      {
+        "id": 10455,
+        "user": "TwoSeedConfidence",
+        "main": "Neutral",
+        "body": "Regression test a real session, including interruptions. A ten-minute fight in a laboratory won't reveal every cleanup problem.",
+        "score": 91,
+        "replies": [],
+        "time": 14,
+        "pinned": false
+      },
+      {
+        "id": 10456,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "world stabilization patch finally addressing my inability to walk through doors",
+        "score": 77,
+        "replies": [],
+        "time": 15,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 2",
+    "sub": "NexusFandom",
+    "author": "WestermarkLocal",
+    "title": "What makes a building look enterable?",
+    "body": "A doorway can look identical to scenery. Would you prefer subtle interact prompts, marked doors, or environmental guidance? I'm interested in how to communicate an actual route without plastering the screen with arrows.",
+    "votes": 743,
+    "flair": "Exploration",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10459,
+        "user": "NoueConfessional",
+        "main": "Noue",
+        "body": "Large entrances should probably be readable from the arrival point. Tiny side doors can use prompts.",
+        "score": 96,
+        "replies": [
+          {
+            "id": 10457,
+            "user": "CritRateApologist",
+            "main": "Neutral",
+            "body": "If every door gets a floating icon the Basilica will look like a spreadsheet.",
+            "score": 61,
+            "replies": [],
+            "time": 16,
+            "pinned": false
+          },
+          {
+            "id": 10458,
+            "user": "UIUnpaidIntern",
+            "main": "Neutral",
+            "body": "A prompt only when you approach an actual transition would avoid that.",
+            "score": 44,
+            "replies": [],
+            "time": 17,
+            "pinned": false
+          }
+        ],
+        "time": 18,
+        "pinned": false
+      },
+      {
+        "id": 10460,
+        "user": "BanamiTaxiService",
+        "main": "Banami",
+        "body": "Let me wander. A map marker for the places I've discovered is enough.",
+        "score": 81,
+        "replies": [],
+        "time": 19,
+        "pinned": false
+      },
+      {
+        "id": 10461,
+        "user": "ArchiveCartographer",
+        "main": "Serre",
+        "body": "Architecture should convey regional priorities, too. Sol's monumental entrances ought to feel very different from a Free League tavern.",
+        "score": 53,
+        "replies": [],
+        "time": 20,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 3",
+    "sub": "NexusTheorycrafting",
+    "author": "APBudgetOffice",
+    "title": "Duo AP accounting: a useful rotation worksheet before everyone loses their minds",
+    "body": "In the candidate's combined Field Trip/Farewell acceptance test, 2 AP became 5. Internal switching spent zero. A worksheet must distinguish generated AP, consumed AP, capacity overflow and the two-natural-turn internal cooldown. These values do not establish an optimized rotation.",
+    "votes": 963,
+    "flair": "Calculations",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10463,
+        "user": "AperturaEnjoyer",
+        "main": "Aiax & Atena",
+        "body": "I'm more excited that the gear finally interacts with the unit's actual gimmick.",
+        "score": 123,
+        "replies": [
+          {
+            "id": 10462,
+            "user": "HalfOpenInterval",
+            "main": "Neutral",
+            "body": "Record both directions separately. Eligibility doesn't imply equal damage or identical payoff.",
+            "score": 65,
+            "replies": [],
+            "time": 21,
+            "pinned": false
+          }
+        ],
+        "time": 22,
+        "pinned": false
+      },
+      {
+        "id": 10464,
+        "user": "BanamiTaxiService",
+        "main": "Banami",
+        "body": "Do not record my paid departure as the same event. Please.",
+        "score": 95,
+        "replies": [],
+        "time": 23,
+        "pinned": false
+      },
+      {
+        "id": 10465,
+        "user": "CritRateApologist",
+        "main": "Neutral",
+        "body": "If I cap AP before the proc, that part of the equipment value disappears. This is why a static tooltip ranking gets messy.",
+        "score": 84,
+        "replies": [],
+        "time": 1,
+        "pinned": false
+      },
+      {
+        "id": 10466,
+        "user": "CollarLinkWitness",
+        "main": "Grix",
+        "body": "here comes another 40-page document explaining why my team isn't optimal",
+        "score": 27,
+        "replies": [],
+        "time": 2,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 4",
+    "sub": "NexusMains",
+    "author": "Timeline.exe",
+    "title": "Asteria mains: the turn bar is our real endgame",
+    "body": "The candidate preserves the 15% full-interval delay through enemy recovery once. I want a simple visual indicator showing the postponed next action. Has anyone got a preferred turn-order UI from other games?",
+    "votes": 626,
+    "flair": "Mains",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10467,
+        "user": "HUDGrievance",
+        "main": "Asteria",
+        "body": "A projected ghost marker before settlement would be neat, provided it doesn't lie when the enemy is immune.",
+        "score": 72,
+        "replies": [],
+        "time": 3,
+        "pinned": false
+      },
+      {
+        "id": 10468,
+        "user": "HalfOpenInterval",
+        "main": "Neutral",
+        "body": "The UI must distinguish a delay from speed reduction. Mechanically different outcomes.",
+        "score": 101,
+        "replies": [],
+        "time": 4,
+        "pinned": false
+      },
+      {
+        "id": 10469,
+        "user": "EtchantEnjoyer",
+        "main": "Gremory",
+        "body": "Make it readable when six things trigger at once, then I'll believe in civilization.",
+        "score": 32,
+        "replies": [],
+        "time": 5,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_asteria2"
+  },
+  {
+    "tab": "Night shift 5",
+    "sub": "NexusAgenda",
+    "author": "BumwatchArtea",
+    "title": "The five-star border is doing an alarming amount of unpaid PR work",
+    "body": "I would like to congratulate the rarity discourse for successfully replacing every discussion of actual mechanics. Your favorite character can be excellent at a specific job and still have a weak matchup. Shocking news.",
+    "votes": 1312,
+    "flair": "Agenda",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10472,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "four star gambling enthusiast reporting for duty. i refuse to pay gold border tax.",
+        "score": 188,
+        "replies": [
+          {
+            "id": 10470,
+            "user": "MalcodaMarketIndex",
+            "main": "Malcoda",
+            "body": "I will happily sell you the border at a premium.",
+            "score": 67,
+            "replies": [],
+            "time": 6,
+            "pinned": false
+          },
+          {
+            "id": 10471,
+            "user": "CasinoMain",
+            "main": "Renault",
+            "body": "reported to the financial crimes department",
+            "score": 83,
+            "replies": [],
+            "time": 7,
+            "pinned": false
+          }
+        ],
+        "time": 8,
+        "pinned": false
+      },
+      {
+        "id": 10473,
+        "user": "CanopyCFO",
+        "main": "Delia",
+        "body": "People only care about nuance when their own character is losing.",
+        "score": 125,
+        "replies": [],
+        "time": 9,
+        "pinned": false
+      },
+      {
+        "id": 10474,
+        "user": "DebtNation",
+        "main": "Xie Moyin",
+        "body": "I care about whether the equipment actually applies to the attack. I have trust issues.",
+        "score": 93,
+        "replies": [],
+        "time": 10,
+        "pinned": false
+      },
+      {
+        "id": 10475,
+        "user": "CritRateApologist",
+        "main": "Neutral",
+        "body": "Rarity still matters to acquisition. It is a poor substitute for a role definition.",
+        "score": 74,
+        "replies": [],
+        "time": 11,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 6",
+    "sub": "NexusMains",
+    "author": "CloverLeafCasino",
+    "title": "Free League four-star solidarity thread",
+    "body": "Renault and Banami mains, assemble. I'm tired of watching gold splash animations get all the attention. What would your ideal future Free League addition look like? No actual new unit announcement here.",
+    "votes": 817,
+    "flair": "Mains",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10477,
+        "user": "BanamiTaxiService",
+        "main": "Banami",
+        "body": "A character who really loves ordinary travel. No need for another world-ending secret.",
+        "score": 125,
+        "replies": [
+          {
+            "id": 10476,
+            "user": "WestermarkLocal",
+            "main": "Banami",
+            "body": "Give me someone who knows which road is actually open after the rain.",
+            "score": 57,
+            "replies": [],
+            "time": 12,
+            "pinned": false
+          }
+        ],
+        "time": 13,
+        "pinned": false
+      },
+      {
+        "id": 10478,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "a chef who thinks the monster is the ingredient and the ingredient thinks the chef is lunch",
+        "score": 98,
+        "replies": [],
+        "time": 14,
+        "pinned": false
+      },
+      {
+        "id": 10479,
+        "user": "ArchiveCartographer",
+        "main": "Serre",
+        "body": "A civilian's perspective on the borderlands would be useful.",
+        "score": 69,
+        "replies": [],
+        "time": 15,
+        "pinned": false
+      },
+      {
+        "id": 10480,
+        "user": "RiftMailboxAnon",
+        "main": "Neutral",
+        "body": "my completely fabricated source says the next free league five star is an accountant",
+        "score": 11,
+        "replies": [],
+        "time": 16,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_renault4"
+  },
+  {
+    "tab": "Night shift 7",
+    "sub": "NexusLore",
+    "author": "ArchiveCartographer",
+    "title": "How much of Artea's history should be discoverable on the map?",
+    "body": "The regions carry different histories and the Nexus has survived previous cosmic cycles. Environmental clues can hint at those histories while leaving actual chronology to verified lore. What should an ordinary traveler be able to learn?",
+    "votes": 692,
+    "flair": "Lore",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10481,
+        "user": "ArteaTranslationTeam",
+        "main": "Neutral",
+        "body": "Don't assume everyone knows which region was grafted or when. The inhabitants can have partial and conflicting explanations.",
+        "score": 112,
+        "replies": [],
+        "time": 17,
+        "pinned": false
+      },
+      {
+        "id": 10482,
+        "user": "WestermarkLocal",
+        "main": "Banami",
+        "body": "I like old foundations under newer settlements. You can infer that somebody was there before without reading a lecture.",
+        "score": 86,
+        "replies": [],
+        "time": 18,
+        "pinned": false
+      },
+      {
+        "id": 10484,
+        "user": "NoueConfessional",
+        "main": "Noue",
+        "body": "The Dictum's own interpretation of history should matter. A religious institution may preserve records and still disagree about their meaning.",
+        "score": 74,
+        "replies": [
+          {
+            "id": 10483,
+            "user": "ArchiveCartographer",
+            "main": "Serre",
+            "body": "Exactly. In-world testimony is a source, not necessarily the final answer.",
+            "score": 39,
+            "replies": [],
+            "time": 19,
+            "pinned": false
+          }
+        ],
+        "time": 20,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 8",
+    "sub": "NexusLore",
+    "author": "DebtNation",
+    "title": "Adepti lore discussion: please stop treating every unanswered question as a contradiction",
+    "body": "Moyin's background has unresolved material. Her knowledge and what she chooses to disclose are separate issues. I would rather see future scenes earn revelations than make everyone explain their entire past in one encounter.",
+    "votes": 549,
+    "flair": "Lore",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10485,
+        "user": "ArteaTranslationTeam",
+        "main": "Neutral",
+        "body": "Distinguish the character's statement from the narrator's account. Especially with a character who has reasons to conceal information.",
+        "score": 88,
+        "replies": [],
+        "time": 21,
+        "pinned": false
+      },
+      {
+        "id": 10486,
+        "user": "ArchiveCartographer",
+        "main": "Serre",
+        "body": "An archive being incomplete is a plot possibility. It also doesn't mean every proposed theory is true.",
+        "score": 53,
+        "replies": [],
+        "time": 22,
+        "pinned": false
+      },
+      {
+        "id": 10487,
+        "user": "CritRateApologist",
+        "main": "Neutral",
+        "body": "I like mysteries when the eventual answer follows from clues. Endless vague hints get tiring.",
+        "score": 65,
+        "replies": [],
+        "time": 23,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_moyin2"
+  },
+  {
+    "tab": "Night shift 9",
+    "sub": "NexusFanart",
+    "author": "TideborneSketchbook",
+    "title": "Malcoda color study appreciation thread",
+    "body": "The pale blue skin and gold details are doing a lot for the silhouette. I'm interested in how artists can preserve those shapes in simpler cel-shaded portraits. Existing character art attached; this is discussion, not a newly commissioned illustration.",
+    "votes": 588,
+    "flair": "Art discussion",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10488,
+        "user": "MalcodaMarketIndex",
+        "main": "Malcoda",
+        "body": "The robe tail needs its own separate line of credit.",
+        "score": 82,
+        "replies": [],
+        "time": 1,
+        "pinned": false
+      },
+      {
+        "id": 10489,
+        "user": "EtchantEnjoyer",
+        "main": "Gremory",
+        "body": "I like a strong shadow under the collar. If every gold edge gets a highlight the entire costume turns into noise.",
+        "score": 54,
+        "replies": [],
+        "time": 2,
+        "pinned": false
+      },
+      {
+        "id": 10490,
+        "user": "LetterboxLurker",
+        "main": "Neutral",
+        "body": "The head silhouette is recognizable even before the outfit. That's my favorite part.",
+        "score": 36,
+        "replies": [],
+        "time": 3,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_malcoda2"
+  },
+  {
+    "tab": "Night shift 10",
+    "sub": "NexusFanart",
+    "author": "EtchantEnjoyer",
+    "title": "Character portraits that still work at UI thumbnail size",
+    "body": "I love splash illustrations, but the cropped portraits need clear head silhouettes and readable expressions. At actual team-menu size, costume micro-detail is mostly decorative. Which existing portrait reads best?",
+    "votes": 470,
+    "flair": "Art discussion",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10491,
+        "user": "CanopyCFO",
+        "main": "Delia",
+        "body": "Delia's eye design has to survive the crop. Otherwise she looks like another generic elf.",
+        "score": 67,
+        "replies": [],
+        "time": 4,
+        "pinned": false
+      },
+      {
+        "id": 10492,
+        "user": "HUDGrievance",
+        "main": "Asteria",
+        "body": "The visor makes Asteria immediately recognizable in a tiny portrait.",
+        "score": 75,
+        "replies": [],
+        "time": 5,
+        "pinned": false
+      },
+      {
+        "id": 10493,
+        "user": "CollarLinkWitness",
+        "main": "Grix",
+        "body": "The hair streaks and scars are important. Please don't simplify him into a solid purple blob.",
+        "score": 55,
+        "replies": [],
+        "time": 6,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_gremory2"
+  },
+  {
+    "tab": "Night shift 11",
+    "sub": "Nexus_Leaks",
+    "author": "RiftMailboxAnon",
+    "title": "[UNVERIFIED] The next beta is a content drought according to my imaginary source",
+    "body": "My source saw a word resembling stabilization and decided every character concept is cancelled. Actual evidence: absolutely none. The proposed work is QA and systems stability; there is no confirmed cancellation or new release schedule.",
+    "votes": 391,
+    "flair": "Unverified",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10494,
+        "user": "ArteaTranslationTeam",
+        "main": "Neutral",
+        "body": "A development priority is not a cancellation announcement.",
+        "score": 127,
+        "replies": [],
+        "time": 7,
+        "pinned": false
+      },
+      {
+        "id": 10495,
+        "user": "LittleMissCannon",
+        "main": "Lua",
+        "body": "I can wait for more Lua content if the game stops losing the camera in battle.",
+        "score": 54,
+        "replies": [],
+        "time": 8,
+        "pinned": false
+      },
+      {
+        "id": 10496,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "the source was a fortune cookie with a typo",
+        "score": 95,
+        "replies": [],
+        "time": 9,
+        "pinned": false
+      },
+      {
+        "id": 10497,
+        "user": "DataBankIntern",
+        "main": "Neutral",
+        "body": "Reminder: local candidate is unpublished. Don't manufacture patch notes out of future work.",
+        "score": 76,
+        "replies": [],
+        "time": 10,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 12",
+    "sub": "Nexus_Leaks",
+    "author": "LetterboxLurker",
+    "title": "[SPECULATION] Could alternate splash art become a separate cosmetics system?",
+    "body": "The existence of alternate visual material does not establish a future acquisition feature. I'd enjoy selectable portraits if they are purely cosmetic, but there is no confirmed roadmap for this.",
+    "votes": 348,
+    "flair": "Speculation",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10499,
+        "user": "LittleMissCannon",
+        "main": "Lua",
+        "body": "Adult Lua portrait in my profile PLEASE.",
+        "score": 73,
+        "replies": [
+          {
+            "id": 10498,
+            "user": "ArteaTranslationTeam",
+            "main": "Neutral",
+            "body": "As a cosmetic request, sure. Separate playable version is a different claim.",
+            "score": 33,
+            "replies": [],
+            "time": 11,
+            "pinned": false
+          }
+        ],
+        "time": 12,
+        "pinned": false
+      },
+      {
+        "id": 10500,
+        "user": "DebtNation",
+        "main": "Xie Moyin",
+        "body": "Execution Mode visual selection would be nice. I want the existing kit preserved.",
+        "score": 48,
+        "replies": [],
+        "time": 13,
+        "pinned": false
+      },
+      {
+        "id": 10501,
+        "user": "MalcodaMarketIndex",
+        "main": "Malcoda",
+        "body": "If it needs a separate currency I reserve the right to be deeply annoying about it.",
+        "score": 44,
+        "replies": [],
+        "time": 14,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_lua4"
+  },
+  {
+    "tab": "Night shift 13",
+    "sub": "NexusTheorycrafting",
+    "author": "TwoSeedConfidence",
+    "title": "The next benchmark must state what question it is answering",
+    "body": "For regression testing, confirm a mechanic produces the expected event and settlement. For comparative tests, lock encounter, trace level, investment, equipment and window. For ordinary play, exercise recovery and transitions. A pass in one category cannot establish superiority in another.",
+    "votes": 624,
+    "flair": "Methodology",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10502,
+        "user": "HalfOpenInterval",
+        "main": "Neutral",
+        "body": "Record the exact source and seed. Especially when gear eligibility has just changed.",
+        "score": 84,
+        "replies": [],
+        "time": 15,
+        "pinned": false
+      },
+      {
+        "id": 10503,
+        "user": "CritRateApologist",
+        "main": "Neutral",
+        "body": "Also report failed rotations. An ideal sequence isn't representative if it collapses every time the boss interrupts it.",
+        "score": 70,
+        "replies": [],
+        "time": 16,
+        "pinned": false
+      },
+      {
+        "id": 10504,
+        "user": "APBudgetOffice",
+        "main": "Kallen",
+        "body": "Resources should be in the output table, not reconstructed from memory.",
+        "score": 51,
+        "replies": [],
+        "time": 17,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 14",
+    "sub": "NexusMains",
+    "author": "NkwaMortgage",
+    "title": "Nsoromma mains: keep an eye on solo floors and battle exit",
+    "body": "The accepted integration includes self-Eban/Sankofa cleanup and Ember HP cost, damage and Nkwa checks. I'd like to try ordinary encounters once the candidate is available. Giant training-target numbers alone don't tell me how easy the kit is to pilot.",
+    "votes": 753,
+    "flair": "Mains",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10505,
+        "user": "HalfOpenInterval",
+        "main": "Neutral",
+        "body": "Use a normal enemy as well as a high-HP boss. Finisher overkill changes the interpretation.",
+        "score": 62,
+        "replies": [],
+        "time": 18,
+        "pinned": false
+      },
+      {
+        "id": 10506,
+        "user": "NkwaMortgage",
+        "main": "Nsoromma",
+        "body": "And let me return to exploration with the normal skill bar. That is a surprisingly important feature.",
+        "score": 85,
+        "replies": [],
+        "time": 19,
+        "pinned": false
+      },
+      {
+        "id": 10507,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "light between worlds vs the exit battle button, who wins",
+        "score": 42,
+        "replies": [],
+        "time": 20,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_nsoasc"
+  },
+  {
+    "tab": "Night shift 15",
+    "sub": "NexusMains",
+    "author": "LittleMissCannon",
+    "title": "Lua servant sequence deserves its own replay button",
+    "body": "I want to inspect the actual sequence when everything happens quickly. The integration report says complete browser acceptance passed. A replay or clear combat log would help players understand what was resolved.",
+    "votes": 559,
+    "flair": "Mains",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10508,
+        "user": "HUDGrievance",
+        "main": "Asteria",
+        "body": "Combat logs with expandable detail would work for delayed attacks too.",
+        "score": 84,
+        "replies": [],
+        "time": 21,
+        "pinned": false
+      },
+      {
+        "id": 10509,
+        "user": "EtchantEnjoyer",
+        "main": "Gremory",
+        "body": "Please label the Showstopper bank before and after settlement.",
+        "score": 68,
+        "replies": [],
+        "time": 22,
+        "pinned": false
+      },
+      {
+        "id": 10510,
+        "user": "LittleMissCannon",
+        "main": "Lua",
+        "body": "i just want to watch the little guys do their job",
+        "score": 55,
+        "replies": [],
+        "time": 23,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false,
+    "media": "cut_lua2"
+  },
+  {
+    "tab": "Night shift 16",
+    "sub": "NexusFandom",
+    "author": "DataBankIntern",
+    "title": "Save migration checklist for people who actually customized their builds",
+    "body": "The current proposed QA cycle covers old saves and fresh accounts. I'd like tests that retain equipped Lodestars, refinements, relic stats, Vows, progression flags and currencies. A clean fresh profile alone is not sufficient.",
+    "votes": 489,
+    "flair": "QA discussion",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10511,
+        "user": "ResourceSeamIntern",
+        "main": "Kallen",
+        "body": "My build isn't the default dev preset. Preserve whatever I actually equipped.",
+        "score": 76,
+        "replies": [],
+        "time": 1,
+        "pinned": false
+      },
+      {
+        "id": 10512,
+        "user": "MalcodaMarketIndex",
+        "main": "Malcoda",
+        "body": "Check excess max-Vow rewards too. A currency migration should be applied once.",
+        "score": 89,
+        "replies": [],
+        "time": 2,
+        "pinned": false
+      },
+      {
+        "id": 10513,
+        "user": "UIUnpaidIntern",
+        "main": "Neutral",
+        "body": "Test closing the browser during a normal transaction, then reopening.",
+        "score": 57,
+        "replies": [],
+        "time": 3,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 17",
+    "sub": "NexusFandom",
+    "author": "LetterboxLurker",
+    "title": "The correspondence archive is my favorite small feature",
+    "body": "I like that acquisition has a character voice rather than only a rarity animation. Would love a browsable archive of received letters eventually, without pretending every letter is a new story chapter.",
+    "votes": 534,
+    "flair": "Discussion",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10514,
+        "user": "ArchiveCartographer",
+        "main": "Serre",
+        "body": "A dated first-contact archive would be useful for separating correspondence from canonical quest chronology.",
+        "score": 61,
+        "replies": [],
+        "time": 4,
+        "pinned": false
+      },
+      {
+        "id": 10515,
+        "user": "MalcodaMarketIndex",
+        "main": "Malcoda",
+        "body": "The moment he sends an invoice I will know the system is working.",
+        "score": 74,
+        "replies": [],
+        "time": 5,
+        "pinned": false
+      },
+      {
+        "id": 10516,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "mine should send a receipt with a suspiciously large missing number",
+        "score": 39,
+        "replies": [],
+        "time": 6,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 18",
+    "sub": "NexusAgenda",
+    "author": "CanopyCFO",
+    "title": "Main selection is not an argument",
+    "body": "I have read four paragraphs that could have been summarized as 'your flair is different from mine.' We should preserve this tradition for the sake of cultural heritage.",
+    "votes": 863,
+    "flair": "Agenda",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10519,
+        "user": "CollarLinkWitness",
+        "main": "Grix",
+        "body": "the delia main lecturing us on emotional neutrality is an event",
+        "score": 127,
+        "replies": [
+          {
+            "id": 10517,
+            "user": "CanopyCFO",
+            "main": "Delia",
+            "body": "I never claimed to be neutral.",
+            "score": 99,
+            "replies": [],
+            "time": 7,
+            "pinned": false
+          },
+          {
+            "id": 10518,
+            "user": "BumwatchArtea",
+            "main": "Neutral",
+            "body": "history will remember this exchange",
+            "score": 67,
+            "replies": [],
+            "time": 8,
+            "pinned": false
+          }
+        ],
+        "time": 9,
+        "pinned": false
+      },
+      {
+        "id": 10520,
+        "user": "CritRateApologist",
+        "main": "Neutral",
+        "body": "I don't mind the jokes. The trouble starts when people cite a meme as a calculation.",
+        "score": 55,
+        "replies": [],
+        "time": 10,
+        "pinned": false
+      },
+      {
+        "id": 10521,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "i have no argument. i have a coin.",
+        "score": 86,
+        "replies": [],
+        "time": 11,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 19",
+    "sub": "NexusFandom",
+    "author": "UIUnpaidIntern",
+    "title": "After-hours bug report etiquette",
+    "body": "If something fails in the next test build, include the location or encounter, relevant state, what you expected and what actually happened. A reproducible report is more useful than a screenshot of a character looking vaguely offended.",
+    "votes": 438,
+    "flair": "Help",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10522,
+        "user": "WestermarkLocal",
+        "main": "Banami",
+        "body": "Screenshots of the entrance and current map marker help with exploration bugs.",
+        "score": 67,
+        "replies": [],
+        "time": 12,
+        "pinned": false
+      },
+      {
+        "id": 10523,
+        "user": "TwoSeedConfidence",
+        "main": "Neutral",
+        "body": "Include the exact build hash if possible. Candidate and main have diverged.",
+        "score": 92,
+        "replies": [],
+        "time": 13,
+        "pinned": false
+      },
+      {
+        "id": 10524,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "my screenshot of delia looking offended is a separate art submission",
+        "score": 54,
+        "replies": [],
+        "time": 14,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
+  },
+  {
+    "tab": "Night shift 20",
+    "sub": "NexusFandom",
+    "author": "DataBankIntern",
+    "title": "Night shift status: review candidate still local",
+    "body": "Latest inspected public main is 52c1f70. The owner report identifies d9f9de66 as the local integration candidate. The proposed 0.2.5 assignment is a plan, not evidence that work is complete. Keep discussion open while development proceeds.",
+    "votes": 707,
+    "flair": "Status",
+    "subtitle": "November 30 · After-hours community",
+    "status": "Fictional community · 0.2.4 local candidate / 0.2.5 proposed work, no release confirmed",
+    "comments": [
+      {
+        "id": 10525,
+        "user": "ArteaTranslationTeam",
+        "main": "Neutral",
+        "body": "Good distinction. No release date has been established by the report.",
+        "score": 83,
+        "replies": [],
+        "time": 15,
+        "pinned": false
+      },
+      {
+        "id": 10526,
+        "user": "UIUnpaidIntern",
+        "main": "Neutral",
+        "body": "I'd rather have the repaired world fixture than another optimistic countdown.",
+        "score": 76,
+        "replies": [],
+        "time": 16,
+        "pinned": false
+      },
+      {
+        "id": 10527,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "the patch is currently sleeping in a worktree",
+        "score": 65,
+        "replies": [],
+        "time": 17,
+        "pinned": false
+      }
+    ],
+    "age": 0,
+    "archived": false
   }
 ];
