@@ -8,7 +8,7 @@ const ACCOUNT='nexus-net-account-v1';
 const copy=x=>JSON.parse(JSON.stringify(x));
 const valid=x=>x&&x.version===1&&typeof x.accountId==='string'&&x.profile&&Array.isArray(x.posts)&&Array.isArray(x.comments)&&Array.isArray(x.jobs)&&Array.isArray(x.notices)&&Array.isArray(x.applied);
 function create({client,storage,clock=()=>Date.now(),ask=msg=>confirm(msg)}){
- let user=null,cache=null,busy=false,conflict=false,status='Local mode',account=null,refresh=null,dialog=null,timer=null,loaded=false,remoteAhead=false,stopped=false,knownRaw=null;
+ let verifiedDeveloper=false,user=null,cache=null,busy=false,conflict=false,status='Local mode',account=null,refresh=null,dialog=null,timer=null,loaded=false,remoteAhead=false,stopped=false,knownRaw=null;
  const cacheKey=()=>ACCOUNT+':cloud:'+user.id;
  function read(k){try{return JSON.parse(storage.getItem(k)||'null')}catch{return null}}
  function saveCache(){if(!user)return;const raw=JSON.stringify(cache);try{storage.setItem(cacheKey(),raw);knownRaw=raw}catch(e){say('Browser storage unavailable; export a backup before leaving.');throw e}}
@@ -20,7 +20,7 @@ function create({client,storage,clock=()=>Date.now(),ask=msg=>confirm(msg)}){
   try{
    const {data,error}=await client.auth.getSession();if(error)throw error;if(!data.session){say('Sign in to enable private cloud storage.');return api}
    const check=await client.auth.getUser();if(check.error||!check.data.user){say('Session could not be verified. Reconnect or sign in again.');return api}
-   user=check.data.user;const cached=read(cacheKey());cache=cached&&valid(cached.state)?cached:{revision:0,dirty:false,state:null};knownRaw=storage.getItem(cacheKey());
+   user=check.data.user;try{const {data:verification,error:verificationError}=await client.from('nexus_developer_verifications').select('user_id').eq('user_id',user.id).maybeSingle();verifiedDeveloper=!verificationError&&verification?.user_id===user.id}catch{verifiedDeveloper=false}const cached=read(cacheKey());cache=cached&&valid(cached.state)?cached:{revision:0,dirty:false,state:null};knownRaw=storage.getItem(cacheKey());
    try{const row=await getRow();if(cache.dirty&&Number(cache.revision)!==Number(row?.revision||0)){conflict=true;say('Cloud and local changes differ. Export local backup before resolving.');return api}
     if(!cache.dirty){cache={revision:Number(row?.revision||0),dirty:false,state:row?copy(row.state):null};saveCache()}
     say(cache.dirty?'Local changes ready to sync.':'Cloud account loaded.')
@@ -111,7 +111,7 @@ function create({client,storage,clock=()=>Date.now(),ask=msg=>confirm(msg)}){
   const close=root.querySelector('#cloudClose');if(close){if(root===dialog)close.onclick=()=>dialog.close();else close.remove()}if(root!==dialog)root.querySelector('.net-dialog-head')?.remove();say(status);
  }
  function mount(a,onRefresh){account=a;refresh=onRefresh;if(typeof document==='undefined')return;dialog=document.createElement('dialog');dialog.className='net-dialog';dialog.id='netCloudDialog';document.body.appendChild(dialog);const b=document.getElementById('netCloud');if(b)b.onclick=()=>{draw();dialog.showModal()};say(status);if(user){sync();timer=setInterval(()=>sync(),15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});window.addEventListener('online',()=>sync())}}
- const api={boot,storage:scoped,mount,renderSettings:root=>draw(root),sync,migrateGuest,useCloud,login,logout,get user(){return user},get status(){return status},get conflict(){return conflict},get dirty(){return !!cache?.dirty}};return api
+ const api={boot,storage:scoped,mount,renderSettings:root=>draw(root),sync,migrateGuest,useCloud,login,logout,get user(){return user},get verifiedDeveloper(){return !!user&&verifiedDeveloper},get status(){return status},get conflict(){return conflict},get dirty(){return !!cache?.dirty}};return api
 }
 global.NexusCloud={create,createDefault:()=>create({client:global.supabase?.createClient(URL,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}})||null,storage:global.localStorage})};
 })(typeof window!=='undefined'?window:globalThis);
