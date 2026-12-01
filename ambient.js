@@ -6,15 +6,16 @@ const NEXUS_AMBIENT_URL="https://eqdnlwzeewjvbouldxpn.supabase.co", NEXUS_AMBIEN
  const batchRef=id=>"local-ambient-"+id;
  const flatten=cs=>cs.flatMap(c=>[c,...flatten(c.replies||[])]);
  const has=Object.prototype.hasOwnProperty;
+ const mediaFields=x=>x?.memeRecipe&&typeof x.memeRecipe==='object'?{memeRecipe:x.memeRecipe}:{};
  function apply(threads,batches){
   let changes=0;
   for(const row of batches){const id=Number(row.id),at=Date.parse(row.created_at),p=row.content?.post;if(!integer(id)||!Number.isFinite(at)||!p||!Array.isArray(p.comments)||typeof p.title!=="string"||typeof p.body!=="string")continue;
    let t=threads.find(x=>x.localId===batchRef(id));
-   if(!t){t={localId:batchRef(id),ambient:true,author:p.author,main:p.main,sub:p.sub,title:p.title,body:p.body,flair:p.flair,votes:p.votes,age:0,createdAt:at,poll:Array.isArray(p.poll)?p.poll:[],...(typeof p.media==='string'?{media:p.media}:{}),guideSlug:row.content.guideSlug||null,comments:[],archived:false,tab:p.title,status:"Fictional community · AI-generated discussion"};threads.push(t);changes++}
-   const nodes=new Map();for(const [i,c] of p.comments.entries()){const cid=commentId(id,i+1);let live=flatten(t.comments).find(x=>x.id===cid);if(!live){live={id:cid,user:c.user,main:c.main,body:c.body,score:c.score,createdAt:at,time:0,replies:[],pinned:false,ambient:true};const parent=nodes.get(c.parent);(parent?parent.replies:t.comments).push(live);changes++}nodes.set(i,live)}
+   if(!t){t={localId:batchRef(id),ambient:true,author:p.author,main:p.main,sub:p.sub,title:p.title,body:p.body,flair:p.flair,votes:p.votes,age:0,createdAt:at,poll:Array.isArray(p.poll)?p.poll:[],...(typeof p.media==='string'?{media:p.media}:{}),...mediaFields(p),guideSlug:row.content.guideSlug||null,comments:[],archived:false,tab:p.title,status:"Fictional community · AI-generated discussion"};threads.push(t);changes++}
+   const nodes=new Map();for(const [i,c] of p.comments.entries()){const cid=commentId(id,i+1);let live=flatten(t.comments).find(x=>x.id===cid);if(!live){live={id:cid,user:c.user,main:c.main,body:c.body,score:c.score,createdAt:at,time:0,replies:[],pinned:false,ambient:true,...mediaFields(c)};const parent=nodes.get(c.parent);(parent?parent.replies:t.comments).push(live);changes++}nodes.set(i,live)}
   }
   for(const row of batches){const id=Number(row.id),at=Date.parse(row.created_at),ref=row.content?.followupRef;if(!integer(id)||!Number.isFinite(at)||typeof ref!=="string")continue;const t=/^\d+$/.test(ref)?threads[Number(ref)]:threads.find(x=>x.localId===ref);if(!t||t.localMine)continue;
-   for(const [i,c] of (row.content.followups||[]).entries()){const cid=commentId(id,51+i);const cs=flatten(t.comments);if(cs.some(x=>x.id===cid))continue;const parent=cs.find(x=>x.id===c.parentId);(parent?parent.replies:t.comments).push({id:cid,user:c.user,main:c.main,body:c.body,score:c.score,createdAt:Math.max(at,parent?.createdAt||0,t.createdAt||0),time:0,replies:[],pinned:false,ambient:true});changes++}
+   for(const [i,c] of (row.content.followups||[]).entries()){const cid=commentId(id,51+i);const cs=flatten(t.comments);if(cs.some(x=>x.id===cid))continue;const parent=cs.find(x=>x.id===c.parentId);(parent?parent.replies:t.comments).push({id:cid,user:c.user,main:c.main,body:c.body,score:c.score,createdAt:Math.max(at,parent?.createdAt||0,t.createdAt||0),time:0,replies:[],pinned:false,ambient:true,...mediaFields(c)});changes++}
   }return changes
  }
  let last=0,loading=false;
