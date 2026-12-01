@@ -30925,5 +30925,453 @@ const threads = [
       "createdAt": 1796107386004
     }
   ]
+},
+{
+  "tab": "Knowledge agenda 1",
+  "sub": "NexusAgenda",
+  "author": "CollarLinkWitness",
+  "title": "imagine doing a whole animation to deal ZERO damage",
+  "body": "i checked Renault's Skill 2 description and this mf really took a personal day mid fight.",
+  "flair": "Slander",
+  "memeRecipe": {
+    "kind": "comparison",
+    "title": "THE HUNT EXPERIENCE",
+    "items": [
+      {
+        "art": "Renault",
+        "caption": "25% ACTION ADVANCE"
+      },
+      {
+        "art": "Grix",
+        "caption": "JUST HIT THE GUY"
+      }
+    ],
+    "footer": "Skill 2 does no damage. The rest is agenda."
+  },
+  "comments": [
+    {
+      "id": 10672,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "body": "its called investing you broke bitch",
+      "score": 48,
+      "replies": [
+        {
+          "id": 10670,
+          "user": "TheRealCarryIsRent",
+          "main": "Malcoda",
+          "body": "",
+          "score": 73,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796150041000,
+          "memeRecipe": {
+            "kind": "template",
+            "title": "",
+            "items": [
+              {
+                "art": "Malcoda",
+                "caption": "THE COURT WOULD LIKE TO SEE THE RETURNS"
+              }
+            ],
+            "footer": "",
+            "template": "court"
+          }
+        },
+        {
+          "id": 10671,
+          "user": "QuarryTax",
+          "main": "Renault",
+          "body": "it's CRIT DMG and action advance. you guys are actually playing with your monitors off",
+          "score": -4,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796150042000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150043000
+    },
+    {
+      "id": 10673,
+      "user": "NoEyesStillHits",
+      "main": "Planos",
+      "body": "i feel attacked",
+      "score": 91,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150044000
+    },
+    {
+      "id": 10674,
+      "user": "CollarLinkWitness",
+      "main": "Grix",
+      "body": "oh my god the blind guy is here",
+      "score": 37,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150045000
+    }
+  ],
+  "votes": 183,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire · based on player-facing knowledge",
+  "createdAt": 1796150040000,
+  "publishedAt": 1796150040000
+},
+{
+  "tab": "Knowledge agenda 2",
+  "sub": "NexusAgenda",
+  "author": "WhitefireApologist",
+  "title": "his greatest enemy isn't the Dictum its IKEA",
+  "body": "Vega's tail voice line confirms he keeps breaking furniture. I demand compensation for the people of Ashveil.",
+  "flair": "Catching strays",
+  "memeRecipe": {
+    "kind": "template",
+    "title": "CALDERA PROPERTY DAMAGE WATCH",
+    "items": [
+      {
+        "art": "Vega",
+        "caption": "REPEAT FURNITURE OFFENDER"
+      }
+    ],
+    "footer": "",
+    "template": "wanted"
+  },
+  "comments": [
+    {
+      "id": 10675,
+      "user": "AshveilHeart",
+      "main": "Vega",
+      "body": "how big is the repair budget holy shit",
+      "score": 23,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150042000
+    },
+    {
+      "id": 10676,
+      "user": "PinkFlameNurse",
+      "main": "Vindell",
+      "body": "",
+      "score": 68,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150043000,
+      "memeRecipe": {
+        "kind": "comparison",
+        "title": "Before and after the inspection",
+        "items": [
+          {
+            "art": "Vega",
+            "caption": "COMMAND PRESENCE"
+          },
+          {
+            "art": "Vindell",
+            "caption": "THE GUY WHO HAS TO DEAL WITH IT"
+          }
+        ],
+        "footer": "Fanon, obviously."
+      }
+    },
+    {
+      "id": 10677,
+      "user": "TheRealCarryIsRent",
+      "main": "Malcoda",
+      "body": "we sell reinforced chairs. dm for wholesale pricing",
+      "score": 44,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150044000
+    },
+    {
+      "id": 10678,
+      "user": "FortySevenPercent",
+      "main": "Vega",
+      "body": "he spends his own hp on basic attacks do you genuinely think he gives a fuck about a chair",
+      "score": 79,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150045000
+    }
+  ],
+  "votes": 251,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire · based on player-facing knowledge",
+  "createdAt": 1796150041000,
+  "publishedAt": 1796150041000
+},
+{
+  "tab": "Knowledge agenda 3",
+  "sub": "NexusAgenda",
+  "author": "NoEyesStillHits",
+  "title": "six arrows at dawn and yall still call him blind for a living",
+  "body": "Glintfall is SIX hits in one Basic. Put some respect on Aimless Eros.",
+  "flair": "Glaze",
+  "memeRecipe": {
+    "kind": "comparison",
+    "title": "ACCURACY CHECK",
+    "items": [
+      {
+        "art": "Planos",
+        "caption": "SIX HITS. NO EYES."
+      },
+      {
+        "art": "Renault",
+        "caption": "EYES. STILL HAS TO COUNT LEAVES."
+      }
+    ],
+    "footer": "Comparing hit counts is not a damage benchmark. I do not care."
+  },
+  "comments": [
+    {
+      "id": 10680,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "body": "the fact you have to announce his job title every post is so fucking sad",
+      "score": 27,
+      "replies": [
+        {
+          "id": 10679,
+          "user": "NoEyesStillHits",
+          "main": "Planos",
+          "body": "",
+          "score": 64,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796150043000,
+          "memeRecipe": {
+            "kind": "template",
+            "title": "",
+            "items": [
+              {
+                "art": "Planos",
+                "caption": "I WOULD READ THE ALLEGATIONS IF I COULD"
+              }
+            ],
+            "footer": "",
+            "template": "podium"
+          }
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150044000
+    },
+    {
+      "id": 10681,
+      "user": "QuarryTax",
+      "main": "Renault",
+      "body": "how did we get dragged into this",
+      "score": 41,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150045000
+    },
+    {
+      "id": 10682,
+      "user": "FuinWitness",
+      "main": "Ipheion",
+      "body": "yall have six hits and we have beads. god help us",
+      "score": 39,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150046000
+    }
+  ],
+  "votes": 204,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire · based on player-facing knowledge",
+  "createdAt": 1796150042000,
+  "publishedAt": 1796150042000
+},
+{
+  "tab": "Knowledge agenda 4",
+  "sub": "NexusAgenda",
+  "author": "Timeline.exe",
+  "title": "Finality when somebody opens their arms",
+  "body": "Asteria has an entire greeting about not knowing where to put her hands during a hug. Please read the voice lines before you tell me she's personally plotting the end of the universe.",
+  "flair": "Shitpost",
+  "memeRecipe": {
+    "kind": "reaction",
+    "title": "THE ESCHATON AUTOMATON",
+    "items": [
+      {
+        "art": "Asteria",
+        "caption": "calculating an unknown equation",
+        "label": "Lore enthusiasts"
+      },
+      {
+        "art": "Asteria",
+        "caption": "WAIT WHERE DO MY HANDS GO",
+        "label": "One hug later"
+      }
+    ],
+    "footer": "Paraphrased from her Data Bank and awkward greeting."
+  },
+  "comments": [
+    {
+      "id": 10685,
+      "user": "GodEngineLeaker",
+      "main": "Asteria",
+      "body": "the hug is a metaphor for the convergence of two timelines",
+      "score": 7,
+      "replies": [
+        {
+          "id": 10683,
+          "user": "Timeline.exe",
+          "main": "Asteria",
+          "body": "what the fuck are you talking about",
+          "score": 104,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796150044000
+        },
+        {
+          "id": 10684,
+          "user": "ArchiveCartographer",
+          "main": "Serre",
+          "body": "she literally doesn't know what the equation means. leave her alone",
+          "score": 34,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796150045000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150046000
+    },
+    {
+      "id": 10686,
+      "user": "FourKarmaAndNoBitches",
+      "main": "Ipheion",
+      "body": "idk man that's my daughter",
+      "score": 28,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150047000
+    },
+    {
+      "id": 10687,
+      "user": "AsteriaCalendarClub",
+      "main": "Asteria",
+      "body": "i love her so much",
+      "score": 57,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150048000
+    }
+  ],
+  "votes": 329,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire · based on player-facing knowledge",
+  "createdAt": 1796150043000,
+  "publishedAt": 1796150043000
+},
+{
+  "tab": "Knowledge agenda 5",
+  "sub": "NexusAgenda",
+  "author": "GremoryLabEthics",
+  "title": "the Data Bank is clearly written by Grix mains",
+  "body": "They put violations of autonomy in the overview right next to being brilliant and fashionable. The prosecution is obsessed with her.",
+  "flair": "Slander",
+  "memeRecipe": {
+    "kind": "template",
+    "title": "GREMORY DEFENSE STRATEGY",
+    "items": [
+      {
+        "art": "Gremory",
+        "caption": "YOUR HONOR SHE HAD A CUTE OUTFIT"
+      }
+    ],
+    "footer": "",
+    "template": "court"
+  },
+  "comments": [
+    {
+      "id": 10688,
+      "user": "GrixDefenseLeague",
+      "main": "Grix",
+      "body": "",
+      "score": 87,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150045000,
+      "memeRecipe": {
+        "kind": "template",
+        "title": "",
+        "items": [
+          {
+            "art": "Gremory",
+            "caption": "THE DATA BANK LITERALLY NAMED THE VICTIM"
+          }
+        ],
+        "footer": "",
+        "template": "wanted"
+      }
+    },
+    {
+      "id": 10690,
+      "user": "ReagentSafetyInspector",
+      "main": "Gremory",
+      "body": "as a gremory main i am begging you to shut the fuck up",
+      "score": 111,
+      "replies": [
+        {
+          "id": 10689,
+          "user": "RiggedSinceDayOne",
+          "main": "Gremory",
+          "body": "this is why i play with the lore tab closed",
+          "score": 14,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796150046000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150047000
+    },
+    {
+      "id": 10691,
+      "user": "CollarLinkWitness",
+      "main": "Grix",
+      "body": "calling the literal character bio a hit piece is generational cope",
+      "score": 53,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796150048000
+    }
+  ],
+  "votes": 387,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire · based on player-facing knowledge",
+  "createdAt": 1796150044000,
+  "publishedAt": 1796150044000
 }
 ];
