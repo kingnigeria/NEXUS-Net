@@ -29996,5 +29996,714 @@ const threads = [
   ],
   "createdAt": 1796102880000,
   "publishedAt": 1796102880000
+},
+{
+  "tab": "Creative agenda 1",
+  "sub": "NexusAgenda",
+  "author": "CollarLinkWitness",
+  "title": "renault mains when they discover the casino has a house edge",
+  "body": "",
+  "flair": "Slander",
+  "votes": 142,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire",
+  "memeRecipe": {
+    "kind": "template",
+    "template": "clown",
+    "title": "",
+    "footer": "",
+    "items": [
+      {
+        "art": "Renault",
+        "caption": "one more roll bro i swear"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "id": 10626,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "body": "fuck off 😭",
+      "score": 34,
+      "replies": [
+        {
+          "id": 10624,
+          "user": "CloverLeafCasino",
+          "main": "Renault",
+          "body": "",
+          "score": 22,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796103420000,
+          "memeRecipe": {
+            "kind": "template",
+            "template": "court",
+            "title": "",
+            "footer": "",
+            "items": [
+              {
+                "art": "Grix",
+                "caption": "SIR THIS IS A HUNT CHARACTER"
+              }
+            ]
+          }
+        },
+        {
+          "id": 10625,
+          "user": "CollarLinkWitness",
+          "main": "Grix",
+          "body": "your honor he bet the rent",
+          "score": 18,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796103420000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103420000
+    },
+    {
+      "id": 10627,
+      "user": "NoEyesStillHits",
+      "main": "Planos",
+      "body": "lmao",
+      "score": 9,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103420000
+    },
+    {
+      "id": 10628,
+      "user": "NormalAttackVictim",
+      "main": "Renault",
+      "body": "i hate that this is how half my runs feel",
+      "score": 27,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103420000
+    },
+    {
+      "id": 10630,
+      "user": "QuarryTax",
+      "main": "Renault",
+      "body": "we're not all degenerates",
+      "score": -6,
+      "replies": [
+        {
+          "id": 10629,
+          "user": "CasinoMain",
+          "main": "Renault",
+          "body": "speak for yourself",
+          "score": 48,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796103420000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103420000
+    }
+  ],
+  "createdAt": 1796103360000,
+  "publishedAt": 1796103360000
+},
+{
+  "tab": "Creative agenda 2",
+  "sub": "NexusAgenda",
+  "author": "BalthazarsUnion",
+  "title": "Balthazar and Briar negotiating the next patch",
+  "body": "imagine being a servant in this economy. fuck that.",
+  "flair": "Shitpost",
+  "votes": 188,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire",
+  "memeRecipe": {
+    "kind": "comparison",
+    "title": "The household budget",
+    "items": [
+      {
+        "art": "Lua",
+        "caption": "ONE MORE ATTACK"
+      },
+      {
+        "art": "cut_lua2",
+        "caption": "ONE MORE COSTUME"
+      }
+    ],
+    "footer": "Balthazar's pay: exposure."
+  },
+  "comments": [
+    {
+      "id": 10632,
+      "user": "LittleMissCannon",
+      "main": "Lua",
+      "body": "my princess has never done anything wrong in her entire life",
+      "score": 61,
+      "replies": [
+        {
+          "id": 10631,
+          "user": "BalthazarsUnion",
+          "main": "Lua",
+          "body": "the union has screenshots",
+          "score": 29,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796103540000,
+          "memeRecipe": {
+            "kind": "template",
+            "template": "wanted",
+            "title": "",
+            "footer": "",
+            "items": [
+              {
+                "art": "Lua",
+                "caption": "ALLEGED WAGE THEFT"
+              }
+            ]
+          }
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103540000
+    },
+    {
+      "id": 10633,
+      "user": "LuasLegalGuardian",
+      "main": "Lua",
+      "body": "why is my main catching labor law charges now 😭",
+      "score": 35,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103540000
+    },
+    {
+      "id": 10634,
+      "user": "ShipTaxCollector",
+      "main": "Malcoda",
+      "body": "i know a guy who can finance the strike",
+      "score": 8,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103540000
+    },
+    {
+      "id": 10635,
+      "user": "EtchantEnjoyer",
+      "main": "Gremory",
+      "body": "the fucking costume budget lmao",
+      "score": 11,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103540000
+    }
+  ],
+  "createdAt": 1796103480000,
+  "publishedAt": 1796103480000
+},
+{
+  "tab": "Creative agenda 3",
+  "sub": "NexusAgenda",
+  "author": "RiggedSinceDayOne",
+  "title": "remember the elation funeral? neither do these mfs",
+  "body": "Old thread: #70. Some of you had the eulogy drafted before the candidate even existed. I'm keeping this one in the vault.",
+  "flair": "Receipts",
+  "votes": 249,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire",
+  "memeRecipe": {
+    "kind": "template",
+    "template": "gravestone",
+    "title": "THE FUNERAL HAS BEEN CANCELLED",
+    "footer": "Callback to the archived Elation funeral thread, not a new balance result.",
+    "items": [
+      {
+        "art": "Gremory",
+        "caption": "RIP the funeral agenda"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "id": 10638,
+      "user": "ReagentSafetyInspector",
+      "main": "Gremory",
+      "body": "i was literally there and you were panicking too",
+      "score": 78,
+      "replies": [
+        {
+          "id": 10636,
+          "user": "RiggedSinceDayOne",
+          "main": "Gremory",
+          "body": "that was strategic fear",
+          "score": 22,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796103660000
+        },
+        {
+          "id": 10637,
+          "user": "AV_Janitor",
+          "main": "Neutral",
+          "body": "saved",
+          "score": 14,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796103660000,
+          "memeRecipe": {
+            "kind": "template",
+            "template": "court",
+            "title": "",
+            "footer": "",
+            "items": [
+              {
+                "art": "Gremory",
+                "caption": "THE ARCHIVE IS PUBLIC"
+              }
+            ]
+          }
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103660000
+    },
+    {
+      "id": 10639,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "body": "cope is a renewable resource",
+      "score": 15,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103660000
+    },
+    {
+      "id": 10640,
+      "user": "DebtNation",
+      "main": "Xie Moyin",
+      "body": "elation fans celebrating the absence of a nerf like they won a war",
+      "score": -4,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103660000
+    }
+  ],
+  "createdAt": 1796103600000,
+  "publishedAt": 1796103600000
+},
+{
+  "tab": "Creative agenda 4",
+  "sub": "NexusAgenda",
+  "author": "GodEngineLeaker",
+  "title": "ASTERIA NATION I HAVE CONNECTED THE DOTS",
+  "body": "The clock has hands. The God Engine has no hands. Ipheion has hands. Therefore the next Lightning teammate will be a clock. I'm telling you this is the biggest fucking hint in the game.",
+  "flair": "Shitpost",
+  "votes": 76,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire",
+  "memeRecipe": {
+    "kind": "roster",
+    "title": "EXHIBIT A",
+    "items": [
+      {
+        "art": "Asteria",
+        "caption": "TIME"
+      },
+      {
+        "art": "Ipheion",
+        "caption": "LIGHTNING"
+      },
+      {
+        "art": "Noue",
+        "caption": "HANDS"
+      },
+      {
+        "art": "Malcoda",
+        "caption": "CLOCKS COST MONEY"
+      }
+    ],
+    "footer": "Source: my sleep schedule"
+  },
+  "comments": [
+    {
+      "id": 10641,
+      "user": "Timeline.exe",
+      "main": "Asteria",
+      "body": "",
+      "score": 55,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103780000,
+      "memeRecipe": {
+        "kind": "template",
+        "template": "button",
+        "title": "",
+        "footer": "",
+        "items": [
+          {
+            "art": "Asteria",
+            "caption": "Delete post / delete account"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10642,
+      "user": "FourKarmaAndNoBitches",
+      "main": "Ipheion",
+      "body": "atp i would pull a fucking toaster",
+      "score": 31,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103780000
+    },
+    {
+      "id": 10643,
+      "user": "AsteriaCalendarClub",
+      "main": "Asteria",
+      "body": "somebody take his calculator away",
+      "score": 13,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103780000
+    },
+    {
+      "id": 10645,
+      "user": "ArchiveCartographer",
+      "main": "Serre",
+      "body": "Noue???",
+      "score": 16,
+      "replies": [
+        {
+          "id": 10644,
+          "user": "GodEngineLeaker",
+          "main": "Asteria",
+          "body": "he knows too much",
+          "score": -2,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796103780000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103780000
+    },
+    {
+      "id": 10646,
+      "user": "FuinWitness",
+      "main": "Ipheion",
+      "body": "i believe you bro. not because this makes sense",
+      "score": 18,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103780000
+    }
+  ],
+  "createdAt": 1796103720000,
+  "publishedAt": 1796103720000
+},
+{
+  "tab": "Creative agenda 5",
+  "sub": "NexusAgenda",
+  "author": "AshveilHeart",
+  "title": "vega x vindell fans have it easy. my ship is two men fighting the health bar",
+  "body": "i drew up the dynamic and all i can say is please get these idiots a room",
+  "flair": "Shipping",
+  "votes": 116,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire",
+  "memeRecipe": {
+    "kind": "comparison",
+    "title": "Peak romance apparently",
+    "items": [
+      {
+        "art": "cut_vega2",
+        "caption": "I CAN TAKE IT"
+      },
+      {
+        "art": "cut_vindell3",
+        "caption": "I KNOW. THAT'S WHY I'M HERE"
+      }
+    ],
+    "footer": "Fanon ship joke, not a canon relationship."
+  },
+  "comments": [
+    {
+      "id": 10647,
+      "user": "ShipTaxCollector",
+      "main": "Malcoda",
+      "body": "hold on let them cook",
+      "score": 44,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103900000
+    },
+    {
+      "id": 10649,
+      "user": "WhitefireApologist",
+      "main": "Vega",
+      "body": "this is why yall don't get invited to the balance threads",
+      "score": -5,
+      "replies": [
+        {
+          "id": 10648,
+          "user": "AshveilHeart",
+          "main": "Vega",
+          "body": "i have a spreadsheet of kisses too bitch",
+          "score": 39,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796103900000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103900000
+    },
+    {
+      "id": 10650,
+      "user": "GrixDefenseLeague",
+      "main": "Grix",
+      "body": "when do we get the dog divorce arc",
+      "score": 12,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103900000
+    },
+    {
+      "id": 10651,
+      "user": "PinkFlameNurse",
+      "main": "Vindell",
+      "body": "the bar is on the floor and he is still trying to get below it",
+      "score": 51,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796103900000
+    }
+  ],
+  "createdAt": 1796103840000,
+  "publishedAt": 1796103840000
+},
+{
+  "tab": "Creative agenda 6",
+  "sub": "NexusLore",
+  "author": "FoggyGlasses",
+  "title": "the eclipse lore is taking years off my life",
+  "body": "everybody else gets cute outfit discourse and i get to argue whether a ruin was imported from a dead universe. i love her but jesus christ",
+  "flair": "Doomposting",
+  "votes": 58,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire",
+  "memeRecipe": {
+    "kind": "template",
+    "template": "podium",
+    "title": "ECLIPSE PRESS CONFERENCE",
+    "footer": "",
+    "items": [
+      {
+        "art": "Serre",
+        "caption": "We have discovered another thing we cannot explain."
+      }
+    ]
+  },
+  "comments": [
+    {
+      "id": 10652,
+      "user": "ZoneApologist",
+      "main": "Serre",
+      "body": "she could read a phone book and id still pull",
+      "score": 42,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796104020000
+    },
+    {
+      "id": 10653,
+      "user": "NightshadeLoreNerd",
+      "main": "Delia",
+      "body": "leave the canopy out of this please",
+      "score": 9,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796104020000
+    },
+    {
+      "id": 10655,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "body": "your main is a map with glasses",
+      "score": 3,
+      "replies": [
+        {
+          "id": 10654,
+          "user": "SerreWardrobe",
+          "main": "Serre",
+          "body": "and she serves cunt. next question.",
+          "score": 60,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796104020000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796104020000
+    },
+    {
+      "id": 10656,
+      "user": "ArteaTranslationTeam",
+      "main": "Neutral",
+      "body": "the actual ruin question is interesting tho. I want to know what a normal historian in Artea can establish without knowing anything about previous cycles.",
+      "score": 19,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796104020000
+    }
+  ],
+  "createdAt": 1796103960000,
+  "publishedAt": 1796103960000
+},
+{
+  "tab": "Creative agenda 7",
+  "sub": "NexusAgenda",
+  "author": "AtenaApologist",
+  "title": "my extremely scientific stance comparison",
+  "body": "i am a balanced and well adjusted player.",
+  "flair": "Glaze",
+  "votes": 95,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire",
+  "memeRecipe": {
+    "kind": "chart",
+    "title": "Hours spent staring respectfully",
+    "items": [
+      {
+        "art": "Atena",
+        "caption": "Atena",
+        "value": 100
+      },
+      {
+        "art": "Aiax",
+        "caption": "Aiax",
+        "value": 99
+      },
+      {
+        "art": "Noue",
+        "caption": "The priest judging us",
+        "value": 2
+      }
+    ],
+    "footer": "Made up numbers. These are vibes."
+  },
+  "comments": [
+    {
+      "id": 10657,
+      "user": "AiaxGymMembership",
+      "main": "Aiax & Atena",
+      "body": "",
+      "score": 48,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796104140000,
+      "memeRecipe": {
+        "kind": "template",
+        "template": "court",
+        "title": "",
+        "footer": "",
+        "items": [
+          {
+            "art": "Aiax",
+            "caption": "I OBJECT"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10659,
+      "user": "MrSanctuary",
+      "main": "Noue",
+      "body": "seek forgiveness",
+      "score": 17,
+      "replies": [
+        {
+          "id": 10658,
+          "user": "AtenaApologist",
+          "main": "Aiax & Atena",
+          "body": "no ❤️",
+          "score": 26,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796104140000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796104140000
+    },
+    {
+      "id": 10660,
+      "user": "CrackedShieldEnjoyer",
+      "main": "Aiax & Atena",
+      "body": "this sub is cooked man",
+      "score": 22,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796104140000
+    },
+    {
+      "id": 10661,
+      "user": "AtenaEnthusiast",
+      "main": "Aiax & Atena",
+      "body": "for once the two sides are almost tied lmfao",
+      "score": 12,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796104140000
+    }
+  ],
+  "createdAt": 1796104080000,
+  "publishedAt": 1796104080000
 }
 ];
