@@ -4,7 +4,7 @@
 const escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const str=(x,n)=>typeof x==='string'?x.slice(0,n):'';
 const own=(o,k)=>typeof k==='string'&&Object.prototype.hasOwnProperty.call(o||{},k);
-const source=(a,k)=>{const path=own(a.media,k)?a.media[k]:own(a.avatars,k)?a.avatars[k]:'';return (!/^ext_/.test(k)||/^ext_[a-f0-9]{20}$/.test(k)&&a.provenance?.[k]&&/^assets\/media\/external\/ext_[a-f0-9]{20}\.(?:png|jpe?g|webp)$/.test(path))&&typeof path==='string'&&/^assets\/[a-zA-Z0-9_./-]+\.(?:webp|png|jpe?g|gif)$/i.test(path)&&!path.includes('..')?path:''};
+const source=(a,k)=>{const path=own(a.media,k)?a.media[k]:own(a.avatars,k)?a.avatars[k]:'';return (!/^gen_/.test(k)||/^gen_[a-f0-9]{20}$/.test(k)&&a.provenance?.[k]?.sourceType==='generated'&&a.provenance[k].review==='owner-approved'&&/^assets\/media\/generated\/gen_[a-f0-9]{20}\.(?:png|jpe?g|webp)$/.test(path))&&(!/^ext_/.test(k)||/^ext_[a-f0-9]{20}$/.test(k)&&a.provenance?.[k]&&/^assets\/media\/external\/ext_[a-f0-9]{20}\.(?:png|jpe?g|webp)$/.test(path))&&typeof path==='string'&&/^assets\/[a-zA-Z0-9_./-]+\.(?:webp|png|jpe?g|gif)$/i.test(path)&&!path.includes('..')?path:''};
 const types=['roster','comparison','reaction','poster','chart','template','layers'];
 const palettes=['paper','black','red','blue','green'];
 const bounded=(x,min,max)=>typeof x==='number'&&Number.isFinite(x)&&x>=min&&x<=max;
@@ -39,7 +39,8 @@ function renderCore(r,a){
 }
 function externalCredit(r,a){
  const seen=new Set(),rows=[];
- for(const x of r.items){if(!/^ext_[a-f0-9]{20}$/.test(x.art)||seen.has(x.art))continue;seen.add(x.art);
+ for(const x of r.items){if(!/^(?:ext|gen)_[a-f0-9]{20}$/.test(x.art)||seen.has(x.art))continue;seen.add(x.art);
+ if(/^gen_/.test(x.art)){const p=a.provenance?.[x.art];if(p?.sourceType==='generated'&&p.review==='owner-approved')rows.push('<div>AI-generated fan artwork · '+escape(p.title)+' · '+escape(p.provider)+'</div>');continue}
  const p=a.provenance?.[x.art];if(!p||!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:[^\s<>"']+$/.test(p.source))continue;
  const licenseLink=/^https:\/\/creativecommons\.org\/(?:licenses\/by\/4\.0|publicdomain\/zero\/1\.0)\/$/.test(p.licenseUrl)?'<a href="'+escape(p.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+escape(p.license)+'</a>':escape(p.license);
  rows.push('<div><a href="'+escape(p.source)+'" target="_blank" rel="noopener noreferrer">'+escape(p.title)+'</a> · '+escape(p.artist||'Creator listed at source')+' · '+licenseLink+' · may be cropped/composited</div>');
