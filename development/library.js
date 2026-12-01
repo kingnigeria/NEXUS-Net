@@ -83,7 +83,7 @@ try{
   }
  }
 
- function navigation(){list.innerHTML=docs.map(d=>'<button class="doc-link '+(d.slug===selected?.slug?'active':'')+'" data-doc="'+esc(d.slug)+'">'+esc(d.title)+'<br><small class="quiet">'+esc(d.status)+'</small></button>').join('')}
+ function navigation(){const child=docs.find(d=>d.slug==='living-artea-docker'),ordered=docs.filter(d=>d!==child);if(child){const i=ordered.findIndex(d=>d.slug==='living-artea');ordered.splice(i<0?ordered.length:i+1,0,child)}list.innerHTML=ordered.map(d=>'<button class="doc-link '+(d.slug===selected?.slug?'active':'')+'" data-doc="'+esc(d.slug)+'"'+(d.slug==='living-artea-docker'?' style="margin-left:12px;width:calc(100% - 12px);border-left:2px solid #d9b879"':'')+'>'+(d.slug==='living-artea-docker'?'↳ ':'')+esc(d.title)+'<br><small class="quiet">'+esc(d.status)+'</small></button>').join('')}
  function markdown(){const d=selected;return '# '+d.title+'\n\n'+d.status+' | v'+d.version+'\n\n'+d.content.summary+'\n\n'+d.content.sections.map(s=>'## '+s.heading+'\n\n'+s.paragraphs.join('\n\n')+'\n\n'+(s.examples||[]).map(x=>'> '+x).join('\n\n')).join('\n\n')}
  function download(){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([markdown()],{type:'text/markdown;charset=utf-8'}));a.href=url;a.download='NEXUS_'+selected.slug+'_v'+selected.version+'.md';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
  function render(){navigation();const d=selected,sections=d.content.sections||[];
