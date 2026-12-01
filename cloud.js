@@ -111,7 +111,8 @@ function create({client,storage,clock=()=>Date.now(),ask=msg=>confirm(msg)}){
   const close=root.querySelector('#cloudClose');if(close){if(root===dialog)close.onclick=()=>dialog.close();else close.remove()}if(root!==dialog)root.querySelector('.net-dialog-head')?.remove();say(status);
  }
  function mount(a,onRefresh){account=a;refresh=onRefresh;if(typeof document==='undefined')return;dialog=document.createElement('dialog');dialog.className='net-dialog';dialog.id='netCloudDialog';document.body.appendChild(dialog);const b=document.getElementById('netCloud');if(b)b.onclick=()=>{draw();dialog.showModal()};say(status);if(user){sync();timer=setInterval(()=>sync(),15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});window.addEventListener('online',()=>sync())}}
- const api={boot,storage:scoped,mount,renderSettings:root=>draw(root),sync,migrateGuest,useCloud,login,logout,get user(){return user},get verifiedDeveloper(){return !!user&&verifiedDeveloper},get status(){return status},get conflict(){return conflict},get dirty(){return !!cache?.dirty}};return api
+ async function poll(ref,option=null){if(!user||!client)throw Error('Sign in to vote.');const {data,error}=await client.rpc('nexus_poll_vote',{p_ref:String(ref),p_option:option});if(error)throw error;return data}
+ const api={poll,boot,storage:scoped,mount,renderSettings:root=>draw(root),sync,migrateGuest,useCloud,login,logout,get user(){return user},get verifiedDeveloper(){return !!user&&verifiedDeveloper},get status(){return status},get conflict(){return conflict},get dirty(){return !!cache?.dirty}};return api
 }
 global.NexusCloud={create,createDefault:()=>create({client:global.supabase?.createClient(URL,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}})||null,storage:global.localStorage})};
 })(typeof window!=='undefined'?window:globalThis);
