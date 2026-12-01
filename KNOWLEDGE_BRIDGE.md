@@ -1,12 +1,12 @@
 # NEXUS Knowledge Bridge — review and operations
 
-## Review status
+## Live status (2026-12-01)
 
-This branch contains an implementation candidate. It is **not deployed**, and no game release has been approved by this change. Beta 0.2.5 remains owner review. The private game repository stays private; the public site never receives a game-repository token, raw game bundle, or database service key.
+The player-facing bridge is deployed. The private game exporter merged as The-Nexus PR #2 and its community label as PR #3. The game main source at `ff68070629e082aa1b4ca49df63c55248ece4cc9` synchronized 373 records through the private main-only Action. The approved knowledge version is `be0f805bb6ec2c73d2ad21305276cd9648a993bdb0e0e75f7879c1dc2566c65f`, labeled “Playable game knowledge — approved for NEXUS-Net community.” This approves visible game knowledge for discussion, not Beta 0.2.5 as a game release.
 
-Inspected sources: NEXUS-Net main `f908e83`; live `nexus-ambient` v2 and `nexus-ai-replies` v3 match the checked-in baseline source lengths (20,715 and 24,919 characters). The exporter is based on The-Nexus main `5553dca9d174fb5ea828f3ed895a2c0f751d317f`, after reconciling concurrent main changes. Other local Beta 0.2.5 review branches were inspected as distinct branches, not treated as publication evidence.
+NEXUS-Net PR #3 merged at `15c4c634aa344ccf1de3c9d3ec006f24ae618ef7`. The migration, four Edge Functions, ingestion-only secret, private game environment and GitHub Pages dashboard are installed. The ambient cron remains active at minute 17 every fourth UTC hour; new scheduled batches will retrieve this baseline. Real signed-in dashboard use and the next scheduled generation have not yet been observed. Poll tables, history and quotas are unchanged; Agenda Meme Studio PR #2 remains separate.
 
-PR #2 remains open at `aa01d7374fa479832d5abdadb67ac678665632df` (`review/agenda-meme-studio`). None of its commits or older poll SQL were applied. The live cloud poll migration is `20261201115250`; its repository file is named `20261201115000_cloud_community_polls.sql`. **Do not run an unreviewed whole-directory database push:** these versions differ, and the repository does not contain the complete deployed migration history.
+The initial 373 records comprise 21 character identities, 114 visible combat descriptions, 90 equipment descriptions, 26 map locations, 16 endgame records, 105 Data Bank summaries/voice lines, and terminology. Story chapters marked draft are excluded. These facts come from the current playable main source and have not all been individually playtested.
 
 ## Data flow and authority
 
