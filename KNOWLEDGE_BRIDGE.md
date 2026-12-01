@@ -1,0 +1,51 @@
+# NEXUS Knowledge Bridge — review and operations
+
+## Review status
+
+This branch contains an implementation candidate. It is **not deployed**, and no game release has been approved by this change. Beta 0.2.5 remains owner review. The private game repository stays private; the public site never receives a game-repository token, raw game bundle, or database service key.
+
+Inspected sources: NEXUS-Net main `f908e83`; live `nexus-ambient` v2 and `nexus-ai-replies` v3 match the checked-in baseline source lengths (20,715 and 24,919 characters). The exporter is based on The-Nexus main `5553dca9d174fb5ea828f3ed895a2c0f751d317f`, after reconciling concurrent main changes. Other local Beta 0.2.5 review branches were inspected as distinct branches, not treated as publication evidence.
+
+PR #2 remains open at `aa01d7374fa479832d5abdadb67ac678665632df` (`review/agenda-meme-studio`). None of its commits or older poll SQL were applied. The live cloud poll migration is `20261201115250`; its repository file is named `20261201115000_cloud_community_polls.sql`. **Do not run an unreviewed whole-directory database push:** these versions differ, and the repository does not contain the complete deployed migration history.
+
+## Data flow and authority
+
+1. The private game's exporter reads explicit, individually allowlisted lines. SHA-256 uses canonical LF line endings, and every source must also match the claimed Git commit. Changed sources fail closed. It never imports/evaluates game modules or crawls lore directories.
+2. A main-only private GitHub Actions job signs the exact JSON bytes plus timestamp with an ingestion-only secret. Checkout credentials are not retained; dependencies are not installed; payloads are not logged or uploaded as workflow artifacts. Only the fixed HTTPS Supabase ingestion endpoint is allowed, without redirects.
+3. `nexus-knowledge-ingest` checks HMAC, timestamp, size, schema, IDs and credential patterns. One transactional RPC stores an immutable content-addressed version. Identical retries preserve existing review state. Ingestion can never approve a release or read accounts/knowledge.
+4. `nexus-knowledge-admin` authenticates through Supabase Auth, checks the server-owned developer entitlement, and exposes inspection and explicit review to that developer only. The review RPC rechecks entitlement and records an append-only review decision. Browser flair and user metadata confer no authority.
+5. Both existing generator functions retrieve only the latest explicitly approved release baseline. Historical, candidate and proposal versions remain inspectable by the developer but are excluded from generation. Old archive/guide claims are explicitly subordinate to approved evidence. No new provider request, quota change or scheduled job is introduced.
+
+The initial game allowlist contains 72 records: 21 identity excerpts, 49 mechanics excerpts and two terminology excerpts. These are source snippets, not a complete resolved kit database: helper calls and placeholders remain source evidence, and the generator must not invent missing resolved values. Equipment, regional information, story, metaphysics, endgame, development reports and benchmarks are supported collections but deliberately unpopulated until specific safe excerpts are reviewed. Private lore, manga archives and development-library documents are excluded. Do not promote this partial snapshot as a complete game encyclopedia.
+
+## Persistent community intelligence and spoilers
+
+`nexus_community_intelligence` stores expertise, mains, ownership, investment, regional familiarity, story progress, spoiler tolerance and established opinions. Initial expertise and opinions derive from the existing cast; ownership/investment remain unknown. Profiles are inserted once with conflict-ignore semantics; later generation never resets them. The developer can edit their public ambient profiles or their own private profiles in Knowledge Sync. Profiles do not automatically infer progress or beliefs from private conversations.
+
+Ambient uses only scope `public`. Private replies use only the authenticated account UUID; no client-provided scope is accepted. Private account material never enters ambient retrieval, profiles or public batches. All new knowledge/profile/review tables have RLS and revoked anonymous/authenticated table access; service-only functions are explicitly revoked from PUBLIC.
+
+Story progress and spoiler tolerance are explicit 0–10 editorial levels, initially zero. Retrieved excerpts must satisfy **both** values for **every** selected persona. This intentionally conservative common context prevents an expert's knowledge from leaking to a novice in the same generation call. It is a retrieval boundary, not a guarantee that a language model cannot repeat a spoiler already present in a supplied public archive or user contribution. No private story material is in the initial allowlist. Fine-grained persona-specific generation would require a separate design without extra provider calls.
+
+## Developer dashboard
+
+`knowledge/` is a static interface; its knowledge data comes only from the authenticated admin function. It shows source revision/ref, immutable payload ID, approval state, collection coverage, reception age, differences against the active baseline, full allowed excerpts, persistent personas and review history. Receipt age is a freshness warning, not proof that private main has not advanced. It does not automatically resolve contradictory documents or assert a source is current without a new validated export. Source excerpts use text nodes, not HTML.
+
+## Deployment sequence after review
+
+1. Review both Git branches and the selected game excerpts; merge/publish only accepted changes. Recheck main, PR #2, function versions and the live migration history immediately before deployment.
+2. Apply **only** `supabase/migrations/20261201134005_knowledge_bridge.sql` through an authorized migration operation. Preserve the existing poll migration and tables, account rows, editorial packs, jobs, quotas, cron and private library. Run Supabase security advisors and role-denial checks afterward.
+3. Deploy `nexus-knowledge-ingest` and `nexus-knowledge-admin`, including `_shared/knowledge.ts`. The pinned CLI's inspected syntax is `npx --yes supabase@3.4.0 functions deploy nexus-knowledge-ingest nexus-knowledge-admin --remote=eqdnlwzeewjvbouldxpn --use-api --no-verify-jwt`. Authentication is performed inside each function. Verify anonymous rejection before continuing.
+4. Create the private game's `nexus-knowledge-export` GitHub environment. Restrict it to main and configure owner review protections available to the account. The environment did not exist at inspection. No secret belongs in NEXUS-Net GitHub Actions.
+5. Authenticate the local Supabase CLI normally (`supabase login`; never paste its token into chat). Run `scripts/configure-knowledge-secret.ps1` with PowerShell 7 from a trusted local session. It creates one random 256-bit value, installs it into Supabase and the private game's environment, and removes its ACL-restricted temporary file. The value is never printed or passed as a command-line argument. Use `-Rotate` deliberately to replace both ends if partial setup failed. No secret was generated or installed during implementation.
+6. Publish the reviewed static dashboard, run the game exporter from reviewed main, and verify one immutable candidate arrives. Repeat it to check idempotence. Review coverage and excerpts; only the owner can mark an actual released baseline as `release`. Do not mark Beta 0.2.5 released merely to enable retrieval.
+7. Deploy the two reviewed existing generators with the same CLI options and shared module **after** the schema is installed. They fail closed if knowledge storage is unavailable. Check public/private isolation with a controlled authenticated smoke test, preserve the existing reservation limits, and verify the Pages dashboard with real developer auth. No real provider call was used by the local tests.
+
+The production schema has no knowledge tables/endpoints yet. The local CLI is unauthenticated, the protected GitHub environment/ingestion secret are absent, and no owner-approved knowledge baseline was supplied. End-to-end hosted ingestion, real sign-in, cross-device persona persistence, production security advisors and actual scheduled retrieval remain unverified. Local Docker is installed but its engine is unavailable; database tests use isolated PGlite PostgreSQL instead of a hosted schema.
+
+## Validation and preservation
+
+Run `npm ci`, `npm test`, `npm run check`, and `npm run test:browser` (the browser check uses installed Microsoft Edge). Tests cover database grants/RLS boundary, immutable replay, release constraints/audit, HMAC tampering/expiry, developer authorization, spoofed scope, release/spoiler filtering, bounded relevant retrieval, persistent persona initialization, and both generator paths with one provider call and one existing budget reservation. Browser checks exercise signed-out denial, developer review, escaping and a 390-pixel layout. They mock authentication and backend responses; they are not hosted acceptance.
+
+The game branch separately runs `npm ci`, `npm run build`, `node scripts/test_knowledge_export.mjs`, and the existing 17 ability-text checks. The architecture inventory was regenerated and inspected; no files were moved, so unrelated generated inventory drift was not included. Community archive, art, account sync, guide data, poll SQL and quota routines are unchanged. No threads or comments are added. Live preservation checkpoint: five poll definitions, 364 simulated votes, one account vote and five ambient batches (naturally changing future activity is independent of this branch).
+
+Rollback before enabling retrieval: retain previous function versions and redeploy those baseline sources. Pause the private export workflow/remove its ingestion-only secret if needed. Retain all knowledge versions, reviews, personas and community/poll history; do not drop tables or reset accounts. To withdraw a mistaken release, the developer can set it to historical/candidate, with an audit entry. Verify whether another older release then becomes the active baseline before resuming generation.
