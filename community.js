@@ -31373,5 +31373,821 @@ const threads = [
   "status": "Fictional fan satire · based on player-facing knowledge",
   "createdAt": 1796150044000,
   "publishedAt": 1796150044000
+},
+{
+  "tab": "Knowledge agenda II 1",
+  "sub": "NexusAgenda",
+  "author": "SixOfSixAgain",
+  "title": "telling hanae a secret is basically posting on this subreddit",
+  "body": "her databank says she encourages confidences and is bad at keeping them. my priestess is a fucking push notification.",
+  "flair": "Slander",
+  "memeRecipe": {
+    "kind": "reaction",
+    "title": "THE JIAOREN CONFESSIONAL",
+    "items": [
+      {
+        "art": "Hanae",
+        "caption": "you can tell me anything"
+      },
+      {
+        "art": "Malcoda",
+        "caption": "why do i already know about this"
+      }
+    ],
+    "footer": "Fanon conversation; the biography is real."
+  },
+  "comments": [
+    {
+      "id": 10694,
+      "user": "PrayForTulia",
+      "main": "Hanae",
+      "body": "shes just sociable leave her alone 😭",
+      "score": 48,
+      "replies": [
+        {
+          "id": 10692,
+          "user": "JellyfishPropaganda",
+          "main": "Hanae",
+          "body": "girl is a peer to peer information network",
+          "score": 93,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152160455
+        },
+        {
+          "id": 10693,
+          "user": "SixOfSixAgain",
+          "main": "Hanae",
+          "body": "i pulled a fucking group chat",
+          "score": 122,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152160555
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152160655
+    },
+    {
+      "id": 10696,
+      "user": "NoueConfessional",
+      "main": "Noue",
+      "body": "our confessionals have terms and conditions",
+      "score": 33,
+      "replies": [
+        {
+          "id": 10695,
+          "user": "MrSanctuary",
+          "main": "Noue",
+          "body": "",
+          "score": 47,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152160755,
+          "memeRecipe": {
+            "kind": "template",
+            "title": "",
+            "items": [
+              {
+                "art": "Hanae",
+                "caption": "UNAUTHORIZED DISCLOSURE"
+              }
+            ],
+            "footer": "",
+            "template": "wanted"
+          }
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152160855
+    },
+    {
+      "id": 10697,
+      "user": "HanaeWardrobe",
+      "main": "Hanae",
+      "body": "she'd look so cute with a little notebook of everyone's business",
+      "score": 21,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152160955
+    }
+  ],
+  "votes": 271,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire and discussion",
+  "createdAt": 1796152160355,
+  "publishedAt": 1796152160355
+},
+{
+  "tab": "Knowledge agenda II 2",
+  "sub": "NexusAgenda",
+  "author": "CanopyCFO",
+  "title": "delia fans after the databank calls her prejudiced",
+  "body": "We call it a highly selective residency policy.",
+  "flair": "Agenda",
+  "memeRecipe": {
+    "kind": "template",
+    "title": "NIGHTSHADE PRESS OFFICE",
+    "items": [
+      {
+        "art": "Delia",
+        "caption": "THE CANOPY HAS NO COMMENT AT THIS TIME"
+      }
+    ],
+    "footer": "",
+    "template": "podium"
+  },
+  "comments": [
+    {
+      "id": 10700,
+      "user": "NightshadeLoreNerd",
+      "main": "Delia",
+      "body": "The overview is pretty explicit about the tension between protecting a community after the destruction of Eclipse and treating outsiders unfairly. That's a character flaw. I like that she has one.",
+      "score": 61,
+      "replies": [
+        {
+          "id": 10698,
+          "user": "ColdShoulderElf",
+          "main": "Delia",
+          "body": "i did not spend all that stillglass to have my main audited by the forest HOA",
+          "score": 28,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152161455
+        },
+        {
+          "id": 10699,
+          "user": "CanopyCFO",
+          "main": "Delia",
+          "body": "please submit your appeal in writing. processing time 600 years",
+          "score": 77,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152161555
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152161655
+    },
+    {
+      "id": 10702,
+      "user": "WestermarkLocal",
+      "main": "Banami",
+      "body": "can i just walk through the fucking woods",
+      "score": 112,
+      "replies": [
+        {
+          "id": 10701,
+          "user": "CanopyCFO",
+          "main": "Delia",
+          "body": "",
+          "score": 49,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152161755,
+          "memeRecipe": {
+            "kind": "template",
+            "title": "",
+            "items": [
+              {
+                "art": "Delia",
+                "caption": "DENIED"
+              }
+            ],
+            "footer": "",
+            "template": "court"
+          }
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152161855
+    },
+    {
+      "id": 10703,
+      "user": "ArchiveCartographer",
+      "main": "Serre",
+      "body": "Eclipse's destruction gives context for her attitude. It would be interesting to see an outsider who makes her reconsider it.",
+      "score": 23,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152161955
+    }
+  ],
+  "votes": 316,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire and discussion",
+  "createdAt": 1796152161355,
+  "publishedAt": 1796152161355
+},
+{
+  "tab": "Knowledge agenda II 3",
+  "sub": "NexusAgenda",
+  "author": "APBudgetOffice",
+  "title": "why the fuck is the village doctor doing the whole team's break homework",
+  "body": "Kallen's healing restores part of the depleted Break Meter, grants Break Effect, and turns overheal into Barkskin. They gave my man a medical degree and a second job.",
+  "flair": "Glaze",
+  "memeRecipe": {
+    "kind": "comparison",
+    "title": "QINGLIN HEALTHCARE",
+    "items": [
+      {
+        "art": "Kallen",
+        "caption": "HEAL. BREAK METER. BARKSKIN."
+      },
+      {
+        "art": "Banami",
+        "caption": "I FOUND ANOTHER ROAD"
+      }
+    ],
+    "footer": "Actual Skill 1 benefits; fictional workload."
+  },
+  "comments": [
+    {
+      "id": 10706,
+      "user": "BanamiTaxiService",
+      "main": "Banami",
+      "body": "do NOT bring his little sister into your healthcare discourse",
+      "score": 53,
+      "replies": [
+        {
+          "id": 10704,
+          "user": "APBudgetOffice",
+          "main": "Kallen",
+          "body": "she is the reason he's doing overtime",
+          "score": 84,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152162455
+        },
+        {
+          "id": 10705,
+          "user": "TwentyPercentAndADream",
+          "main": "Banami",
+          "body": "family synergy baby",
+          "score": 31,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152162555
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152162655
+    },
+    {
+      "id": 10707,
+      "user": "Kallen2ndOpinion",
+      "main": "Kallen",
+      "body": "I actually like the overheal conversion a lot. Makes the heal less wasted when you need the Break support more than HP.",
+      "score": 38,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152162755
+    },
+    {
+      "id": 10709,
+      "user": "WhitefireApologist",
+      "main": "Vega",
+      "body": "if this man tells me to rest one more time im uninstalling",
+      "score": 26,
+      "replies": [
+        {
+          "id": 10708,
+          "user": "ResourceSeamIntern",
+          "main": "Kallen",
+          "body": "",
+          "score": 68,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152162855,
+          "memeRecipe": {
+            "kind": "template",
+            "title": "",
+            "items": [
+              {
+                "art": "Kallen",
+                "caption": "THE PATIENT HAS REFUSED TREATMENT"
+              }
+            ],
+            "footer": "",
+            "template": "court"
+          }
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152162955
+    }
+  ],
+  "votes": 189,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire and discussion",
+  "createdAt": 1796152162355,
+  "publishedAt": 1796152162355
+},
+{
+  "tab": "Knowledge agenda II 4",
+  "sub": "NexusLore",
+  "author": "NoueConfessional",
+  "title": "we need to talk about noue's past without turning the thread into a sainthood application",
+  "body": "The Data Bank says his penance follows years of justifying his own cruelty. I like him because the current compassion feels like a choice he has to keep making. Some fans act like the old Noue never existed.",
+  "flair": "Discussion",
+  "comments": [
+    {
+      "id": 10710,
+      "user": "MrSanctuary",
+      "main": "Noue",
+      "body": "my priest has a criminally good shield and an actual character arc. yall can cope",
+      "score": 35,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152163455
+    },
+    {
+      "id": 10713,
+      "user": "ArteaTranslationTeam",
+      "main": "Neutral",
+      "body": "The interesting thing is that sincere penance doesn't erase what he did. I'd like to see someone refuse to forgive him and how he handles that.",
+      "score": 92,
+      "replies": [
+        {
+          "id": 10711,
+          "user": "NoueConfessional",
+          "main": "Noue",
+          "body": "YES. exactly. forgiving himself and being forgiven are different things.",
+          "score": 47,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152163555
+        },
+        {
+          "id": 10712,
+          "user": "BumwatchArtea",
+          "main": "Neutral",
+          "body": "finally some fucking food. i am so tired of the fanbase trying to expunge the man's entire biography",
+          "score": 30,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152163655
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152163755
+    },
+    {
+      "id": 10714,
+      "user": "CanopyCFO",
+      "main": "Delia",
+      "body": "",
+      "score": 17,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152163855,
+      "memeRecipe": {
+        "kind": "template",
+        "title": "",
+        "items": [
+          {
+            "art": "Noue",
+            "caption": "THE PENANCE DEPARTMENT IS IN SESSION"
+          }
+        ],
+        "footer": "",
+        "template": "court"
+      }
+    },
+    {
+      "id": 10715,
+      "user": "AshveilHeart",
+      "main": "Vega",
+      "body": "i want this kind of conversation for Vega and Vindell too. following orders can still ruin someone's life.",
+      "score": 62,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152163955
+    }
+  ],
+  "votes": 144,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire and discussion",
+  "createdAt": 1796152163355,
+  "publishedAt": 1796152163355
+},
+{
+  "tab": "Knowledge agenda II 5",
+  "sub": "NexusAgenda",
+  "author": "TrespassOnMyLawn",
+  "title": "astarte having a foreign policy while everyone else is playing friendship impact",
+  "body": "She serves Pandemonium when its interests align with her obligations to Qinglin. this woman has a diplomatic flowchart for whether she likes you.",
+  "flair": "Agenda",
+  "memeRecipe": {
+    "kind": "comparison",
+    "title": "ASTARTE'S FOREIGN POLICY",
+    "items": [
+      {
+        "art": "Astarte",
+        "caption": "DOES THIS PROTECT QINGLIN?"
+      },
+      {
+        "art": "Vega",
+        "caption": "I THOUGHT WE WERE COWORKERS"
+      }
+    ],
+    "footer": "Fanon, not a scene from the game."
+  },
+  "comments": [
+    {
+      "id": 10716,
+      "user": "AstarteFrontline",
+      "main": "Astarte",
+      "body": "the fact she uses fear as a tool is why i want more of her story. It can absolutely come back to bite her.",
+      "score": 36,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152164455
+    },
+    {
+      "id": 10718,
+      "user": "CrownOfAshes",
+      "main": "Vega",
+      "body": "how did my commander become a business expense",
+      "score": -2,
+      "replies": [
+        {
+          "id": 10717,
+          "user": "MalcodaMarketIndex",
+          "main": "Malcoda",
+          "body": "everyone eventually becomes a business expense",
+          "score": 75,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152164555
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152164655
+    },
+    {
+      "id": 10719,
+      "user": "RetaliationLobby",
+      "main": "Astarte",
+      "body": "her policy is deterrence. your policy is posting this dogshit in every regional thread",
+      "score": 57,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152164755
+    },
+    {
+      "id": 10720,
+      "user": "WestermarkLocal",
+      "main": "Banami",
+      "body": "i am just trying to travel",
+      "score": 14,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152164855
+    }
+  ],
+  "votes": 152,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire and discussion",
+  "createdAt": 1796152164355,
+  "publishedAt": 1796152164355
+},
+{
+  "tab": "Knowledge agenda II 6",
+  "sub": "NexusAgenda",
+  "author": "FourKarmaAndNoBitches",
+  "title": "ipheion is literally named genkei and we are still calling him bead man",
+  "body": "Read the Data Bank for the Kunlun connection. Actually a fascinating backstory. Meanwhile our entire fandom identity is fucking beads.",
+  "flair": "Catching strays",
+  "memeRecipe": {
+    "kind": "roster",
+    "title": "IPHEION FANBASE KNOWLEDGE TEST",
+    "items": [
+      {
+        "art": "Ipheion",
+        "caption": "GENKEI"
+      },
+      {
+        "art": "Noue",
+        "caption": "KUNLUN / DICTUM DISCOURSE"
+      },
+      {
+        "art": "Ipheion",
+        "caption": "CANGHE"
+      },
+      {
+        "art": "Ipheion",
+        "caption": "B E A D S"
+      }
+    ],
+    "footer": "All four lightning mains failed question one."
+  },
+  "comments": [
+    {
+      "id": 10721,
+      "user": "FuinWitness",
+      "main": "Ipheion",
+      "body": "YOU LEAVE OUR CRANE OUT OF THIS",
+      "score": 43,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152165455
+    },
+    {
+      "id": 10723,
+      "user": "DoTDoesNotCrit",
+      "main": "Ipheion",
+      "body": "Fuin is his status. The beads are the hits against sealed enemies. At least insult him accurately.",
+      "score": 22,
+      "replies": [
+        {
+          "id": 10722,
+          "user": "FourKarmaAndNoBitches",
+          "main": "Ipheion",
+          "body": "you are the reason we have a terrible reputation",
+          "score": 75,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152165555
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152165655
+    },
+    {
+      "id": 10724,
+      "user": "ArchiveCartographer",
+      "main": "Serre",
+      "body": "I want to know how Kunlun's incorporation affected his training and what Canghe remembers about it. There's room for a real story there.",
+      "score": 33,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152165755
+    },
+    {
+      "id": 10725,
+      "user": "EnergyIsNotFree",
+      "main": "Rien",
+      "body": "you guys have more names for your main than we have energy",
+      "score": 51,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152165855
+    }
+  ],
+  "votes": 206,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire and discussion",
+  "createdAt": 1796152165355,
+  "publishedAt": 1796152165355
+},
+{
+  "tab": "Knowledge agenda II 7",
+  "sub": "NexusAgenda",
+  "author": "RienComboSurvivor",
+  "title": "rien's biography explains why she would hate a meet and greet",
+  "body": "She doesn't care about performing conversational conventions. I respect it. My fan interaction would last seven seconds.",
+  "flair": "Shitpost",
+  "memeRecipe": {
+    "kind": "reaction",
+    "title": "VECTRA FAN CONVENTION",
+    "items": [
+      {
+        "art": "Rien",
+        "caption": "hello"
+      },
+      {
+        "art": "Rien",
+        "caption": "are we done"
+      }
+    ],
+    "footer": "Imagined dialogue, not an actual voice line."
+  },
+  "comments": [
+    {
+      "id": 10726,
+      "user": "RienInputBuffer",
+      "main": "Rien",
+      "body": "honestly that sounds like my ideal meet and greet",
+      "score": 63,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152166455
+    },
+    {
+      "id": 10728,
+      "user": "PleaseFixMyKata",
+      "main": "Rien",
+      "body": "can i ask her to do the combo for me while shes there",
+      "score": 44,
+      "replies": [
+        {
+          "id": 10727,
+          "user": "RienComboSurvivor",
+          "main": "Rien",
+          "body": "she'll make you do it until you get it right",
+          "score": 27,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152166555
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152166655
+    },
+    {
+      "id": 10729,
+      "user": "SerreWardrobe",
+      "main": "Serre",
+      "body": "the way her design communicates so much through the silhouette alone. i want more casual art of her",
+      "score": 28,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152166755
+    },
+    {
+      "id": 10730,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "body": "",
+      "score": 31,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152166855,
+      "memeRecipe": {
+        "kind": "template",
+        "title": "",
+        "items": [
+          {
+            "art": "Rien",
+            "caption": "NO FURTHER FUCKING QUESTIONS"
+          }
+        ],
+        "footer": "",
+        "template": "podium"
+      }
+    }
+  ],
+  "votes": 176,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire and discussion",
+  "createdAt": 1796152166355,
+  "publishedAt": 1796152166355
+},
+{
+  "tab": "Knowledge agenda II 8",
+  "sub": "NexusAgenda",
+  "author": "FoggyGlasses",
+  "title": "which character would be the worst person to coauthor a research paper with",
+  "body": "Serre's actual bio says she makes enemies of scholars whose help she needs. My girl has beef with the peer review process.",
+  "flair": "Shitpost",
+  "memeRecipe": {
+    "kind": "chart",
+    "title": "RESEARCH COLLABORATION RISK (MADE UP)",
+    "items": [
+      {
+        "art": "Serre",
+        "caption": "Calls reviewer 2 an idiot",
+        "value": 97
+      },
+      {
+        "art": "Gremory",
+        "caption": "Ethics committee emergency",
+        "value": 91
+      },
+      {
+        "art": "Hanae",
+        "caption": "Publishes the group chat",
+        "value": 86
+      },
+      {
+        "art": "Kallen",
+        "caption": "Actually finishes his assigned section",
+        "value": 4
+      }
+    ],
+    "footer": "These are fictional vibes, not game data."
+  },
+  "comments": [
+    {
+      "id": 10733,
+      "user": "ZoneApologist",
+      "main": "Serre",
+      "body": "she would be right about reviewer 2",
+      "score": 51,
+      "replies": [
+        {
+          "id": 10731,
+          "user": "HalfOpenInterval",
+          "main": "Neutral",
+          "body": "you haven't even seen the paper",
+          "score": 35,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152167455
+        },
+        {
+          "id": 10732,
+          "user": "ZoneApologist",
+          "main": "Serre",
+          "body": "don't need to",
+          "score": 79,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796152167555
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152167655
+    },
+    {
+      "id": 10734,
+      "user": "ReagentSafetyInspector",
+      "main": "Gremory",
+      "body": "why is everyone in this fucking image getting fired",
+      "score": 61,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152167755
+    },
+    {
+      "id": 10735,
+      "user": "APBudgetOffice",
+      "main": "Kallen",
+      "body": "he's doing the bibliography too isn't he",
+      "score": 28,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152167855
+    },
+    {
+      "id": 10736,
+      "user": "NightshadeLoreNerd",
+      "main": "Delia",
+      "body": "Delia would write a devastating review of Serre's work and then invite her to tea. I'd read that.",
+      "score": 46,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796152167955
+    }
+  ],
+  "votes": 304,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional fan satire and discussion",
+  "createdAt": 1796152167355,
+  "publishedAt": 1796152167355
 }
 ];
