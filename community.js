@@ -29388,7 +29388,7 @@ const threads = [
           "caption": "STILL SEES MORE THAN YOU"
         },
         {
-          "art": "Vindell",
+          "art": "b01_vindell_vindell_1_cell_03",
           "caption": "HEALED THE WRONG GUY"
         },
         {
@@ -29825,7 +29825,7 @@ const threads = [
       "title": "THE ASHVEIL SUPPORT GROUP",
       "items": [
         {
-          "art": "cut_vega2",
+          "art": "b01_vega_vega_1_cell_04",
           "caption": "PLEASE LET ME COOK",
           "label": "Vega"
         },
@@ -29924,7 +29924,7 @@ const threads = [
           "label": "Pandemonium"
         },
         {
-          "art": "Delia",
+          "art": "b01_delia_delia_2_cell_03",
           "caption": "why are you in my forest",
           "label": "Nightshade"
         },
@@ -30015,7 +30015,7 @@ const threads = [
       "footer": "",
       "items": [
         {
-          "art": "Renault",
+          "art": "b02_renault_s2_standard_cell_04",
           "caption": "one more roll bro i swear"
         }
       ]
@@ -30136,7 +30136,7 @@ const threads = [
           "caption": "ONE MORE ATTACK"
         },
         {
-          "art": "cut_lua2",
+          "art": "b02_lua_s2_standard_cell_01",
           "caption": "ONE MORE COSTUME"
         }
       ],
@@ -30233,7 +30233,7 @@ const threads = [
       "footer": "Callback to the archived Elation funeral thread, not a new balance result.",
       "items": [
         {
-          "art": "Gremory",
+          "art": "b02_gremory_s2_standard_cell_03",
           "caption": "RIP the funeral agenda"
         }
       ]
@@ -30449,7 +30449,7 @@ const threads = [
           "caption": "I CAN TAKE IT"
         },
         {
-          "art": "cut_vindell3",
+          "art": "b01_vindell_vindell_2_cell_03",
           "caption": "I KNOW. THAT'S WHY I'M HERE"
         }
       ],
@@ -30534,7 +30534,7 @@ const threads = [
       "footer": "",
       "items": [
         {
-          "art": "Serre",
+          "art": "b01_serre_serre_1_cell_04",
           "caption": "We have discovered another thing we cannot explain."
         }
       ]
@@ -30651,7 +30651,7 @@ const threads = [
           "footer": "",
           "items": [
             {
-              "art": "Aiax",
+              "art": "b02_aiax_s1_standard_cell_04",
               "caption": "I OBJECT"
             }
           ]
@@ -30724,7 +30724,7 @@ const threads = [
       "title": "THE HUNT INVESTMENT SEMINAR",
       "items": [
         {
-          "art": "cut_renault3",
+          "art": "b02_renault_s2_standard_cell_04",
           "caption": "JUST ONE MORE BRO",
           "x": 32,
           "y": 50,
@@ -30779,7 +30779,7 @@ const threads = [
               "title": "FINAL NOTICE",
               "items": [
                 {
-                  "art": "Malcoda",
+                  "art": "b02_malcoda_s1_standard_cell_04",
                   "caption": "PAY UP",
                   "x": 52,
                   "y": 48,
@@ -30866,7 +30866,7 @@ const threads = [
           "h": 90
         },
         {
-          "art": "Planos",
+          "art": "b01_planos_planos_2_cell_02",
           "caption": "WHO INVITED HIM",
           "x": 53,
           "y": 18,
@@ -30971,7 +30971,7 @@ const threads = [
               "title": "",
               "items": [
                 {
-                  "art": "Malcoda",
+                  "art": "b02_malcoda_s1_standard_cell_04",
                   "caption": "THE COURT WOULD LIKE TO SEE THE RETURNS"
                 }
               ],
@@ -31075,7 +31075,7 @@ const threads = [
               "caption": "COMMAND PRESENCE"
             },
             {
-              "art": "Vindell",
+              "art": "b01_vindell_vindell_2_cell_03",
               "caption": "THE GUY WHO HAS TO DEAL WITH IT"
             }
           ],
@@ -31212,12 +31212,12 @@ const threads = [
       "title": "THE ESCHATON AUTOMATON",
       "items": [
         {
-          "art": "Asteria",
+          "art": "b01_asteria_asteria_1_cell_02",
           "caption": "calculating an unknown equation",
           "label": "Lore enthusiasts"
         },
         {
-          "art": "Asteria",
+          "art": "b01_asteria_asteria_1_cell_02",
           "caption": "WAIT WHERE DO MY HANDS GO",
           "label": "One hug later"
         }
@@ -31301,7 +31301,7 @@ const threads = [
       "title": "GREMORY DEFENSE STRATEGY",
       "items": [
         {
-          "art": "Gremory",
+          "art": "b02_gremory_s1_standard_cell_01",
           "caption": "YOUR HONOR SHE HAD A CUTE OUTFIT"
         }
       ],
@@ -31390,7 +31390,7 @@ const threads = [
           "caption": "you can tell me anything"
         },
         {
-          "art": "Malcoda",
+          "art": "b02_malcoda_s1_standard_cell_03",
           "caption": "why do i already know about this"
         }
       ],
@@ -31497,7 +31497,7 @@ const threads = [
       "title": "NIGHTSHADE PRESS OFFICE",
       "items": [
         {
-          "art": "Delia",
+          "art": "b01_delia_delia_1_cell_03",
           "caption": "THE CANOPY HAS NO COMMENT AT THIS TIME"
         }
       ],
@@ -31597,7 +31597,7 @@ const threads = [
               "title": "",
               "items": [
                 {
-                  "art": "Delia",
+                  "art": "b01_delia_delia_1_cell_03",
                   "caption": "DENIED"
                 }
               ],
@@ -31645,7 +31645,7 @@ const threads = [
           "caption": "HEAL. BREAK METER. BARKSKIN."
         },
         {
-          "art": "Banami",
+          "art": "b02_banami_s2_standard_cell_04",
           "caption": "I FOUND ANOTHER ROAD"
         }
       ],
@@ -32029,7 +32029,7 @@ const threads = [
       "title": "VECTRA FAN CONVENTION",
       "items": [
         {
-          "art": "Rien",
+          "art": "b02_rien_s1_standard_cell_04",
           "caption": "hello"
         },
         {
@@ -32100,7 +32100,7 @@ const threads = [
           "title": "",
           "items": [
             {
-              "art": "Rien",
+              "art": "b02_rien_s1_standard_cell_04",
               "caption": "NO FURTHER FUCKING QUESTIONS"
             }
           ],
@@ -32582,7 +32582,7 @@ const threads = [
               "title": "",
               "items": [
                 {
-                  "art": "Renault",
+                  "art": "b02_renault_s1_standard_cell_02",
                   "caption": "FOUR LEAVES ZERO PEACE"
                 }
               ],
@@ -32719,7 +32719,7 @@ const threads = [
           "title": "",
           "items": [
             {
-              "art": "Malcoda",
+              "art": "b02_malcoda_s1_standard_cell_04",
               "caption": "APOLOGY INVOICE: OVERDUE"
             }
           ],
@@ -32759,7 +32759,7 @@ const threads = [
       "title": "GRIX'S PRODUCT REVIEW",
       "items": [
         {
-          "art": "Grix",
+          "art": "b02_grix_s1_standard_cell_04",
           "caption": "ABSOLUTELY FUCKING NOT"
         },
         {
@@ -32953,7 +32953,7 @@ const threads = [
       "title": "FREE LEAGUE TRIP PLANNING",
       "items": [
         {
-          "art": "Banami",
+          "art": "b02_banami_s1_standard_cell_01",
           "caption": "WE CAN ABSOLUTELY HELP!"
         },
         {
@@ -33404,7 +33404,7 @@ const threads = [
           "caption": "RAINY-DAY SCOUT"
         },
         {
-          "art": "Delia",
+          "art": "b01_delia_delia_2_cell_01",
           "caption": "WINTER LAYERS"
         },
         {
@@ -33786,7 +33786,7 @@ const threads = [
           "title": "CARTOGRAPHER VS THE ARCHIVE",
           "items": [
             {
-              "art": "Serre",
+              "art": "b01_serre_serre_2_cell_03",
               "caption": "SOURCE?"
             }
           ],
@@ -34348,7 +34348,7 @@ const threads = [
                                   "footer": "",
                                   "items": [
                                     {
-                                      "art": "Renault",
+                                      "art": "b02_renault_s1_standard_cell_02",
                                       "caption": "SUSPECT FOUND DOING ONE GOOD DEED"
                                     }
                                   ]
@@ -35296,7 +35296,7 @@ const threads = [
                               "footer": "",
                               "items": [
                                 {
-                                  "art": "Vega",
+                                  "art": "b01_vega_vega_2_cell_03",
                                   "caption": "OUTSTANDING FURNITURE INVOICE"
                                 }
                               ]
@@ -35882,7 +35882,7 @@ const threads = [
                               "footer": "",
                               "items": [
                                 {
-                                  "art": "Ipheion",
+                                  "art": "b02_ipheion_s1_standard_cell_04",
                                   "caption": "THE CRANE HAS DENIED YOUR LOAN"
                                 }
                               ]
@@ -37092,7 +37092,7 @@ const threads = [
       "title": "NEXUS LINK NOTIFICATIONS",
       "items": [
         {
-          "art": "Banami",
+          "art": "b02_banami_s1_standard_cell_03",
           "caption": "CAN YOU HELP ME WITH SOMETHING?"
         },
         {
