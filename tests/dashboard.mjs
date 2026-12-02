@@ -1,0 +1,31 @@
+import {chromium} from '@playwright/test';
+import {createServer} from 'node:http';
+import {readFile,mkdir} from 'node:fs/promises';
+import {resolve,sep} from 'node:path';
+import assert from 'node:assert/strict';
+const root=resolve('.');
+const server=createServer(async(req,res)=>{try{const file=resolve(root,'.'+new URL(req.url,'http://localhost').pathname);if(!file.startsWith(root+sep))throw Error();res.setHeader('Content-Type',file.endsWith('.js')?'text/javascript':file.endsWith('.css')?'text/css':'text/html');res.end(await readFile(file.endsWith(sep)?file+'index.html':file))}catch{res.writeHead(404).end()}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+let browser;
+try{
+ browser=await chromium.launch({channel:'msedge',headless:true});
+ const page=await browser.newPage();const calls=[];const errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const id='a'.repeat(64),record={id:'basic',title:'Gremory <script>unsafe</script>',category:'combat',text:'Physical Basic damage. <img src=x onerror=alert(1)>',sourcePath:'src/content/characters/gremory/kit.js',sourceHash:'b'.repeat(64),spoiler:0};
+ const data={versions:[{id,label:'Beta 0.2.5 owner review',state:'candidate',source_ref:'main',source_commit:'c'.repeat(40),received_at:new Date().toISOString(),records:[record]}],profiles:[],ingestionConfigured:false,checkedAt:new Date().toISOString()};
+ await page.route('https://cdn.jsdelivr.net/**',route=>route.fulfill({contentType:'text/javascript',body:`window.supabase={createClient:()=>({auth:{getUser:async()=>({data:{user:{id:'owner'}}})},functions:{invoke:async(name,options)=>{window.reviewCalls=(window.reviewCalls||[]).concat(options.body);return {data:${JSON.stringify(data)}}}}})};`}));
+ await page.goto('http://127.0.0.1:'+server.address().port+'/knowledge/index.html');
+ await page.getByRole('heading',{name:'Beta 0.2.5 owner review · candidate'}).waitFor();
+ assert((await page.locator('#status').textContent()).includes('not configured'));
+ await page.locator('#versions summary').click();
+ assert.equal(await page.locator('#versions script').count(),0);assert.equal(await page.locator('#versions img').count(),0);
+ await page.locator('#versions select').selectOption('release');page.once('dialog',d=>d.accept());await page.getByRole('button',{name:'Save reviewed status'}).click();
+ await page.waitForFunction(()=>window.reviewCalls?.some(x=>x.action==='review'));
+ const review=await page.evaluate(()=>window.reviewCalls.find(x=>x.action==='review'));assert.equal(review.id,id);assert.equal(review.confirm,id);assert.equal(review.state,'release');
+ await page.setViewportSize({width:390,height:844});
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'mobile overflow');
+ await mkdir('test-results',{recursive:true});await page.screenshot({path:'test-results/knowledge-dashboard.png',fullPage:true});
+ await page.route('https://cdn.jsdelivr.net/**',route=>route.fulfill({contentType:'text/javascript',body:"window.supabase={createClient:()=>({auth:{getUser:async()=>({error:'no session',data:{user:null}})}})};"}));
+ await page.reload();await page.getByText('Sign in with your verified developer account in Account Settings.').waitFor();assert.equal(await page.locator('#versions').textContent(),'');
+ assert.deepEqual(errors,[]);console.log('Dashboard signed-out denial, developer review flow, XSS escaping and mobile render passed.');
+}finally{await browser?.close();server.close()}

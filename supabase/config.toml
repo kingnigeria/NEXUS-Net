@@ -1,0 +1,9 @@
+project_id = "nexus-net"
+[functions.nexus-ambient]
+verify_jwt = false
+[functions.nexus-ai-replies]
+verify_jwt = false
+[functions.nexus-knowledge-ingest]
+verify_jwt = false
+[functions.nexus-knowledge-admin]
+verify_jwt = false
