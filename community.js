@@ -35321,6 +35321,40 @@ const threads = [
             "time": 0,
             "pinned": false,
             "createdAt": 1796181760950
+          },
+          {
+            "id": 11120,
+            "user": "RetaliationLobby",
+            "main": "Astarte",
+            "body": "When the mark expires right before Skill 3:",
+            "score": 39,
+            "replies": [
+              {
+                "id": 11121,
+                "user": "WhitefireApologist",
+                "main": "Vega",
+                "body": "the general has rejected your rotation",
+                "score": 41,
+                "replies": [],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796235256100
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b01_astarte_astarte_1_cell_03",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235256000
           }
         ],
         "time": 0,
@@ -35718,7 +35752,42 @@ const threads = [
         "main": "Asteria",
         "body": "please show me a clean icon countdown so my tiny brain can handle the buffs",
         "score": 61,
-        "replies": [],
+        "replies": [
+          {
+            "id": 11118,
+            "user": "AuditTheSun",
+            "main": "Asteria",
+            "body": "When the advance brings my carry ahead of the debuffer:",
+            "score": 36,
+            "replies": [
+              {
+                "id": 11119,
+                "user": "HUDGrievance",
+                "main": "Asteria",
+                "body": "this is exactly the expression the game should show on my turn order",
+                "score": 28,
+                "replies": [],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796235255900
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b01_asteria_asteria_1_cell_03",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235255800
+          }
+        ],
         "time": 0,
         "pinned": false,
         "createdAt": 1796181620200
@@ -35824,6 +35893,52 @@ const threads = [
             "time": 0,
             "pinned": false,
             "createdAt": 1796181780450
+          },
+          {
+            "id": 11122,
+            "user": "FourKarmaAndNoBitches",
+            "main": "Ipheion",
+            "body": "",
+            "score": 44,
+            "replies": [
+              {
+                "id": 11123,
+                "user": "CasinoMain",
+                "main": "Renault",
+                "body": "you have a new portrait library and immediately use it to attack me",
+                "score": 47,
+                "replies": [
+                  {
+                    "id": 11124,
+                    "user": "FuinWitness",
+                    "main": "Ipheion",
+                    "body": "yes",
+                    "score": 59,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796235256400
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796235256300
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b02_ipheion_s2_standard_cell_01",
+                  "caption": "ANOTHER LEAF ECONOMY THREAD"
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235256200
           }
         ],
         "time": 0,
@@ -36301,11 +36416,11 @@ const threads = [
       "title": "THE TIDEBORNE EXPECTATION",
       "items": [
         {
-          "art": "Malcoda",
+          "art": "b02_malcoda_s1_ver2_cell_01",
           "caption": "I AM COMING ABOARD"
         },
         {
-          "art": "Vega",
+          "art": "b01_vega_vega_1_cell_04",
           "caption": "TWO ASHVEIL HEARTCOAL"
         }
       ],
@@ -36363,6 +36478,75 @@ const threads = [
             "time": 0,
             "pinned": false,
             "createdAt": 1796209440600
+          },
+          {
+            "id": 11100,
+            "user": "TheRealCarryIsRent",
+            "main": "Malcoda",
+            "body": "",
+            "score": 42,
+            "replies": [
+              {
+                "id": 11101,
+                "user": "CasinoMain",
+                "main": "Renault",
+                "body": "why does this man look PLEASED",
+                "score": 61,
+                "replies": [
+                  {
+                    "id": 11102,
+                    "user": "WhitefireApologist",
+                    "main": "Vega",
+                    "body": "",
+                    "score": 39,
+                    "replies": [
+                      {
+                        "id": 11103,
+                        "user": "PinkFlameNurse",
+                        "main": "Vindell",
+                        "body": "the face of someone whose heating bill is finally paid",
+                        "score": 33,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796235254300
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "memeRecipe": {
+                      "kind": "reaction",
+                      "title": "",
+                      "items": [
+                        {
+                          "art": "b01_vega_vega_1_cell_04",
+                          "caption": ""
+                        }
+                      ],
+                      "footer": ""
+                    },
+                    "createdAt": 1796235254200
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796235254100
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b02_malcoda_s2_standard_cell_01",
+                  "caption": "YOUR INVESTMENT HAS BEEN SUCCESSFULLY CONVERTED TO COAL"
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235254000
           }
         ],
         "time": 0,
@@ -36432,7 +36616,66 @@ const threads = [
         "main": "Neutral",
         "body": "I don't mind getting upgrade materials in principle. I care about what I have to spend to secure a specific traveler. Show the actual item split and priority terms clearly.",
         "score": 78,
-        "replies": [],
+        "replies": [
+          {
+            "id": 11104,
+            "user": "QuarryTax",
+            "main": "Renault",
+            "body": "We can joke about the rocks and still want a clear maximum cost for a featured traveler. The provisional rarity cap is a different promise.",
+            "score": 29,
+            "replies": [
+              {
+                "id": 11105,
+                "user": "LowSpendArtea",
+                "main": "Neutral",
+                "body": "exactly. i just want to know what my savings actually secure",
+                "score": 27,
+                "replies": [
+                  {
+                    "id": 11106,
+                    "user": "MalcodaMarketIndex",
+                    "main": "Malcoda",
+                    "body": "",
+                    "score": 24,
+                    "replies": [
+                      {
+                        "id": 11107,
+                        "user": "BumwatchArtea",
+                        "main": "Neutral",
+                        "body": "why would you post his actual customer service face under this",
+                        "score": 54,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796235254700
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "memeRecipe": {
+                      "kind": "reaction",
+                      "title": "",
+                      "items": [
+                        {
+                          "art": "b02_malcoda_s2_standard_cell_04",
+                          "caption": "PLEASE READ THE TERMS"
+                        }
+                      ],
+                      "footer": ""
+                    },
+                    "createdAt": 1796235254600
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796235254500
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235254400
+          }
+        ],
         "time": 0,
         "pinned": false,
         "createdAt": 1796209442200
@@ -36855,6 +37098,52 @@ const threads = [
             "time": 0,
             "pinned": false,
             "createdAt": 1796209457000
+          },
+          {
+            "id": 11112,
+            "user": "Timeline.exe",
+            "main": "Asteria",
+            "body": "i am confiscating your timeline diagram",
+            "score": 39,
+            "replies": [
+              {
+                "id": 11113,
+                "user": "GodEngineLeaker",
+                "main": "Asteria",
+                "body": "the library has finally given you an actual judgmental robot expression. this is targeted oppression",
+                "score": 43,
+                "replies": [
+                  {
+                    "id": 11114,
+                    "user": "ArchiveCartographer",
+                    "main": "Serre",
+                    "body": "The base-form visor can still communicate a lot through posture.",
+                    "score": 23,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796235255400
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796235255300
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b01_asteria_asteria_2_cell_02",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235255200
           }
         ],
         "time": 0,
@@ -37044,6 +37333,52 @@ const threads = [
             "time": 0,
             "pinned": false,
             "createdAt": 1796209464800
+          },
+          {
+            "id": 11115,
+            "user": "AtenaEnthusiast",
+            "main": "Aiax & Atena",
+            "body": "",
+            "score": 66,
+            "replies": [
+              {
+                "id": 11116,
+                "user": "AiaxGymMembership",
+                "main": "Aiax & Atena",
+                "body": "not the official judgmental face. please",
+                "score": 49,
+                "replies": [
+                  {
+                    "id": 11117,
+                    "user": "AtenaApologist",
+                    "main": "Aiax & Atena",
+                    "body": "your honor the shoulders are now in evidence",
+                    "score": 52,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796235255700
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796235255600
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b02_owner_atena_skeptical_scrutiny",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235255500
           }
         ],
         "time": 0,
@@ -37092,11 +37427,11 @@ const threads = [
       "title": "NEXUS LINK NOTIFICATIONS",
       "items": [
         {
-          "art": "b02_banami_s1_standard_cell_03",
+          "art": "b01_banami_banami_2_cell_01",
           "caption": "CAN YOU HELP ME WITH SOMETHING?"
         },
         {
-          "art": "Renault",
+          "art": "b02_renault_s2_standard_cell_02",
           "caption": "IS IT PAID THIS TIME"
         }
       ],
@@ -37142,6 +37477,75 @@ const threads = [
             "time": 0,
             "pinned": false,
             "createdAt": 1796209468800
+          },
+          {
+            "id": 11108,
+            "user": "WestermarkLocal",
+            "main": "Banami",
+            "body": "when we get that message system i need banami to have a typing indicator for fifteen seconds before she asks for the favor",
+            "score": 42,
+            "replies": [
+              {
+                "id": 11109,
+                "user": "BanamiTaxiService",
+                "main": "Banami",
+                "body": "",
+                "score": 51,
+                "replies": [
+                  {
+                    "id": 11110,
+                    "user": "CasinoMain",
+                    "main": "Renault",
+                    "body": "",
+                    "score": 59,
+                    "replies": [
+                      {
+                        "id": 11111,
+                        "user": "TwentyPercentAndADream",
+                        "main": "Banami",
+                        "body": "oh the reaction images are going to make these arguments so much worse",
+                        "score": 46,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796235255100
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "memeRecipe": {
+                      "kind": "reaction",
+                      "title": "",
+                      "items": [
+                        {
+                          "art": "b02_renault_s2_standard_cell_02",
+                          "caption": ""
+                        }
+                      ],
+                      "footer": ""
+                    },
+                    "createdAt": 1796235255000
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "memeRecipe": {
+                  "kind": "reaction",
+                  "title": "",
+                  "items": [
+                    {
+                      "art": "b01_banami_banami_cell_04",
+                      "caption": "SO ABOUT THAT DELIVERY..."
+                    }
+                  ],
+                  "footer": ""
+                },
+                "createdAt": 1796235254900
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235254800
           }
         ],
         "time": 0,
@@ -37212,19 +37616,19 @@ const threads = [
       "title": "THE PATCH DAY COMMUNITY",
       "items": [
         {
-          "art": "Serre",
+          "art": "b01_serre_serre_1_cell_01",
           "caption": "READING NATURAL HISTORY"
         },
         {
-          "art": "Malcoda",
+          "art": "b02_malcoda_s1_ver2_cell_02",
           "caption": "SORTITION ECONOMICS"
         },
         {
-          "art": "Banami",
+          "art": "b02_banami_s2_standard_cell_01",
           "caption": "CHECKING THE INBOX"
         },
         {
-          "art": "Ipheion",
+          "art": "b02_ipheion_s1_standard_cell_03",
           "caption": "TRYING TO ADD A BIRD AS A CONTACT"
         }
       ],
@@ -37350,5 +37754,1140 @@ const threads = [
     "status": "Fictional community discussion · development preview, subject to change",
     "createdAt": 1796209472000,
     "publishedAt": 1796209472000
+  },
+  {
+    "tab": "Reaction library day 1",
+    "sub": "NexusAgenda",
+    "author": "ArteaCostumeArchive",
+    "title": "new reaction portraits are a dangerous power to give n/NexusAgenda",
+    "body": "I opened the reaction picker to find a nice picture of Delia. Somehow I've assembled the five stages of reading a bad lore take.",
+    "flair": "Shitpost",
+    "memeRecipe": {
+      "kind": "roster",
+      "title": "THE FIVE STAGES OF READING A LORE TAKE",
+      "items": [
+        {
+          "art": "b01_delia_delia_1_cell_02",
+          "caption": "SOURCE?"
+        },
+        {
+          "art": "b01_serre_serre_2_cell_02",
+          "caption": "CHECKING"
+        },
+        {
+          "art": "b02_ipheion_s2_standard_cell_02",
+          "caption": "UNFORTUNATELY"
+        },
+        {
+          "art": "b01_noue_noue_2_cell_04",
+          "caption": "AGAIN?"
+        },
+        {
+          "art": "b01_delia_delia_2_cell_02",
+          "caption": "CLOSED THREAD"
+        }
+      ],
+      "footer": "Reaction portraits; fan captions."
+    },
+    "comments": [
+      {
+        "id": 11125,
+        "user": "CanopyCFO",
+        "main": "Delia",
+        "body": "",
+        "score": 91,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "reaction",
+          "title": "",
+          "items": [
+            {
+              "art": "b01_delia_delia_1_cell_01",
+              "caption": ""
+            }
+          ],
+          "footer": ""
+        },
+        "createdAt": 1796235259030
+      },
+      {
+        "id": 11129,
+        "user": "WestermarkLocal",
+        "main": "Banami",
+        "body": "WHY IS THAT THE DEFAULT RESPONSE TO ME",
+        "score": 82,
+        "replies": [
+          {
+            "id": 11126,
+            "user": "CanopyCFO",
+            "main": "Delia",
+            "body": "",
+            "score": 67,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b01_delia_delia_2_cell_02",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235259090
+          },
+          {
+            "id": 11128,
+            "user": "WestermarkLocal",
+            "main": "Banami",
+            "body": "i have done nothing to deserve this",
+            "score": 44,
+            "replies": [
+              {
+                "id": 11127,
+                "user": "BanamiTaxiService",
+                "main": "Banami",
+                "body": "",
+                "score": 39,
+                "replies": [],
+                "time": 0,
+                "pinned": false,
+                "memeRecipe": {
+                  "kind": "reaction",
+                  "title": "",
+                  "items": [
+                    {
+                      "art": "b01_banami_banami_1_cell_02",
+                      "caption": ""
+                    }
+                  ],
+                  "footer": ""
+                },
+                "createdAt": 1796235259150
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235259120
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235259060
+      },
+      {
+        "id": 11131,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "the reaction library is going to save u/ActuallyReadsKits approximately 4000 words a week",
+        "score": 104,
+        "replies": [
+          {
+            "id": 11130,
+            "user": "ActuallyReadsKits",
+            "main": "Neutral",
+            "body": "",
+            "score": 76,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b01_noue_noue_1_cell_03",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235259210
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235259180
+      },
+      {
+        "id": 11132,
+        "user": "HanaeWardrobe",
+        "main": "Hanae",
+        "body": "seriously though i like seeing the differences in each character's acting. perfect for fan comics.",
+        "score": 34,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235259240
+      },
+      {
+        "id": 11133,
+        "user": "AsteriaCalendarClub",
+        "main": "Asteria",
+        "body": "her little confusion reaction is my new everything",
+        "score": 53,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "reaction",
+          "title": "",
+          "items": [
+            {
+              "art": "b01_asteria_asteria_1_cell_02",
+              "caption": ""
+            }
+          ],
+          "footer": ""
+        },
+        "createdAt": 1796235259270
+      }
+    ],
+    "votes": 362,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796235259000,
+    "publishedAt": 1796235259000
+  },
+  {
+    "tab": "Reaction library day 2",
+    "sub": "NexusLore",
+    "author": "FoggyGlasses",
+    "title": "Delia's actual line about Serre arguing with a ceiling needs a comic",
+    "body": "The ceiling was unstable and Serre insisted it had already lost the argument. Delia removed her before it could respond. I love that this tiny voice line explains half their dynamic.",
+    "flair": "Lore",
+    "memeRecipe": {
+      "kind": "reaction",
+      "title": "THE CEILING INCIDENT",
+      "items": [
+        {
+          "art": "b01_serre_serre_2_cell_01",
+          "caption": "IT HAS ALREADY LOST THE ARGUMENT"
+        },
+        {
+          "art": "b01_delia_delia_1_cell_02",
+          "caption": "..."
+        },
+        {
+          "art": "b01_serre_serre_1_cell_03",
+          "caption": "THAT WAS THE FLOOR"
+        }
+      ],
+      "footer": "Fan adaptation of Delia's voice line. Last panel invented."
+    },
+    "comments": [
+      {
+        "id": 11134,
+        "user": "NightshadeLoreNerd",
+        "main": "Delia",
+        "body": "The joke works because Serre's confidence and Delia's worry are both completely in character.",
+        "score": 47,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235260030
+      },
+      {
+        "id": 11137,
+        "user": "ArchiveCartographer",
+        "main": "Serre",
+        "body": "Would love a ruin exploration quest with environmental puzzles where Serre can be right about the mechanism and wrong about how safe it is.",
+        "score": 39,
+        "replies": [
+          {
+            "id": 11135,
+            "user": "EclipseTaxpayer",
+            "main": "Serre",
+            "body": "please let us have one puzzle where the floor collapses because of an actual structural problem instead of another ancient curse",
+            "score": 35,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235260090
+          },
+          {
+            "id": 11136,
+            "user": "CanopyCFO",
+            "main": "Delia",
+            "body": "",
+            "score": 51,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b01_delia_delia_2_cell_04",
+                  "caption": "YOUR EXPEDITION PERMIT HAS BEEN REVOKED"
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235260120
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235260060
+      },
+      {
+        "id": 11139,
+        "user": "ZoneApologist",
+        "main": "Serre",
+        "body": "THE CEILING WAS WRONG",
+        "score": 73,
+        "replies": [
+          {
+            "id": 11138,
+            "user": "FoggyGlasses",
+            "main": "Serre",
+            "body": "this is why nobody lets you lead fieldwork",
+            "score": 42,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235260180
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235260150
+      },
+      {
+        "id": 11140,
+        "user": "SerreWardrobe",
+        "main": "Serre",
+        "body": "the embarrassed correction portrait is so perfect for her after this",
+        "score": 59,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "reaction",
+          "title": "",
+          "items": [
+            {
+              "art": "b01_serre_serre_1_cell_03",
+              "caption": ""
+            }
+          ],
+          "footer": ""
+        },
+        "createdAt": 1796235260210
+      }
+    ],
+    "votes": 257,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796235260000,
+    "publishedAt": 1796235260000
+  },
+  {
+    "tab": "Reaction library day 3",
+    "sub": "NexusLore",
+    "author": "GoldLeafScholar",
+    "title": "Malcoda keeping the ribbon from that apology is fucking deranged",
+    "body": "His voice line says he spent a month buying contracts the other man's ships depended on after a humiliating negotiation. He kept the ribbon from the resulting apology. I want a character quest where a transaction can't buy him closure.",
+    "flair": "Lore",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "THE NEGOTIATION",
+      "items": [
+        {
+          "art": "b02_malcoda_s1_ver2_cell_01",
+          "caption": "A PLEASURE DOING BUSINESS"
+        },
+        {
+          "art": "b02_malcoda_s1_ver2_cell_04",
+          "caption": "ONE MONTH OF CONTRACT ACQUISITIONS LATER"
+        }
+      ],
+      "footer": "Fan interpretation of his published voice line."
+    },
+    "comments": [
+      {
+        "id": 11143,
+        "user": "MalcodaMarketIndex",
+        "main": "Malcoda",
+        "body": "that is called a successful negotiation",
+        "score": 24,
+        "replies": [
+          {
+            "id": 11141,
+            "user": "ShipTaxCollector",
+            "main": "Malcoda",
+            "body": "u/MalcodaMarketIndex your entire account is a stock ticker. i cannot trust you on this.",
+            "score": 67,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235261060
+          },
+          {
+            "id": 11142,
+            "user": "TheRealCarryIsRent",
+            "main": "Malcoda",
+            "body": "",
+            "score": 54,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b02_malcoda_s2_standard_cell_01",
+                  "caption": "APOLOGY ACCEPTED"
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235261090
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235261030
+      },
+      {
+        "id": 11144,
+        "user": "NoueConfessional",
+        "main": "Noue",
+        "body": "I'd like him to have to decide whether he can help someone without getting the upper hand.",
+        "score": 37,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235261120
+      },
+      {
+        "id": 11145,
+        "user": "VesperelleRegular",
+        "main": "Neutral",
+        "body": "i would play a quest where we're just a witness to two merchant houses fighting over a trade contract. give me the small print.",
+        "score": 28,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235261150
+      },
+      {
+        "id": 11146,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "he has a trophy shelf for emotional damage",
+        "score": 79,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235261180
+      }
+    ],
+    "votes": 226,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796235261000,
+    "publishedAt": 1796235261000
+  },
+  {
+    "tab": "Reaction library day 4",
+    "sub": "NexusAgenda",
+    "author": "EnergyIsNotFree",
+    "title": "when the fourth Iai costs 28 and the energy bar says 27",
+    "body": "I have been defeated by an integer.",
+    "flair": "Slander",
+    "memeRecipe": {
+      "kind": "reaction",
+      "title": "THE IAI EXPERIENCE",
+      "items": [
+        {
+          "art": "b02_rien_s2_standard_cell_04",
+          "caption": "FIRST DRAW"
+        },
+        {
+          "art": "b02_rien_s2_standard_cell_01",
+          "caption": "DOUBLE INPUT"
+        },
+        {
+          "art": "b02_rien_s1_standard_cell_02",
+          "caption": "RED ERROR"
+        },
+        {
+          "art": "b02_rien_s1_standard_cell_04",
+          "caption": "27 ENERGY"
+        }
+      ],
+      "footer": "Satire; each Iai stage costs 28 Energy."
+    },
+    "comments": [
+      {
+        "id": 11147,
+        "user": "PleaseFixMyKata",
+        "main": "Rien",
+        "body": "",
+        "score": 92,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "reaction",
+          "title": "",
+          "items": [
+            {
+              "art": "b02_rien_s1_standard_cell_04",
+              "caption": ""
+            }
+          ],
+          "footer": ""
+        },
+        "createdAt": 1796235262030
+      },
+      {
+        "id": 11150,
+        "user": "KataAccounting",
+        "main": "Rien",
+        "body": "Your next stage stays queued while you earn Energy. Use a resource-generating action; you don't need to restart the chain.",
+        "score": 36,
+        "replies": [
+          {
+            "id": 11148,
+            "user": "PleaseFixMyKata",
+            "main": "Rien",
+            "body": "i know i just want my 1 energy back",
+            "score": 64,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235262090
+          },
+          {
+            "id": 11149,
+            "user": "RienInputBuffer",
+            "main": "Rien",
+            "body": "",
+            "score": 72,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "template",
+              "title": "",
+              "items": [
+                {
+                  "art": "b02_rien_s2_standard_cell_02",
+                  "caption": "THE ENERGY REQUEST IS DENIED"
+                }
+              ],
+              "footer": "",
+              "template": "court"
+            },
+            "createdAt": 1796235262120
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235262060
+      },
+      {
+        "id": 11151,
+        "user": "P2Union",
+        "main": "Neutral",
+        "body": "P2 watching you blame it despite the kit saying it generates zero Energy",
+        "score": 41,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235262150
+      },
+      {
+        "id": 11154,
+        "user": "NoEyesStillHits",
+        "main": "Planos",
+        "body": "at least your currency has a normal name. my mains are arguing over the sun again",
+        "score": 43,
+        "replies": [
+          {
+            "id": 11152,
+            "user": "GlintAccountant",
+            "main": "Planos",
+            "body": "Radiance is a perfectly normal meter",
+            "score": 29,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235262210
+          },
+          {
+            "id": 11153,
+            "user": "BumwatchArtea",
+            "main": "Neutral",
+            "body": "the solar panel caucus has arrived",
+            "score": 54,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235262240
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235262180
+      }
+    ],
+    "votes": 310,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796235262000,
+    "publishedAt": 1796235262000
+  },
+  {
+    "tab": "Reaction library day 5",
+    "sub": "NexusTheorycrafting",
+    "author": "RefusalToCope",
+    "title": "Vindell's self-targeting Skill 2 is an interesting choice for a healer",
+    "body": "Refusal protects the target for four of their natural turns. Targeting himself adds a personal Basic and Follow-Up damage buff for two natural turns, but the buff can't refresh while active. Is the extra damage worth the opportunity cost of protecting your carry? I want to try a self-targeted setup against a safe encounter. This is a rotation idea, not a tested result.",
+    "flair": "Rotation discussion",
+    "comments": [
+      {
+        "id": 11155,
+        "user": "PinkFlameNurse",
+        "main": "Vindell",
+        "body": "His Ult's restoration heals both the protected ally and the lowest HP ally, with reduced second healing when they overlap. You can protect a different teammate without necessarily abandoning the wounded one.",
+        "score": 38,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235263030
+      },
+      {
+        "id": 11157,
+        "user": "WhitefireMedicalBill",
+        "main": "Vega",
+        "body": "i will always choose the guy actually taking damage first. self buff is an option for safe turns",
+        "score": 32,
+        "replies": [
+          {
+            "id": 11156,
+            "user": "RefusalToCope",
+            "main": "Vindell",
+            "body": "Agreed. Also don't expect the Ult to refresh Refusal's protection. Separate durations.",
+            "score": 23,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235263090
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235263060
+      },
+      {
+        "id": 11160,
+        "user": "FortySevenPercent",
+        "main": "Vega",
+        "body": "my Vega is paying HP to deal damage and the healer is investing in himself. the Caldera is experiencing a labor dispute",
+        "score": 54,
+        "replies": [
+          {
+            "id": 11158,
+            "user": "WhitefireApologist",
+            "main": "Vega",
+            "body": "",
+            "score": 45,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b01_vega_vega_1_cell_01",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235263150
+          },
+          {
+            "id": 11159,
+            "user": "PinkFlameNurse",
+            "main": "Vindell",
+            "body": "",
+            "score": 69,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b01_vindell_vindell_1_cell_03",
+                  "caption": "PLEASE STOP TOUCHING THE HOT THING"
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235263180
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235263120
+      },
+      {
+        "id": 11161,
+        "user": "HalfOpenInterval",
+        "main": "Neutral",
+        "body": "A paired test would be useful with the same team, enemy and AV window. Record survivability as well as his personal damage.",
+        "score": 21,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235263210
+      }
+    ],
+    "votes": 144,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796235263000,
+    "publishedAt": 1796235263000
+  },
+  {
+    "tab": "Reaction library day 6",
+    "sub": "NexusLore",
+    "author": "JellyfishPropaganda",
+    "title": "can we talk about Hanae's confidence line beyond the gossip jokes",
+    "body": "She acknowledges hurting people by repeating things they told her and says she's trying to listen to what they asked of her rather than her own justification. The same character who brings someone tea and waits for them to speak can be bad at honoring what they say. Her improvement would make a good small character quest.",
+    "flair": "Lore",
+    "comments": [
+      {
+        "id": 11162,
+        "user": "PrayForTulia",
+        "main": "Hanae",
+        "body": "That kettle line is so good. She gives someone space instead of trying to force an explanation out of them.",
+        "score": 49,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235264030
+      },
+      {
+        "id": 11165,
+        "user": "SixOfSixAgain",
+        "main": "Hanae",
+        "body": "i did call her a push notification yesterday. i stand by the joke but yeah i love that she's trying to improve.",
+        "score": 58,
+        "replies": [
+          {
+            "id": 11163,
+            "user": "HanaeWardrobe",
+            "main": "Hanae",
+            "body": "",
+            "score": 37,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b02_hanae_s2_standard_cell_03",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235264090
+          },
+          {
+            "id": 11164,
+            "user": "NoueConfessional",
+            "main": "Noue",
+            "body": "I like characters recognizing a fault before they have completely learned to correct it.",
+            "score": 32,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235264120
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235264060
+      },
+      {
+        "id": 11166,
+        "user": "GoldLeafScholar",
+        "main": "Malcoda",
+        "body": "Imagine a Canghai quest where she has to navigate an awkward situation without sharing a confidence even if it would make the immediate problem easier. Fan pitch.",
+        "score": 28,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235264150
+      },
+      {
+        "id": 11168,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "god forbid a girl contain both excellent healthcare and a terrible data protection policy",
+        "score": 68,
+        "replies": [
+          {
+            "id": 11167,
+            "user": "JellyfishPropaganda",
+            "main": "Hanae",
+            "body": "",
+            "score": 45,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b02_hanae_s1_standard_cell_04",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235264210
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235264180
+      }
+    ],
+    "votes": 181,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796235264000,
+    "publishedAt": 1796235264000
+  },
+  {
+    "tab": "Reaction library day 7",
+    "sub": "NexusAgenda",
+    "author": "AtenaApologist",
+    "title": "the new portraits have finally given the Shoulder Department a natural predator",
+    "body": "Aiax talking about the investigation. Atena listening to the investigation. Aiax talking about his shoulders again.",
+    "flair": "Glaze",
+    "memeRecipe": {
+      "kind": "reaction",
+      "title": "OFFICIAL INVESTIGATION BRIEFING",
+      "items": [
+        {
+          "art": "b02_aiax_s1_standard_cell_01",
+          "caption": "I HAVE A THEORY"
+        },
+        {
+          "art": "b02_owner_atena_cold_seriousness",
+          "caption": "ABOUT THE CASE?"
+        },
+        {
+          "art": "b02_aiax_s2_standard_cell_01",
+          "caption": "LOOK AT MY SHOULDERS"
+        },
+        {
+          "art": "b02_owner_atena_skeptical_scrutiny",
+          "caption": "..."
+        }
+      ],
+      "footer": "Imagined banter; not an authored scene."
+    },
+    "comments": [
+      {
+        "id": 11172,
+        "user": "AiaxGymMembership",
+        "main": "Aiax & Atena",
+        "body": "i will NOT be changing my display name under pressure",
+        "score": 85,
+        "replies": [
+          {
+            "id": 11169,
+            "user": "AtenaEnthusiast",
+            "main": "Aiax & Atena",
+            "body": "",
+            "score": 104,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b02_owner_atena_ominous_displeasure",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235265060
+          },
+          {
+            "id": 11170,
+            "user": "AiaxGymMembership",
+            "main": "Aiax & Atena",
+            "body": "",
+            "score": 76,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b02_aiax_s2_standard_cell_02",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235265090
+          },
+          {
+            "id": 11171,
+            "user": "AperturaEnjoyer",
+            "main": "Aiax & Atena",
+            "body": "first time the argument has ended without somebody posting a spreadsheet",
+            "score": 39,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235265120
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235265030
+      },
+      {
+        "id": 11173,
+        "user": "CrackedShieldEnjoyer",
+        "main": "Aiax & Atena",
+        "body": "honestly these two have such distinct personalities. i'm glad the portraits keep them as separate people.",
+        "score": 29,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235265150
+      },
+      {
+        "id": 11174,
+        "user": "ShipTaxCollector",
+        "main": "Malcoda",
+        "body": "i need an actual mystery story with the two bouncing off each other. let them make different deductions.",
+        "score": 48,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235265180
+      },
+      {
+        "id": 11175,
+        "user": "MrSanctuary",
+        "main": "Noue",
+        "body": "",
+        "score": 57,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "reaction",
+          "title": "",
+          "items": [
+            {
+              "art": "b01_noue_noue_2_cell_01",
+              "caption": ""
+            }
+          ],
+          "footer": ""
+        },
+        "createdAt": 1796235265210
+      }
+    ],
+    "votes": 327,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796235265000,
+    "publishedAt": 1796235265000
+  },
+  {
+    "tab": "Reaction library day 8",
+    "sub": "NexusFandom",
+    "author": "FuinWitness",
+    "title": "the crane does not need to be a phone contact. he needs a portrait",
+    "body": "New reaction art is lovely but my inbox experience will not be complete until Canghe can send a disappointed bird image. Fan request. For now, enjoy the expressions of his human associate.",
+    "flair": "Discussion",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "NEXUS LINK, PLEASE CONSIDER",
+      "items": [
+        {
+          "art": "b02_ipheion_s1_standard_cell_01",
+          "caption": "PLEASE CONTACT CANGHE DIRECTLY"
+        },
+        {
+          "art": "b02_ipheion_s2_standard_cell_01",
+          "caption": "NO, I CANNOT FORWARD THE COMPLAINT"
+        }
+      ],
+      "footer": "Fan suggestion, not a current message feature."
+    },
+    "comments": [
+      {
+        "id": 11176,
+        "user": "FourKarmaAndNoBitches",
+        "main": "Ipheion",
+        "body": "",
+        "score": 83,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "reaction",
+          "title": "",
+          "items": [
+            {
+              "art": "b02_ipheion_s1_standard_cell_04",
+              "caption": "YOUR LUNCH HAS BEEN SEIZED"
+            }
+          ],
+          "footer": ""
+        },
+        "createdAt": 1796235266030
+      },
+      {
+        "id": 11179,
+        "user": "IpheionApologyForm",
+        "main": "Neutral",
+        "body": "i want him to send a formal apology message on behalf of the bird and then say all further disputes should be addressed to canghe directly",
+        "score": 54,
+        "replies": [
+          {
+            "id": 11177,
+            "user": "WestermarkLocal",
+            "main": "Banami",
+            "body": "u/CanopyCFO is going to demand a permit for avian correspondence",
+            "score": 37,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796235266090
+          },
+          {
+            "id": 11178,
+            "user": "CanopyCFO",
+            "main": "Delia",
+            "body": "",
+            "score": 58,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b01_delia_delia_1_cell_03",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235266120
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235266060
+      },
+      {
+        "id": 11180,
+        "user": "RienComboSurvivor",
+        "main": "Rien",
+        "body": "I still want the imagined tea advertisement/dumpling stall crossover. The characters doing mundane stuff would make the world feel lived in.",
+        "score": 31,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235266150
+      },
+      {
+        "id": 11181,
+        "user": "DataBankIntern",
+        "main": "Neutral",
+        "body": "The actual crane voice line already asks the listener to complain directly to Canghe about stolen food.",
+        "score": 29,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235266180
+      },
+      {
+        "id": 11183,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "the bird has more customer service experience than malcoda",
+        "score": 62,
+        "replies": [
+          {
+            "id": 11182,
+            "user": "TheRealCarryIsRent",
+            "main": "Malcoda",
+            "body": "",
+            "score": 49,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "reaction",
+              "title": "",
+              "items": [
+                {
+                  "art": "b02_malcoda_s1_ver2_cell_04",
+                  "caption": ""
+                }
+              ],
+              "footer": ""
+            },
+            "createdAt": 1796235266240
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796235266210
+      }
+    ],
+    "votes": 215,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796235266000,
+    "publishedAt": 1796235266000
   }
 ];
