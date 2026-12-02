@@ -12,6 +12,8 @@ NEXUS / net is a fictional, interactive Reddit-style community for the original 
 
 The project owner directs canon, game balance and publication. Contributors may simulate opinions, rumors and arguments, but may not independently establish game canon, approve a patch, invent official benchmark results or change the game repository. Follow the owner's current request over historical editorial preferences when they conflict.
 
+**Asteria form canon (owner correction, 2026-12-02):** Asteria's current playable appearance and dialogue portraits use her regular/default Base form. Her Ascended form is planned for future content and is not implemented in the game. All current production prompts, sprite names, expression mappings and factual editorial material must use Base (or an omitted/default form identifier). Earlier production notes calling the current artwork Ascended are superseded. Preserve actual future-form concepts as unreleased material.
+
 All simulated accounts, votes, leaks, private-server claims and community events are fictional. Keep the website's fictional-community identification visible. A fictional user may confidently lie; the editorial layer must never present the lie as verified development information.
 
 ## 2. Required reading and workflow
