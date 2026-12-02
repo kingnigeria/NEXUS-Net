@@ -31529,7 +31529,43 @@ const threads = [
             "main": "Delia",
             "body": "please submit your appeal in writing. processing time 600 years",
             "score": 77,
-            "replies": [],
+            "replies": [
+              {
+                "id": 11008,
+                "user": "WestermarkLocal",
+                "main": "Banami",
+                "body": "clicked u/CanopyCFO's profile. their bio ACTUALLY says all forest entry requests must be submitted in triplicate. what the fuck",
+                "score": 91,
+                "replies": [
+                  {
+                    "id": 11009,
+                    "user": "CanopyCFO",
+                    "main": "Delia",
+                    "body": "Thank you for reading the entry requirements.",
+                    "score": 73,
+                    "replies": [
+                      {
+                        "id": 11010,
+                        "user": "NightshadeLoreNerd",
+                        "main": "Delia",
+                        "body": "please bring this energy to n/NexusLore. the actual regional discussion has been unusually quiet",
+                        "score": 31,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796183904200
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796183903500
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796183902800
+              }
+            ],
             "time": 0,
             "pinned": false,
             "createdAt": 1796152161555
@@ -32821,6 +32857,53 @@ const threads = [
             "time": 0,
             "pinned": false,
             "createdAt": 1796181792150
+          },
+          {
+            "id": 11015,
+            "user": "ReagentSafetyInspector",
+            "main": "Gremory",
+            "body": "I appreciate u/GrixDefenseLeague actually discussing the relationship instead of just the damage numbers. And I'm saying that with the Gremory main tag.",
+            "score": 45,
+            "replies": [
+              {
+                "id": 11016,
+                "user": "GrixDefenseLeague",
+                "main": "Grix",
+                "body": "Lab Safety is the one Gremory profile I don't immediately assume is bait",
+                "score": 57,
+                "replies": [
+                  {
+                    "id": 11017,
+                    "user": "GremoryLabEthics",
+                    "main": "Gremory",
+                    "body": "my display name says allegedly. i am being very transparent here",
+                    "score": 29,
+                    "replies": [
+                      {
+                        "id": 11018,
+                        "user": "ReagentSafetyInspector",
+                        "main": "Gremory",
+                        "body": "yes and your bio says legal defense fund. you are not helping.",
+                        "score": 87,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796183909800
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796183909100
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796183908400
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796183907700
           }
         ],
         "time": 0,
@@ -33233,6 +33316,53 @@ const threads = [
             "time": 0,
             "pinned": false,
             "createdAt": 1796181069800
+          },
+          {
+            "id": 11004,
+            "user": "CasinoMain",
+            "main": "Renault",
+            "body": "u/QuarryTax crossing the aisle. the leaf economy is healing",
+            "score": 42,
+            "replies": [
+              {
+                "id": 11005,
+                "user": "QuarryTax",
+                "main": "Renault",
+                "body": "my bio literally says I don't defend every roll. you can be normal about another character for five minutes.",
+                "score": 56,
+                "replies": [
+                  {
+                    "id": 11006,
+                    "user": "CollarLinkWitness",
+                    "main": "Grix",
+                    "body": "i'm saving this comment for the next time The House starts posting fraud charts",
+                    "score": 68,
+                    "replies": [
+                      {
+                        "id": 11007,
+                        "user": "CasinoMain",
+                        "main": "Renault",
+                        "body": "leave my display name out of this",
+                        "score": 77,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796183902100
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796183901400
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796183900700
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796183900000
           }
         ],
         "time": 0,
@@ -33758,6 +33888,53 @@ const threads = [
             "time": 0,
             "pinned": false,
             "createdAt": 1796181725200
+          },
+          {
+            "id": 11011,
+            "user": "ShipTaxCollector",
+            "main": "Malcoda",
+            "body": "u/DebtNation and u/NoEyesStillHits are the only two people i trust to discuss this pairing. one of them is suspicious of everyone and the other has unlimited agenda in his bio",
+            "score": 58,
+            "replies": [
+              {
+                "id": 11012,
+                "user": "NoEyesStillHits",
+                "main": "Planos",
+                "body": "thank you. i am not a reliable narrator",
+                "score": 64,
+                "replies": [
+                  {
+                    "id": 11013,
+                    "user": "DebtNation",
+                    "main": "Xie Moyin",
+                    "body": "i appreciate that you have finally read one of our threads without invoicing us",
+                    "score": 36,
+                    "replies": [
+                      {
+                        "id": 11014,
+                        "user": "ShipTaxCollector",
+                        "main": "Malcoda",
+                        "body": "the tax applies to all pairings. read the bio.",
+                        "score": 71,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796183907000
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796183906300
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796183905600
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796183904900
           }
         ],
         "time": 0,
@@ -34363,6 +34540,29 @@ const threads = [
                 "time": 0,
                 "pinned": false,
                 "createdAt": 1796181744700
+              },
+              {
+                "id": 11019,
+                "user": "FuinWitness",
+                "main": "Ipheion",
+                "body": "u/BumwatchArtea says professional hater in the bio but the second the bird is involved he's a consumer rights activist",
+                "score": 71,
+                "replies": [
+                  {
+                    "id": 11020,
+                    "user": "BumwatchArtea",
+                    "main": "Neutral",
+                    "body": "i contain multitudes",
+                    "score": 84,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796183911200
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796183910500
               }
             ],
             "time": 0,
@@ -34812,7 +35012,43 @@ const threads = [
         "main": "Planos",
         "body": "i see 100 and my neurons activate. please do not take this away from me",
         "score": 92,
-        "replies": [],
+        "replies": [
+          {
+            "id": 11021,
+            "user": "GlintAccountant",
+            "main": "Planos",
+            "body": "u/NoEyesStillHits your display name is No Eyes and your bio says six arrows. i am beginning to understand why the 100 Radiance number is such a big deal to you.",
+            "score": 39,
+            "replies": [
+              {
+                "id": 11022,
+                "user": "NoEyesStillHits",
+                "main": "Planos",
+                "body": "i worked very hard on that profile",
+                "score": 62,
+                "replies": [
+                  {
+                    "id": 11023,
+                    "user": "ActuallyReadsKits",
+                    "main": "Neutral",
+                    "body": "leave him alone. at least he actually reads the Planos posts in n/NexusTheorycrafting",
+                    "score": 31,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796183913300
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796183912600
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796183911900
+          }
+        ],
         "time": 0,
         "pinned": false,
         "createdAt": 1796181608200
