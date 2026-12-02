@@ -1,8 +1,8 @@
 const assets={
   "avatars": {
-    "Aiax & Atena": "assets/avatars/aiax-atena-ce9ebb81.webp",
-    "Aiax": "assets/avatars/aiax-61d361c9.webp",
-    "Atena": "assets/avatars/atena-73e5b535.webp",
+    "Aiax & Atena": "assets/avatars/aiax-atena-owner-20261202.webp",
+    "Aiax": "assets/avatars/aiax-owner-20261202.webp",
+    "Atena": "assets/avatars/atena-owner-20261202.webp",
     "Astarte": "assets/avatars/astarte-d0b3ebfc.webp",
     "Asteria": "assets/avatars/asteria-cc331c10.webp",
     "Banami": "assets/avatars/banami-1eb922fe.webp",
@@ -230,3 +230,6 @@ const assets={
 };
 // Stable expression IDs remain unchanged when website copies are replaced.
 if(typeof reactionLibrary !== 'undefined')for(const reaction of reactionLibrary){assets.media[reaction.id]=reaction.path;}
+
+// Current solo and duo cards; historical art keys remain available to archived posts.
+for(const card of reactionCards)assets.media[card.id]=card.path;
