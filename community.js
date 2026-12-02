@@ -29340,5195 +29340,6717 @@ const threads = [
     "timestampSource": "reconstructed",
     "publishedAt": 1796055836000
   },
-{
-  "tab": "Meme studio 1",
-  "sub": "NexusAgenda",
-  "author": "BumwatchArtea",
-  "title": "my thoughts on the cast. no i will not elaborate",
-  "body": "the fact that some of you are going to defend your little square is why i made this",
-  "flair": "Catching strays",
-  "votes": 307,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "roster",
-    "title": "Entirely unbiased roster review",
-    "items": [
-      {
-        "art": "Serre",
-        "caption": "MAP MERCHANT"
-      },
-      {
-        "art": "Noue",
-        "caption": "DIVINE CUSTOMER SERVICE"
-      },
-      {
-        "art": "Vega",
-        "caption": "ONE HP AND A DREAM"
-      },
-      {
-        "art": "Delia",
-        "caption": "ELF HOA PRESIDENT"
-      },
-      {
-        "art": "Kallen",
-        "caption": "UNPAID INTERNSHIP"
-      },
-      {
-        "art": "Asteria",
-        "caption": "WINDOWS UPDATE"
-      },
-      {
-        "art": "Xie Moyin",
-        "caption": "IRS WITH A SWORD"
-      },
-      {
-        "art": "Planos",
-        "caption": "STILL SEES MORE THAN YOU"
-      },
-      {
-        "art": "Vindell",
-        "caption": "HEALED THE WRONG GUY"
-      },
-      {
-        "art": "Astarte",
-        "caption": "GET OFF MY LAWN"
-      },
-      {
-        "art": "Renault",
-        "caption": "GAMBLING INCIDENT"
-      },
-      {
-        "art": "Banami",
-        "caption": "ARTEA UBER"
-      },
-      {
-        "art": "Gremory",
-        "caption": "LAB SAFETY INCIDENT"
-      },
-      {
-        "art": "Malcoda",
-        "caption": "LANDLORD FINAL BOSS"
-      },
-      {
-        "art": "Rien",
-        "caption": "INPUT TAX"
-      },
-      {
-        "art": "Grix",
-        "caption": "DOG WITH A UNION"
-      },
-      {
-        "art": "Lua",
-        "caption": "MANAGEMENT"
-      },
-      {
-        "art": "Hanae",
-        "caption": "SIX OF SIX AGAIN"
-      },
-      {
-        "art": "Ipheion",
-        "caption": "THREE FANS ONLINE"
-      },
-      {
-        "art": "Aiax",
-        "caption": "GYM RELEVANCE"
-      },
-      {
-        "art": "Atena",
-        "caption": "ACTUAL RELEVANCE"
-      },
-      {
-        "art": "Nsoromma",
-        "caption": "CUTSCENE MERCHANT"
-      }
-    ],
-    "footer": "Source: made it the fuck up"
-  },
-  "comments": [
-    {
-      "id": 10593,
-      "user": "FuinWitness",
-      "main": "Ipheion",
-      "body": "there are FOUR of us actually",
-      "score": 42,
-      "replies": [
+  {
+    "tab": "Meme studio 1",
+    "sub": "NexusAgenda",
+    "author": "BumwatchArtea",
+    "title": "my thoughts on the cast. no i will not elaborate",
+    "body": "the fact that some of you are going to defend your little square is why i made this",
+    "flair": "Catching strays",
+    "votes": 307,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "roster",
+      "title": "Entirely unbiased roster review",
+      "items": [
         {
-          "id": 10592,
-          "user": "FourKarmaAndNoBitches",
-          "main": "Ipheion",
-          "body": "bro counted me twice",
-          "score": -3,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796101740000
-        }
-      ],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796101740000
-    },
-    {
-      "id": 10596,
-      "user": "SankofaStockholder",
-      "main": "Nsoromma",
-      "body": "rent free since genesis",
-      "score": 11,
-      "replies": [
-        {
-          "id": 10594,
-          "user": "BumwatchArtea",
-          "main": "Neutral",
-          "body": "which transformation unlocks a personality",
-          "score": -7,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796101740000
+          "art": "Serre",
+          "caption": "MAP MERCHANT"
         },
         {
-          "id": 10595,
-          "user": "EbanRecipient",
-          "main": "Nsoromma",
-          "body": "you had a whole evening and spent it making this",
-          "score": 26,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796101740000
-        }
-      ],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796101740000
-    },
-    {
-      "id": 10597,
-      "user": "AiaxGymMembership",
-      "main": "Aiax & Atena",
-      "body": "keep my goat out of your employment statistics",
-      "score": 19,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796101740000
-    },
-    {
-      "id": 10598,
-      "user": "CasinoMain",
-      "main": "Renault",
-      "body": "gambling incident is a compliment",
-      "score": 34,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796101740000
-    },
-    {
-      "id": 10599,
-      "user": "CanopyCFO",
-      "main": "Delia",
-      "body": "pay your HOA dues.",
-      "score": 28,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796101740000
-    }
-  ],
-  "createdAt": 1796101680000,
-  "publishedAt": 1796101680000
-},
-{
-  "tab": "Meme studio 2",
-  "sub": "NexusAgenda",
-  "author": "TheRealCarryIsRent",
-  "title": "the financial literacy tier list is finally here",
-  "body": "You may contest the results by submitting a formal appeal. Processing fee applies.",
-  "flair": "Glaze",
-  "votes": 141,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "chart",
-    "title": "Artea financial literacy index",
-    "items": [
-      {
-        "art": "Malcoda",
-        "caption": "Assets under management",
-        "value": 100
-      },
-      {
-        "art": "Gremory",
-        "caption": "Unreported lab expenses",
-        "value": 41
-      },
-      {
-        "art": "Renault",
-        "caption": "Disposable income after one afternoon",
-        "value": 0
-      },
-      {
-        "art": "Nsoromma",
-        "caption": "Net worth after the heat death of the universe",
-        "value": 1
-      }
-    ],
-    "footer": "Unit of measurement: vibes. Funded by Malcoda."
-  },
-  "comments": [
-    {
-      "id": 10602,
-      "user": "CloverLeafCasino",
-      "main": "Renault",
-      "body": "the index excludes unrealized gambling gains",
-      "score": 14,
-      "replies": [
-        {
-          "id": 10600,
-          "user": "TheRealCarryIsRent",
-          "main": "Malcoda",
-          "body": "they are unrealized because they do not exist",
-          "score": 63,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796101980000
+          "art": "Noue",
+          "caption": "DIVINE CUSTOMER SERVICE"
         },
         {
-          "id": 10601,
-          "user": "CasinoMain",
-          "main": "Renault",
-          "body": "delete this",
-          "score": 6,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796101980000
-        }
-      ],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796101980000
-    },
-    {
-      "id": 10603,
-      "user": "RiggedSinceDayOne",
-      "main": "Gremory",
-      "body": "WHY ARE MY EXPENSES ON HERE",
-      "score": -5,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796101980000
-    },
-    {
-      "id": 10604,
-      "user": "HalfOpenInterval",
-      "main": "Neutral",
-      "body": "this is a bar chart of four different variables. magnificent.",
-      "score": 48,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796101980000
-    }
-  ],
-  "createdAt": 1796101920000,
-  "publishedAt": 1796101920000
-},
-{
-  "tab": "Meme studio 3",
-  "sub": "NexusAgenda",
-  "author": "FourKarmaAndNoBitches",
-  "title": "meanwhile in the lightning mains discord",
-  "body": "annual meeting of our thriving community",
-  "flair": "Shitpost",
-  "votes": 97,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "reaction",
-    "title": "THE REST OF ARTEA / US",
-    "items": [
-      {
-        "art": "cut_nsoasc",
-        "caption": "ARGUING ABOUT WHICH CARRY IS THE CHOSEN ONE",
-        "label": "Everyone else"
-      },
-      {
-        "art": "Ipheion",
-        "caption": "anyone else still here",
-        "label": "Lightning mains"
-      },
-      {
-        "art": "Asteria",
-        "caption": "[typing...]"
-      },
-      {
-        "art": "Ipheion",
-        "caption": "it's been 40 minutes"
-      }
-    ],
-    "footer": ""
-  },
-  "comments": [
-    {
-      "id": 10605,
-      "user": "Timeline.exe",
-      "main": "Asteria",
-      "body": "sorry was calculating the next reply interval",
-      "score": 51,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102220000
-    },
-    {
-      "id": 10607,
-      "user": "GodEngineLeaker",
-      "main": "Asteria",
-      "body": "new teammate coming trust",
-      "score": 9,
-      "replies": [
-        {
-          "id": 10606,
-          "user": "FuinWitness",
-          "main": "Ipheion",
-          "body": "you said this LAST TIME",
-          "score": 27,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796102220000
-        }
-      ],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102220000
-    },
-    {
-      "id": 10608,
-      "user": "NoEyesStillHits",
-      "main": "Planos",
-      "body": "there's a discord?",
-      "score": 4,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102220000
-    }
-  ],
-  "createdAt": 1796102160000,
-  "publishedAt": 1796102160000
-},
-{
-  "tab": "Meme studio 4",
-  "sub": "NexusAgenda",
-  "author": "GremoryLabEthics",
-  "title": "Meet my completely original character",
-  "body": "she committed no crimes because the lab is outside your jurisdiction. hope that clears up the lore discourse.",
-  "flair": "Slander",
-  "votes": 218,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "poster",
-    "title": "MY OC GREMORY (DO NOT STEAL)",
-    "items": [
-      {
-        "art": "cut_gremory2",
-        "caption": "Genius. Always right. Budget is infinite. Consent forms are optional. Any explosion is character development."
-      }
-    ],
-    "footer": "All ethics investigations are politically motivated."
-  },
-  "comments": [
-    {
-      "id": 10609,
-      "user": "ReagentSafetyInspector",
-      "main": "Gremory",
-      "body": "i am begging you to stop speaking on our behalf",
-      "score": 70,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102460000
-    },
-    {
-      "id": 10612,
-      "user": "RiggedSinceDayOne",
-      "main": "Gremory",
-      "body": "finally someone read the lore",
-      "score": 8,
-      "replies": [
-        {
-          "id": 10610,
-          "user": "ArchiveCartographer",
-          "main": "Serre",
-          "body": "you just read a fake character biography",
-          "score": -1,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796102460000
+          "art": "Vega",
+          "caption": "ONE HP AND A DREAM"
         },
         {
-          "id": 10611,
-          "user": "RiggedSinceDayOne",
-          "main": "Gremory",
-          "body": "sounds canon to me",
-          "score": -8,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796102460000
-        }
-      ],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102460000
-    },
-    {
-      "id": 10613,
-      "user": "GremoryLabEthics",
-      "main": "Gremory",
-      "body": "your honor the plaintiff is mad their main has no laboratory",
-      "score": 18,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102460000
-    }
-  ],
-  "createdAt": 1796102400000,
-  "publishedAt": 1796102400000
-},
-{
-  "tab": "Meme studio 5",
-  "sub": "NexusAgenda",
-  "author": "WhitefireApologist",
-  "title": "when the heal arrives at the exact wrong emotional moment",
-  "body": "love you vindell but what are we doing here",
-  "flair": "Catching strays",
-  "votes": 165,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "THE ASHVEIL SUPPORT GROUP",
-    "items": [
-      {
-        "art": "cut_vega2",
-        "caption": "PLEASE LET ME COOK",
-        "label": "Vega"
-      },
-      {
-        "art": "cut_vindell3",
-        "caption": "HAVE YOU TRIED BEING HEALTHY",
-        "label": "Vindell"
-      }
-    ],
-    "footer": "They are never resolving this."
-  },
-  "comments": [
-    {
-      "id": 10616,
-      "user": "PinkFlameNurse",
-      "main": "Vindell",
-      "body": "stop calling the ambulance then",
-      "score": 55,
-      "replies": [
-        {
-          "id": 10614,
-          "user": "WhitefireApologist",
-          "main": "Vega",
-          "body": "IT WAS AN EMERGENCY NOT A LIFESTYLE CHANGE",
-          "score": 33,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796102700000
+          "art": "Delia",
+          "caption": "ELF HOA PRESIDENT"
         },
         {
-          "id": 10615,
-          "user": "AshveilHeart",
-          "main": "Vega",
-          "body": "keep going i need dialogue for my fic",
-          "score": 11,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796102700000
+          "art": "Kallen",
+          "caption": "UNPAID INTERNSHIP"
+        },
+        {
+          "art": "Asteria",
+          "caption": "WINDOWS UPDATE"
+        },
+        {
+          "art": "Xie Moyin",
+          "caption": "IRS WITH A SWORD"
+        },
+        {
+          "art": "Planos",
+          "caption": "STILL SEES MORE THAN YOU"
+        },
+        {
+          "art": "Vindell",
+          "caption": "HEALED THE WRONG GUY"
+        },
+        {
+          "art": "Astarte",
+          "caption": "GET OFF MY LAWN"
+        },
+        {
+          "art": "Renault",
+          "caption": "GAMBLING INCIDENT"
+        },
+        {
+          "art": "Banami",
+          "caption": "ARTEA UBER"
+        },
+        {
+          "art": "Gremory",
+          "caption": "LAB SAFETY INCIDENT"
+        },
+        {
+          "art": "Malcoda",
+          "caption": "LANDLORD FINAL BOSS"
+        },
+        {
+          "art": "Rien",
+          "caption": "INPUT TAX"
+        },
+        {
+          "art": "Grix",
+          "caption": "DOG WITH A UNION"
+        },
+        {
+          "art": "Lua",
+          "caption": "MANAGEMENT"
+        },
+        {
+          "art": "Hanae",
+          "caption": "SIX OF SIX AGAIN"
+        },
+        {
+          "art": "Ipheion",
+          "caption": "THREE FANS ONLINE"
+        },
+        {
+          "art": "Aiax",
+          "caption": "GYM RELEVANCE"
+        },
+        {
+          "art": "Atena",
+          "caption": "ACTUAL RELEVANCE"
+        },
+        {
+          "art": "Nsoromma",
+          "caption": "CUTSCENE MERCHANT"
         }
       ],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102700000
+      "footer": "Source: made it the fuck up"
     },
-    {
-      "id": 10617,
-      "user": "FortySevenPercent",
-      "main": "Vega",
-      "body": "my blood pressure watching this thread",
-      "score": 17,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102700000
-    },
-    {
-      "id": 10618,
-      "user": "RefusalToCope",
-      "main": "Vindell",
-      "body": "every time you survive you owe me a dollar",
-      "score": 26,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102700000
-    }
-  ],
-  "createdAt": 1796102640000,
-  "publishedAt": 1796102640000
-},
-{
-  "tab": "Meme studio 6",
-  "sub": "NexusAgenda",
-  "author": "CanopyCFO",
-  "title": "regional leaders when asked to cooperate for five minutes",
-  "body": "Artea diplomacy in a nutshell. this is why i don't leave the canopy.",
-  "flair": "Agenda",
-  "votes": 123,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "reaction",
-    "title": "EMERGENCY SUMMIT",
-    "items": [
+    "comments": [
       {
-        "art": "Noue",
-        "caption": "we need to discuss the situation",
-        "label": "Dictum"
+        "id": 10593,
+        "user": "FuinWitness",
+        "main": "Ipheion",
+        "body": "there are FOUR of us actually",
+        "score": 42,
+        "replies": [
+          {
+            "id": 10592,
+            "user": "FourKarmaAndNoBitches",
+            "main": "Ipheion",
+            "body": "bro counted me twice",
+            "score": -3,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796101740000
+          }
+        ],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796101740000
       },
       {
-        "art": "Vega",
-        "caption": "no",
-        "label": "Pandemonium"
+        "id": 10596,
+        "user": "SankofaStockholder",
+        "main": "Nsoromma",
+        "body": "rent free since genesis",
+        "score": 11,
+        "replies": [
+          {
+            "id": 10594,
+            "user": "BumwatchArtea",
+            "main": "Neutral",
+            "body": "which transformation unlocks a personality",
+            "score": -7,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796101740000
+          },
+          {
+            "id": 10595,
+            "user": "EbanRecipient",
+            "main": "Nsoromma",
+            "body": "you had a whole evening and spent it making this",
+            "score": 26,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796101740000
+          }
+        ],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796101740000
       },
       {
-        "art": "Delia",
-        "caption": "why are you in my forest",
-        "label": "Nightshade"
+        "id": 10597,
+        "user": "AiaxGymMembership",
+        "main": "Aiax & Atena",
+        "body": "keep my goat out of your employment statistics",
+        "score": 19,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796101740000
       },
       {
-        "art": "Malcoda",
-        "caption": "I own the conference room. rent is due",
-        "label": "Meanwhile"
+        "id": 10598,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "gambling incident is a compliment",
+        "score": 34,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796101740000
+      },
+      {
+        "id": 10599,
+        "user": "CanopyCFO",
+        "main": "Delia",
+        "body": "pay your HOA dues.",
+        "score": 28,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796101740000
       }
     ],
-    "footer": "Not actual dialogue. Unfortunately."
+    "createdAt": 1796101680000,
+    "publishedAt": 1796101680000
   },
-  "comments": [
-    {
-      "id": 10619,
-      "user": "NoueConfessional",
-      "main": "Noue",
-      "body": "why is he doing the minutes for all of them",
-      "score": 36,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102940000
-    },
-    {
-      "id": 10620,
-      "user": "GoldLeafScholar",
-      "main": "Malcoda",
-      "body": "Malcoda would charge by the chair",
-      "score": 12,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102940000
-    },
-    {
-      "id": 10622,
-      "user": "NightshadeLoreNerd",
-      "main": "Delia",
-      "body": "the canopy did not authorize this graphic",
-      "score": 4,
-      "replies": [
+  {
+    "tab": "Meme studio 2",
+    "sub": "NexusAgenda",
+    "author": "TheRealCarryIsRent",
+    "title": "the financial literacy tier list is finally here",
+    "body": "You may contest the results by submitting a formal appeal. Processing fee applies.",
+    "flair": "Glaze",
+    "votes": 141,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "chart",
+      "title": "Artea financial literacy index",
+      "items": [
         {
-          "id": 10621,
-          "user": "CanopyCFO",
-          "main": "Delia",
-          "body": "i am the canopy",
-          "score": 27,
-          "replies": [],
-          "time": 1,
-          "pinned": false,
-          "createdAt": 1796102940000
+          "art": "Malcoda",
+          "caption": "Assets under management",
+          "value": 100
+        },
+        {
+          "art": "Gremory",
+          "caption": "Unreported lab expenses",
+          "value": 41
+        },
+        {
+          "art": "Renault",
+          "caption": "Disposable income after one afternoon",
+          "value": 0
+        },
+        {
+          "art": "Nsoromma",
+          "caption": "Net worth after the heat death of the universe",
+          "value": 1
         }
       ],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102940000
+      "footer": "Unit of measurement: vibes. Funded by Malcoda."
     },
-    {
-      "id": 10623,
-      "user": "WestermarkLocal",
-      "main": "Banami",
-      "body": "can the free league just eat lunch",
-      "score": -2,
-      "replies": [],
-      "time": 1,
-      "pinned": false,
-      "createdAt": 1796102940000
-    }
-  ],
-  "createdAt": 1796102880000,
-  "publishedAt": 1796102880000
-},
-{
-  "tab": "Creative agenda 1",
-  "sub": "NexusAgenda",
-  "author": "CollarLinkWitness",
-  "title": "renault mains when they discover the casino has a house edge",
-  "body": "",
-  "flair": "Slander",
-  "votes": 142,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "template",
-    "template": "clown",
-    "title": "",
-    "footer": "",
-    "items": [
+    "comments": [
       {
-        "art": "Renault",
-        "caption": "one more roll bro i swear"
+        "id": 10602,
+        "user": "CloverLeafCasino",
+        "main": "Renault",
+        "body": "the index excludes unrealized gambling gains",
+        "score": 14,
+        "replies": [
+          {
+            "id": 10600,
+            "user": "TheRealCarryIsRent",
+            "main": "Malcoda",
+            "body": "they are unrealized because they do not exist",
+            "score": 63,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796101980000
+          },
+          {
+            "id": 10601,
+            "user": "CasinoMain",
+            "main": "Renault",
+            "body": "delete this",
+            "score": 6,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796101980000
+          }
+        ],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796101980000
+      },
+      {
+        "id": 10603,
+        "user": "RiggedSinceDayOne",
+        "main": "Gremory",
+        "body": "WHY ARE MY EXPENSES ON HERE",
+        "score": -5,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796101980000
+      },
+      {
+        "id": 10604,
+        "user": "HalfOpenInterval",
+        "main": "Neutral",
+        "body": "this is a bar chart of four different variables. magnificent.",
+        "score": 48,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796101980000
+      }
+    ],
+    "createdAt": 1796101920000,
+    "publishedAt": 1796101920000
+  },
+  {
+    "tab": "Meme studio 3",
+    "sub": "NexusAgenda",
+    "author": "FourKarmaAndNoBitches",
+    "title": "meanwhile in the lightning mains discord",
+    "body": "annual meeting of our thriving community",
+    "flair": "Shitpost",
+    "votes": 97,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "reaction",
+      "title": "THE REST OF ARTEA / US",
+      "items": [
+        {
+          "art": "cut_nsoasc",
+          "caption": "ARGUING ABOUT WHICH CARRY IS THE CHOSEN ONE",
+          "label": "Everyone else"
+        },
+        {
+          "art": "Ipheion",
+          "caption": "anyone else still here",
+          "label": "Lightning mains"
+        },
+        {
+          "art": "Asteria",
+          "caption": "[typing...]"
+        },
+        {
+          "art": "Ipheion",
+          "caption": "it's been 40 minutes"
+        }
+      ],
+      "footer": ""
+    },
+    "comments": [
+      {
+        "id": 10605,
+        "user": "Timeline.exe",
+        "main": "Asteria",
+        "body": "sorry was calculating the next reply interval",
+        "score": 51,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102220000
+      },
+      {
+        "id": 10607,
+        "user": "GodEngineLeaker",
+        "main": "Asteria",
+        "body": "new teammate coming trust",
+        "score": 9,
+        "replies": [
+          {
+            "id": 10606,
+            "user": "FuinWitness",
+            "main": "Ipheion",
+            "body": "you said this LAST TIME",
+            "score": 27,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796102220000
+          }
+        ],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102220000
+      },
+      {
+        "id": 10608,
+        "user": "NoEyesStillHits",
+        "main": "Planos",
+        "body": "there's a discord?",
+        "score": 4,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102220000
+      }
+    ],
+    "createdAt": 1796102160000,
+    "publishedAt": 1796102160000
+  },
+  {
+    "tab": "Meme studio 4",
+    "sub": "NexusAgenda",
+    "author": "GremoryLabEthics",
+    "title": "Meet my completely original character",
+    "body": "she committed no crimes because the lab is outside your jurisdiction. hope that clears up the lore discourse.",
+    "flair": "Slander",
+    "votes": 218,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "poster",
+      "title": "MY OC GREMORY (DO NOT STEAL)",
+      "items": [
+        {
+          "art": "cut_gremory2",
+          "caption": "Genius. Always right. Budget is infinite. Consent forms are optional. Any explosion is character development."
+        }
+      ],
+      "footer": "All ethics investigations are politically motivated."
+    },
+    "comments": [
+      {
+        "id": 10609,
+        "user": "ReagentSafetyInspector",
+        "main": "Gremory",
+        "body": "i am begging you to stop speaking on our behalf",
+        "score": 70,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102460000
+      },
+      {
+        "id": 10612,
+        "user": "RiggedSinceDayOne",
+        "main": "Gremory",
+        "body": "finally someone read the lore",
+        "score": 8,
+        "replies": [
+          {
+            "id": 10610,
+            "user": "ArchiveCartographer",
+            "main": "Serre",
+            "body": "you just read a fake character biography",
+            "score": -1,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796102460000
+          },
+          {
+            "id": 10611,
+            "user": "RiggedSinceDayOne",
+            "main": "Gremory",
+            "body": "sounds canon to me",
+            "score": -8,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796102460000
+          }
+        ],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102460000
+      },
+      {
+        "id": 10613,
+        "user": "GremoryLabEthics",
+        "main": "Gremory",
+        "body": "your honor the plaintiff is mad their main has no laboratory",
+        "score": 18,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102460000
+      }
+    ],
+    "createdAt": 1796102400000,
+    "publishedAt": 1796102400000
+  },
+  {
+    "tab": "Meme studio 5",
+    "sub": "NexusAgenda",
+    "author": "WhitefireApologist",
+    "title": "when the heal arrives at the exact wrong emotional moment",
+    "body": "love you vindell but what are we doing here",
+    "flair": "Catching strays",
+    "votes": 165,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "THE ASHVEIL SUPPORT GROUP",
+      "items": [
+        {
+          "art": "cut_vega2",
+          "caption": "PLEASE LET ME COOK",
+          "label": "Vega"
+        },
+        {
+          "art": "cut_vindell3",
+          "caption": "HAVE YOU TRIED BEING HEALTHY",
+          "label": "Vindell"
+        }
+      ],
+      "footer": "They are never resolving this."
+    },
+    "comments": [
+      {
+        "id": 10616,
+        "user": "PinkFlameNurse",
+        "main": "Vindell",
+        "body": "stop calling the ambulance then",
+        "score": 55,
+        "replies": [
+          {
+            "id": 10614,
+            "user": "WhitefireApologist",
+            "main": "Vega",
+            "body": "IT WAS AN EMERGENCY NOT A LIFESTYLE CHANGE",
+            "score": 33,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796102700000
+          },
+          {
+            "id": 10615,
+            "user": "AshveilHeart",
+            "main": "Vega",
+            "body": "keep going i need dialogue for my fic",
+            "score": 11,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796102700000
+          }
+        ],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102700000
+      },
+      {
+        "id": 10617,
+        "user": "FortySevenPercent",
+        "main": "Vega",
+        "body": "my blood pressure watching this thread",
+        "score": 17,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102700000
+      },
+      {
+        "id": 10618,
+        "user": "RefusalToCope",
+        "main": "Vindell",
+        "body": "every time you survive you owe me a dollar",
+        "score": 26,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102700000
+      }
+    ],
+    "createdAt": 1796102640000,
+    "publishedAt": 1796102640000
+  },
+  {
+    "tab": "Meme studio 6",
+    "sub": "NexusAgenda",
+    "author": "CanopyCFO",
+    "title": "regional leaders when asked to cooperate for five minutes",
+    "body": "Artea diplomacy in a nutshell. this is why i don't leave the canopy.",
+    "flair": "Agenda",
+    "votes": 123,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "reaction",
+      "title": "EMERGENCY SUMMIT",
+      "items": [
+        {
+          "art": "Noue",
+          "caption": "we need to discuss the situation",
+          "label": "Dictum"
+        },
+        {
+          "art": "Vega",
+          "caption": "no",
+          "label": "Pandemonium"
+        },
+        {
+          "art": "Delia",
+          "caption": "why are you in my forest",
+          "label": "Nightshade"
+        },
+        {
+          "art": "Malcoda",
+          "caption": "I own the conference room. rent is due",
+          "label": "Meanwhile"
+        }
+      ],
+      "footer": "Not actual dialogue. Unfortunately."
+    },
+    "comments": [
+      {
+        "id": 10619,
+        "user": "NoueConfessional",
+        "main": "Noue",
+        "body": "why is he doing the minutes for all of them",
+        "score": 36,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102940000
+      },
+      {
+        "id": 10620,
+        "user": "GoldLeafScholar",
+        "main": "Malcoda",
+        "body": "Malcoda would charge by the chair",
+        "score": 12,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102940000
+      },
+      {
+        "id": 10622,
+        "user": "NightshadeLoreNerd",
+        "main": "Delia",
+        "body": "the canopy did not authorize this graphic",
+        "score": 4,
+        "replies": [
+          {
+            "id": 10621,
+            "user": "CanopyCFO",
+            "main": "Delia",
+            "body": "i am the canopy",
+            "score": 27,
+            "replies": [],
+            "time": 1,
+            "pinned": false,
+            "createdAt": 1796102940000
+          }
+        ],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102940000
+      },
+      {
+        "id": 10623,
+        "user": "WestermarkLocal",
+        "main": "Banami",
+        "body": "can the free league just eat lunch",
+        "score": -2,
+        "replies": [],
+        "time": 1,
+        "pinned": false,
+        "createdAt": 1796102940000
+      }
+    ],
+    "createdAt": 1796102880000,
+    "publishedAt": 1796102880000
+  },
+  {
+    "tab": "Creative agenda 1",
+    "sub": "NexusAgenda",
+    "author": "CollarLinkWitness",
+    "title": "renault mains when they discover the casino has a house edge",
+    "body": "",
+    "flair": "Slander",
+    "votes": 142,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "template",
+      "template": "clown",
+      "title": "",
+      "footer": "",
+      "items": [
+        {
+          "art": "Renault",
+          "caption": "one more roll bro i swear"
+        }
+      ]
+    },
+    "comments": [
+      {
+        "id": 10626,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "fuck off 😭",
+        "score": 34,
+        "replies": [
+          {
+            "id": 10624,
+            "user": "CloverLeafCasino",
+            "main": "Renault",
+            "body": "",
+            "score": 22,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796103122000,
+            "memeRecipe": {
+              "kind": "template",
+              "template": "court",
+              "title": "",
+              "footer": "",
+              "items": [
+                {
+                  "art": "Grix",
+                  "caption": "SIR THIS IS A HUNT CHARACTER"
+                }
+              ]
+            }
+          },
+          {
+            "id": 10625,
+            "user": "CollarLinkWitness",
+            "main": "Grix",
+            "body": "your honor he bet the rent",
+            "score": 18,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796103123000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103121000
+      },
+      {
+        "id": 10627,
+        "user": "NoEyesStillHits",
+        "main": "Planos",
+        "body": "lmao",
+        "score": 9,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103124000
+      },
+      {
+        "id": 10628,
+        "user": "NormalAttackVictim",
+        "main": "Renault",
+        "body": "i hate that this is how half my runs feel",
+        "score": 27,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103125000
+      },
+      {
+        "id": 10630,
+        "user": "QuarryTax",
+        "main": "Renault",
+        "body": "we're not all degenerates",
+        "score": -6,
+        "replies": [
+          {
+            "id": 10629,
+            "user": "CasinoMain",
+            "main": "Renault",
+            "body": "speak for yourself",
+            "score": 48,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796103127000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103126000
+      }
+    ],
+    "createdAt": 1796103120000,
+    "publishedAt": 1796103120000
+  },
+  {
+    "tab": "Creative agenda 2",
+    "sub": "NexusAgenda",
+    "author": "BalthazarsUnion",
+    "title": "Balthazar and Briar negotiating the next patch",
+    "body": "imagine being a servant in this economy. fuck that.",
+    "flair": "Shitpost",
+    "votes": 188,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "The household budget",
+      "items": [
+        {
+          "art": "Lua",
+          "caption": "ONE MORE ATTACK"
+        },
+        {
+          "art": "cut_lua2",
+          "caption": "ONE MORE COSTUME"
+        }
+      ],
+      "footer": "Balthazar's pay: exposure."
+    },
+    "comments": [
+      {
+        "id": 10632,
+        "user": "LittleMissCannon",
+        "main": "Lua",
+        "body": "my princess has never done anything wrong in her entire life",
+        "score": 61,
+        "replies": [
+          {
+            "id": 10631,
+            "user": "BalthazarsUnion",
+            "main": "Lua",
+            "body": "the union has screenshots",
+            "score": 29,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796103182000,
+            "memeRecipe": {
+              "kind": "template",
+              "template": "wanted",
+              "title": "",
+              "footer": "",
+              "items": [
+                {
+                  "art": "Lua",
+                  "caption": "ALLEGED WAGE THEFT"
+                }
+              ]
+            }
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103181000
+      },
+      {
+        "id": 10633,
+        "user": "LuasLegalGuardian",
+        "main": "Lua",
+        "body": "why is my main catching labor law charges now 😭",
+        "score": 35,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103183000
+      },
+      {
+        "id": 10634,
+        "user": "ShipTaxCollector",
+        "main": "Malcoda",
+        "body": "i know a guy who can finance the strike",
+        "score": 8,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103184000
+      },
+      {
+        "id": 10635,
+        "user": "EtchantEnjoyer",
+        "main": "Gremory",
+        "body": "the fucking costume budget lmao",
+        "score": 11,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103185000
+      }
+    ],
+    "createdAt": 1796103180000,
+    "publishedAt": 1796103180000
+  },
+  {
+    "tab": "Creative agenda 3",
+    "sub": "NexusAgenda",
+    "author": "RiggedSinceDayOne",
+    "title": "remember the elation funeral? neither do these mfs",
+    "body": "Old thread: #70. Some of you had the eulogy drafted before the candidate even existed. I'm keeping this one in the vault.",
+    "flair": "Receipts",
+    "votes": 249,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "template",
+      "template": "gravestone",
+      "title": "THE FUNERAL HAS BEEN CANCELLED",
+      "footer": "Callback to the archived Elation funeral thread, not a new balance result.",
+      "items": [
+        {
+          "art": "Gremory",
+          "caption": "RIP the funeral agenda"
+        }
+      ]
+    },
+    "comments": [
+      {
+        "id": 10638,
+        "user": "ReagentSafetyInspector",
+        "main": "Gremory",
+        "body": "i was literally there and you were panicking too",
+        "score": 78,
+        "replies": [
+          {
+            "id": 10636,
+            "user": "RiggedSinceDayOne",
+            "main": "Gremory",
+            "body": "that was strategic fear",
+            "score": 22,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796103242000
+          },
+          {
+            "id": 10637,
+            "user": "AV_Janitor",
+            "main": "Neutral",
+            "body": "saved",
+            "score": 14,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796103243000,
+            "memeRecipe": {
+              "kind": "template",
+              "template": "court",
+              "title": "",
+              "footer": "",
+              "items": [
+                {
+                  "art": "Gremory",
+                  "caption": "THE ARCHIVE IS PUBLIC"
+                }
+              ]
+            }
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103241000
+      },
+      {
+        "id": 10639,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "cope is a renewable resource",
+        "score": 15,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103244000
+      },
+      {
+        "id": 10640,
+        "user": "DebtNation",
+        "main": "Xie Moyin",
+        "body": "elation fans celebrating the absence of a nerf like they won a war",
+        "score": -4,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103245000
+      }
+    ],
+    "createdAt": 1796103240000,
+    "publishedAt": 1796103240000
+  },
+  {
+    "tab": "Creative agenda 4",
+    "sub": "NexusAgenda",
+    "author": "GodEngineLeaker",
+    "title": "ASTERIA NATION I HAVE CONNECTED THE DOTS",
+    "body": "The clock has hands. The God Engine has no hands. Ipheion has hands. Therefore the next Lightning teammate will be a clock. I'm telling you this is the biggest fucking hint in the game.",
+    "flair": "Shitpost",
+    "votes": 76,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "roster",
+      "title": "EXHIBIT A",
+      "items": [
+        {
+          "art": "Asteria",
+          "caption": "TIME"
+        },
+        {
+          "art": "Ipheion",
+          "caption": "LIGHTNING"
+        },
+        {
+          "art": "Noue",
+          "caption": "HANDS"
+        },
+        {
+          "art": "Malcoda",
+          "caption": "CLOCKS COST MONEY"
+        }
+      ],
+      "footer": "Source: my sleep schedule"
+    },
+    "comments": [
+      {
+        "id": 10641,
+        "user": "Timeline.exe",
+        "main": "Asteria",
+        "body": "",
+        "score": 55,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103301000,
+        "memeRecipe": {
+          "kind": "template",
+          "template": "button",
+          "title": "",
+          "footer": "",
+          "items": [
+            {
+              "art": "Asteria",
+              "caption": "Delete post / delete account"
+            }
+          ]
+        }
+      },
+      {
+        "id": 10642,
+        "user": "FourKarmaAndNoBitches",
+        "main": "Ipheion",
+        "body": "atp i would pull a fucking toaster",
+        "score": 31,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103302000
+      },
+      {
+        "id": 10643,
+        "user": "AsteriaCalendarClub",
+        "main": "Asteria",
+        "body": "somebody take his calculator away",
+        "score": 13,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103303000
+      },
+      {
+        "id": 10645,
+        "user": "ArchiveCartographer",
+        "main": "Serre",
+        "body": "Noue???",
+        "score": 16,
+        "replies": [
+          {
+            "id": 10644,
+            "user": "GodEngineLeaker",
+            "main": "Asteria",
+            "body": "he knows too much",
+            "score": -2,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796103305000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103304000
+      },
+      {
+        "id": 10646,
+        "user": "FuinWitness",
+        "main": "Ipheion",
+        "body": "i believe you bro. not because this makes sense",
+        "score": 18,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103306000
+      }
+    ],
+    "createdAt": 1796103300000,
+    "publishedAt": 1796103300000
+  },
+  {
+    "tab": "Creative agenda 5",
+    "sub": "NexusAgenda",
+    "author": "AshveilHeart",
+    "title": "vega x vindell fans have it easy. my ship is two men fighting the health bar",
+    "body": "i drew up the dynamic and all i can say is please get these idiots a room",
+    "flair": "Shipping",
+    "votes": 116,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "Peak romance apparently",
+      "items": [
+        {
+          "art": "cut_vega2",
+          "caption": "I CAN TAKE IT"
+        },
+        {
+          "art": "cut_vindell3",
+          "caption": "I KNOW. THAT'S WHY I'M HERE"
+        }
+      ],
+      "footer": "Fanon ship joke, not a canon relationship."
+    },
+    "comments": [
+      {
+        "id": 10647,
+        "user": "ShipTaxCollector",
+        "main": "Malcoda",
+        "body": "hold on let them cook",
+        "score": 44,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103361000
+      },
+      {
+        "id": 10649,
+        "user": "WhitefireApologist",
+        "main": "Vega",
+        "body": "this is why yall don't get invited to the balance threads",
+        "score": -5,
+        "replies": [
+          {
+            "id": 10648,
+            "user": "AshveilHeart",
+            "main": "Vega",
+            "body": "i have a spreadsheet of kisses too bitch",
+            "score": 39,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796103363000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103362000
+      },
+      {
+        "id": 10650,
+        "user": "GrixDefenseLeague",
+        "main": "Grix",
+        "body": "when do we get the dog divorce arc",
+        "score": 12,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103364000
+      },
+      {
+        "id": 10651,
+        "user": "PinkFlameNurse",
+        "main": "Vindell",
+        "body": "the bar is on the floor and he is still trying to get below it",
+        "score": 51,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103365000
+      }
+    ],
+    "createdAt": 1796103360000,
+    "publishedAt": 1796103360000
+  },
+  {
+    "tab": "Creative agenda 6",
+    "sub": "NexusLore",
+    "author": "FoggyGlasses",
+    "title": "the eclipse lore is taking years off my life",
+    "body": "everybody else gets cute outfit discourse and i get to argue whether a ruin was imported from a dead universe. i love her but jesus christ",
+    "flair": "Doomposting",
+    "votes": 58,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "template",
+      "template": "podium",
+      "title": "ECLIPSE PRESS CONFERENCE",
+      "footer": "",
+      "items": [
+        {
+          "art": "Serre",
+          "caption": "We have discovered another thing we cannot explain."
+        }
+      ]
+    },
+    "comments": [
+      {
+        "id": 10652,
+        "user": "ZoneApologist",
+        "main": "Serre",
+        "body": "she could read a phone book and id still pull",
+        "score": 42,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103421000
+      },
+      {
+        "id": 10653,
+        "user": "NightshadeLoreNerd",
+        "main": "Delia",
+        "body": "leave the canopy out of this please",
+        "score": 9,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103422000
+      },
+      {
+        "id": 10655,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "your main is a map with glasses",
+        "score": 3,
+        "replies": [
+          {
+            "id": 10654,
+            "user": "SerreWardrobe",
+            "main": "Serre",
+            "body": "and she serves cunt. next question.",
+            "score": 60,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796103424000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103423000
+      },
+      {
+        "id": 10656,
+        "user": "ArteaTranslationTeam",
+        "main": "Neutral",
+        "body": "the actual ruin question is interesting tho. I want to know what a normal historian in Artea can establish without knowing anything about previous cycles.",
+        "score": 19,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103425000
+      }
+    ],
+    "createdAt": 1796103420000,
+    "publishedAt": 1796103420000
+  },
+  {
+    "tab": "Creative agenda 7",
+    "sub": "NexusAgenda",
+    "author": "AtenaApologist",
+    "title": "my extremely scientific stance comparison",
+    "body": "i am a balanced and well adjusted player.",
+    "flair": "Glaze",
+    "votes": 95,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "memeRecipe": {
+      "kind": "chart",
+      "title": "Hours spent staring respectfully",
+      "items": [
+        {
+          "art": "Atena",
+          "caption": "Atena",
+          "value": 100
+        },
+        {
+          "art": "Aiax",
+          "caption": "Aiax",
+          "value": 99
+        },
+        {
+          "art": "Noue",
+          "caption": "The priest judging us",
+          "value": 2
+        }
+      ],
+      "footer": "Made up numbers. These are vibes."
+    },
+    "comments": [
+      {
+        "id": 10657,
+        "user": "AiaxGymMembership",
+        "main": "Aiax & Atena",
+        "body": "",
+        "score": 48,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103481000,
+        "memeRecipe": {
+          "kind": "template",
+          "template": "court",
+          "title": "",
+          "footer": "",
+          "items": [
+            {
+              "art": "Aiax",
+              "caption": "I OBJECT"
+            }
+          ]
+        }
+      },
+      {
+        "id": 10659,
+        "user": "MrSanctuary",
+        "main": "Noue",
+        "body": "seek forgiveness",
+        "score": 17,
+        "replies": [
+          {
+            "id": 10658,
+            "user": "AtenaApologist",
+            "main": "Aiax & Atena",
+            "body": "no ❤️",
+            "score": 26,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796103483000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103482000
+      },
+      {
+        "id": 10660,
+        "user": "CrackedShieldEnjoyer",
+        "main": "Aiax & Atena",
+        "body": "this sub is cooked man",
+        "score": 22,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103484000
+      },
+      {
+        "id": 10661,
+        "user": "AtenaEnthusiast",
+        "main": "Aiax & Atena",
+        "body": "for once the two sides are almost tied lmfao",
+        "score": 12,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796103485000
+      }
+    ],
+    "createdAt": 1796103480000,
+    "publishedAt": 1796103480000
+  },
+  {
+    "tab": "Agenda layered composition 1",
+    "sub": "NexusAgenda",
+    "author": "CasinoMain",
+    "title": "me explaining why the last three runs do not count",
+    "body": "",
+    "flair": "Fraudwatch",
+    "votes": 93,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "createdAt": 1796107326000,
+    "publishedAt": 1796107326000,
+    "memeRecipe": {
+      "kind": "layers",
+      "title": "THE HUNT INVESTMENT SEMINAR",
+      "items": [
+        {
+          "art": "cut_renault3",
+          "caption": "JUST ONE MORE BRO",
+          "x": 32,
+          "y": 50,
+          "w": 56,
+          "h": 94
+        },
+        {
+          "art": "Grix",
+          "caption": "THE ACCOUNTANT",
+          "x": 81,
+          "y": 27,
+          "w": 30,
+          "h": 39,
+          "fit": "circle",
+          "zoom": 1.3,
+          "rotate": -8
+        },
+        {
+          "art": "Malcoda",
+          "caption": "THE CREDITOR",
+          "x": 78,
+          "y": 71,
+          "w": 36,
+          "h": 42,
+          "fit": "circle",
+          "rotate": 8
+        }
+      ],
+      "footer": "past losses are future gains (source: trust me)",
+      "palette": "green"
+    },
+    "comments": [
+      {
+        "id": 10663,
+        "user": "CloverLeafCasino",
+        "main": "Renault",
+        "body": "why did you invite his fucking bank",
+        "score": 29,
+        "replies": [
+          {
+            "id": 10662,
+            "user": "TheRealCarryIsRent",
+            "main": "Malcoda",
+            "body": "we have been trying to reach you",
+            "score": 41,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796107326001,
+            "memeRecipe": {
+              "kind": "layers",
+              "title": "FINAL NOTICE",
+              "items": [
+                {
+                  "art": "Malcoda",
+                  "caption": "PAY UP",
+                  "x": 52,
+                  "y": 48,
+                  "w": 76,
+                  "h": 90,
+                  "fit": "cover",
+                  "zoom": 1.2
+                },
+                {
+                  "art": "Renault",
+                  "caption": "",
+                  "x": 82,
+                  "y": 18,
+                  "w": 27,
+                  "h": 28,
+                  "fit": "circle",
+                  "rotate": 14
+                }
+              ],
+              "footer": "Your next clover roll is not accepted as collateral.",
+              "palette": "paper"
+            }
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796107326002
+      },
+      {
+        "id": 10664,
+        "user": "CollarLinkWitness",
+        "main": "Grix",
+        "body": "this mf is trying to refinance a four leaf clover",
+        "score": 56,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796107326003
+      },
+      {
+        "id": 10665,
+        "user": "QuarryTax",
+        "main": "Renault",
+        "body": "i hate the agenda but the art is killing me",
+        "score": 14,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796107326004
       }
     ]
   },
-  "comments": [
-    {
-      "id": 10626,
-      "user": "CasinoMain",
-      "main": "Renault",
-      "body": "fuck off 😭",
-      "score": 34,
-      "replies": [
+  {
+    "tab": "Agenda layered composition 2",
+    "sub": "NexusAgenda",
+    "author": "FourKarmaAndNoBitches",
+    "title": "lightning mains finally got a family portrait",
+    "body": "this is all of us btw",
+    "flair": "Catching strays",
+    "votes": 82,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire",
+    "createdAt": 1796107386000,
+    "publishedAt": 1796107386000,
+    "memeRecipe": {
+      "kind": "layers",
+      "title": "THE LIGHTNING CONVENTION",
+      "items": [
         {
-          "id": 10624,
-          "user": "CloverLeafCasino",
-          "main": "Renault",
-          "body": "",
-          "score": 22,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796103122000,
-          "memeRecipe": {
-            "kind": "template",
-            "template": "court",
-            "title": "",
-            "footer": "",
-            "items": [
-              {
-                "art": "Grix",
-                "caption": "SIR THIS IS A HUNT CHARACTER"
-              }
-            ]
-          }
+          "art": "cut_asteria2",
+          "caption": "",
+          "x": 30,
+          "y": 54,
+          "w": 52,
+          "h": 90
         },
         {
-          "id": 10625,
-          "user": "CollarLinkWitness",
-          "main": "Grix",
-          "body": "your honor he bet the rent",
-          "score": 18,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796103123000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103121000
-    },
-    {
-      "id": 10627,
-      "user": "NoEyesStillHits",
-      "main": "Planos",
-      "body": "lmao",
-      "score": 9,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103124000
-    },
-    {
-      "id": 10628,
-      "user": "NormalAttackVictim",
-      "main": "Renault",
-      "body": "i hate that this is how half my runs feel",
-      "score": 27,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103125000
-    },
-    {
-      "id": 10630,
-      "user": "QuarryTax",
-      "main": "Renault",
-      "body": "we're not all degenerates",
-      "score": -6,
-      "replies": [
+          "art": "cut_ipheion2",
+          "caption": "",
+          "x": 72,
+          "y": 54,
+          "w": 52,
+          "h": 90
+        },
         {
-          "id": 10629,
-          "user": "CasinoMain",
-          "main": "Renault",
-          "body": "speak for yourself",
-          "score": 48,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796103127000
+          "art": "Planos",
+          "caption": "WHO INVITED HIM",
+          "x": 53,
+          "y": 18,
+          "w": 26,
+          "h": 30,
+          "fit": "circle",
+          "rotate": -13
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103126000
-    }
-  ],
-  "createdAt": 1796103120000,
-  "publishedAt": 1796103120000
-},
-{
-  "tab": "Creative agenda 2",
-  "sub": "NexusAgenda",
-  "author": "BalthazarsUnion",
-  "title": "Balthazar and Briar negotiating the next patch",
-  "body": "imagine being a servant in this economy. fuck that.",
-  "flair": "Shitpost",
-  "votes": 188,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "The household budget",
-    "items": [
+      "footer": "attendance: 2 characters, 4 fans, one guy who walked in by mistake",
+      "palette": "blue"
+    },
+    "comments": [
       {
-        "art": "Lua",
-        "caption": "ONE MORE ATTACK"
+        "id": 10666,
+        "user": "FuinWitness",
+        "main": "Ipheion",
+        "body": "YOU COUNTED THE WRONG MAN",
+        "score": 22,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796107386001
       },
       {
-        "art": "cut_lua2",
-        "caption": "ONE MORE COSTUME"
-      }
-    ],
-    "footer": "Balthazar's pay: exposure."
-  },
-  "comments": [
-    {
-      "id": 10632,
-      "user": "LittleMissCannon",
-      "main": "Lua",
-      "body": "my princess has never done anything wrong in her entire life",
-      "score": 61,
-      "replies": [
-        {
-          "id": 10631,
-          "user": "BalthazarsUnion",
-          "main": "Lua",
-          "body": "the union has screenshots",
-          "score": 29,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796103182000,
-          "memeRecipe": {
-            "kind": "template",
-            "template": "wanted",
-            "title": "",
-            "footer": "",
-            "items": [
-              {
-                "art": "Lua",
-                "caption": "ALLEGED WAGE THEFT"
-              }
-            ]
-          }
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103181000
-    },
-    {
-      "id": 10633,
-      "user": "LuasLegalGuardian",
-      "main": "Lua",
-      "body": "why is my main catching labor law charges now 😭",
-      "score": 35,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103183000
-    },
-    {
-      "id": 10634,
-      "user": "ShipTaxCollector",
-      "main": "Malcoda",
-      "body": "i know a guy who can finance the strike",
-      "score": 8,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103184000
-    },
-    {
-      "id": 10635,
-      "user": "EtchantEnjoyer",
-      "main": "Gremory",
-      "body": "the fucking costume budget lmao",
-      "score": 11,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103185000
-    }
-  ],
-  "createdAt": 1796103180000,
-  "publishedAt": 1796103180000
-},
-{
-  "tab": "Creative agenda 3",
-  "sub": "NexusAgenda",
-  "author": "RiggedSinceDayOne",
-  "title": "remember the elation funeral? neither do these mfs",
-  "body": "Old thread: #70. Some of you had the eulogy drafted before the candidate even existed. I'm keeping this one in the vault.",
-  "flair": "Receipts",
-  "votes": 249,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "template",
-    "template": "gravestone",
-    "title": "THE FUNERAL HAS BEEN CANCELLED",
-    "footer": "Callback to the archived Elation funeral thread, not a new balance result.",
-    "items": [
+        "id": 10667,
+        "user": "NoEyesStillHits",
+        "main": "Planos",
+        "body": "i can't read the sign",
+        "score": 66,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796107386002
+      },
       {
-        "art": "Gremory",
-        "caption": "RIP the funeral agenda"
+        "id": 10668,
+        "user": "Timeline.exe",
+        "main": "Asteria",
+        "body": "we have a venue problem not a people problem",
+        "score": 9,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796107386003
+      },
+      {
+        "id": 10669,
+        "user": "GodEngineLeaker",
+        "main": "Asteria",
+        "body": "give us the fucking toaster already",
+        "score": 31,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796107386004
       }
     ]
   },
-  "comments": [
-    {
-      "id": 10638,
-      "user": "ReagentSafetyInspector",
-      "main": "Gremory",
-      "body": "i was literally there and you were panicking too",
-      "score": 78,
-      "replies": [
+  {
+    "tab": "Knowledge agenda 1",
+    "sub": "NexusAgenda",
+    "author": "CollarLinkWitness",
+    "title": "imagine doing a whole animation to deal ZERO damage",
+    "body": "i checked Renault's Skill 2 description and this mf really took a personal day mid fight.",
+    "flair": "Slander",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "THE HUNT EXPERIENCE",
+      "items": [
         {
-          "id": 10636,
-          "user": "RiggedSinceDayOne",
-          "main": "Gremory",
-          "body": "that was strategic fear",
-          "score": 22,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796103242000
+          "art": "Renault",
+          "caption": "25% ACTION ADVANCE"
         },
         {
-          "id": 10637,
-          "user": "AV_Janitor",
-          "main": "Neutral",
-          "body": "saved",
-          "score": 14,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796103243000,
-          "memeRecipe": {
-            "kind": "template",
-            "template": "court",
-            "title": "",
-            "footer": "",
-            "items": [
-              {
-                "art": "Gremory",
-                "caption": "THE ARCHIVE IS PUBLIC"
-              }
-            ]
-          }
+          "art": "Grix",
+          "caption": "JUST HIT THE GUY"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103241000
+      "footer": "Skill 2 does no damage. The rest is agenda."
     },
-    {
-      "id": 10639,
-      "user": "BumwatchArtea",
-      "main": "Neutral",
-      "body": "cope is a renewable resource",
-      "score": 15,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103244000
-    },
-    {
-      "id": 10640,
-      "user": "DebtNation",
-      "main": "Xie Moyin",
-      "body": "elation fans celebrating the absence of a nerf like they won a war",
-      "score": -4,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103245000
-    }
-  ],
-  "createdAt": 1796103240000,
-  "publishedAt": 1796103240000
-},
-{
-  "tab": "Creative agenda 4",
-  "sub": "NexusAgenda",
-  "author": "GodEngineLeaker",
-  "title": "ASTERIA NATION I HAVE CONNECTED THE DOTS",
-  "body": "The clock has hands. The God Engine has no hands. Ipheion has hands. Therefore the next Lightning teammate will be a clock. I'm telling you this is the biggest fucking hint in the game.",
-  "flair": "Shitpost",
-  "votes": 76,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "roster",
-    "title": "EXHIBIT A",
-    "items": [
+    "comments": [
       {
-        "art": "Asteria",
-        "caption": "TIME"
-      },
-      {
-        "art": "Ipheion",
-        "caption": "LIGHTNING"
-      },
-      {
-        "art": "Noue",
-        "caption": "HANDS"
-      },
-      {
-        "art": "Malcoda",
-        "caption": "CLOCKS COST MONEY"
-      }
-    ],
-    "footer": "Source: my sleep schedule"
-  },
-  "comments": [
-    {
-      "id": 10641,
-      "user": "Timeline.exe",
-      "main": "Asteria",
-      "body": "",
-      "score": 55,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103301000,
-      "memeRecipe": {
-        "kind": "template",
-        "template": "button",
-        "title": "",
-        "footer": "",
-        "items": [
+        "id": 10672,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "its called investing you broke bitch",
+        "score": 48,
+        "replies": [
           {
-            "art": "Asteria",
-            "caption": "Delete post / delete account"
-          }
-        ]
-      }
-    },
-    {
-      "id": 10642,
-      "user": "FourKarmaAndNoBitches",
-      "main": "Ipheion",
-      "body": "atp i would pull a fucking toaster",
-      "score": 31,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103302000
-    },
-    {
-      "id": 10643,
-      "user": "AsteriaCalendarClub",
-      "main": "Asteria",
-      "body": "somebody take his calculator away",
-      "score": 13,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103303000
-    },
-    {
-      "id": 10645,
-      "user": "ArchiveCartographer",
-      "main": "Serre",
-      "body": "Noue???",
-      "score": 16,
-      "replies": [
-        {
-          "id": 10644,
-          "user": "GodEngineLeaker",
-          "main": "Asteria",
-          "body": "he knows too much",
-          "score": -2,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796103305000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103304000
-    },
-    {
-      "id": 10646,
-      "user": "FuinWitness",
-      "main": "Ipheion",
-      "body": "i believe you bro. not because this makes sense",
-      "score": 18,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103306000
-    }
-  ],
-  "createdAt": 1796103300000,
-  "publishedAt": 1796103300000
-},
-{
-  "tab": "Creative agenda 5",
-  "sub": "NexusAgenda",
-  "author": "AshveilHeart",
-  "title": "vega x vindell fans have it easy. my ship is two men fighting the health bar",
-  "body": "i drew up the dynamic and all i can say is please get these idiots a room",
-  "flair": "Shipping",
-  "votes": 116,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "Peak romance apparently",
-    "items": [
-      {
-        "art": "cut_vega2",
-        "caption": "I CAN TAKE IT"
-      },
-      {
-        "art": "cut_vindell3",
-        "caption": "I KNOW. THAT'S WHY I'M HERE"
-      }
-    ],
-    "footer": "Fanon ship joke, not a canon relationship."
-  },
-  "comments": [
-    {
-      "id": 10647,
-      "user": "ShipTaxCollector",
-      "main": "Malcoda",
-      "body": "hold on let them cook",
-      "score": 44,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103361000
-    },
-    {
-      "id": 10649,
-      "user": "WhitefireApologist",
-      "main": "Vega",
-      "body": "this is why yall don't get invited to the balance threads",
-      "score": -5,
-      "replies": [
-        {
-          "id": 10648,
-          "user": "AshveilHeart",
-          "main": "Vega",
-          "body": "i have a spreadsheet of kisses too bitch",
-          "score": 39,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796103363000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103362000
-    },
-    {
-      "id": 10650,
-      "user": "GrixDefenseLeague",
-      "main": "Grix",
-      "body": "when do we get the dog divorce arc",
-      "score": 12,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103364000
-    },
-    {
-      "id": 10651,
-      "user": "PinkFlameNurse",
-      "main": "Vindell",
-      "body": "the bar is on the floor and he is still trying to get below it",
-      "score": 51,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103365000
-    }
-  ],
-  "createdAt": 1796103360000,
-  "publishedAt": 1796103360000
-},
-{
-  "tab": "Creative agenda 6",
-  "sub": "NexusLore",
-  "author": "FoggyGlasses",
-  "title": "the eclipse lore is taking years off my life",
-  "body": "everybody else gets cute outfit discourse and i get to argue whether a ruin was imported from a dead universe. i love her but jesus christ",
-  "flair": "Doomposting",
-  "votes": 58,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "template",
-    "template": "podium",
-    "title": "ECLIPSE PRESS CONFERENCE",
-    "footer": "",
-    "items": [
-      {
-        "art": "Serre",
-        "caption": "We have discovered another thing we cannot explain."
-      }
-    ]
-  },
-  "comments": [
-    {
-      "id": 10652,
-      "user": "ZoneApologist",
-      "main": "Serre",
-      "body": "she could read a phone book and id still pull",
-      "score": 42,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103421000
-    },
-    {
-      "id": 10653,
-      "user": "NightshadeLoreNerd",
-      "main": "Delia",
-      "body": "leave the canopy out of this please",
-      "score": 9,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103422000
-    },
-    {
-      "id": 10655,
-      "user": "BumwatchArtea",
-      "main": "Neutral",
-      "body": "your main is a map with glasses",
-      "score": 3,
-      "replies": [
-        {
-          "id": 10654,
-          "user": "SerreWardrobe",
-          "main": "Serre",
-          "body": "and she serves cunt. next question.",
-          "score": 60,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796103424000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103423000
-    },
-    {
-      "id": 10656,
-      "user": "ArteaTranslationTeam",
-      "main": "Neutral",
-      "body": "the actual ruin question is interesting tho. I want to know what a normal historian in Artea can establish without knowing anything about previous cycles.",
-      "score": 19,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103425000
-    }
-  ],
-  "createdAt": 1796103420000,
-  "publishedAt": 1796103420000
-},
-{
-  "tab": "Creative agenda 7",
-  "sub": "NexusAgenda",
-  "author": "AtenaApologist",
-  "title": "my extremely scientific stance comparison",
-  "body": "i am a balanced and well adjusted player.",
-  "flair": "Glaze",
-  "votes": 95,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "memeRecipe": {
-    "kind": "chart",
-    "title": "Hours spent staring respectfully",
-    "items": [
-      {
-        "art": "Atena",
-        "caption": "Atena",
-        "value": 100
-      },
-      {
-        "art": "Aiax",
-        "caption": "Aiax",
-        "value": 99
-      },
-      {
-        "art": "Noue",
-        "caption": "The priest judging us",
-        "value": 2
-      }
-    ],
-    "footer": "Made up numbers. These are vibes."
-  },
-  "comments": [
-    {
-      "id": 10657,
-      "user": "AiaxGymMembership",
-      "main": "Aiax & Atena",
-      "body": "",
-      "score": 48,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103481000,
-      "memeRecipe": {
-        "kind": "template",
-        "template": "court",
-        "title": "",
-        "footer": "",
-        "items": [
-          {
-            "art": "Aiax",
-            "caption": "I OBJECT"
-          }
-        ]
-      }
-    },
-    {
-      "id": 10659,
-      "user": "MrSanctuary",
-      "main": "Noue",
-      "body": "seek forgiveness",
-      "score": 17,
-      "replies": [
-        {
-          "id": 10658,
-          "user": "AtenaApologist",
-          "main": "Aiax & Atena",
-          "body": "no ❤️",
-          "score": 26,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796103483000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103482000
-    },
-    {
-      "id": 10660,
-      "user": "CrackedShieldEnjoyer",
-      "main": "Aiax & Atena",
-      "body": "this sub is cooked man",
-      "score": 22,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103484000
-    },
-    {
-      "id": 10661,
-      "user": "AtenaEnthusiast",
-      "main": "Aiax & Atena",
-      "body": "for once the two sides are almost tied lmfao",
-      "score": 12,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796103485000
-    }
-  ],
-  "createdAt": 1796103480000,
-  "publishedAt": 1796103480000
-},
-{
-  "tab": "Agenda layered composition 1",
-  "sub": "NexusAgenda",
-  "author": "CasinoMain",
-  "title": "me explaining why the last three runs do not count",
-  "body": "",
-  "flair": "Fraudwatch",
-  "votes": 93,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "createdAt": 1796107326000,
-  "publishedAt": 1796107326000,
-  "memeRecipe": {
-    "kind": "layers",
-    "title": "THE HUNT INVESTMENT SEMINAR",
-    "items": [
-      {
-        "art": "cut_renault3",
-        "caption": "JUST ONE MORE BRO",
-        "x": 32,
-        "y": 50,
-        "w": 56,
-        "h": 94
-      },
-      {
-        "art": "Grix",
-        "caption": "THE ACCOUNTANT",
-        "x": 81,
-        "y": 27,
-        "w": 30,
-        "h": 39,
-        "fit": "circle",
-        "zoom": 1.3,
-        "rotate": -8
-      },
-      {
-        "art": "Malcoda",
-        "caption": "THE CREDITOR",
-        "x": 78,
-        "y": 71,
-        "w": 36,
-        "h": 42,
-        "fit": "circle",
-        "rotate": 8
-      }
-    ],
-    "footer": "past losses are future gains (source: trust me)",
-    "palette": "green"
-  },
-  "comments": [
-    {
-      "id": 10663,
-      "user": "CloverLeafCasino",
-      "main": "Renault",
-      "body": "why did you invite his fucking bank",
-      "score": 29,
-      "replies": [
-        {
-          "id": 10662,
-          "user": "TheRealCarryIsRent",
-          "main": "Malcoda",
-          "body": "we have been trying to reach you",
-          "score": 41,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796107326001,
-          "memeRecipe": {
-            "kind": "layers",
-            "title": "FINAL NOTICE",
-            "items": [
-              {
-                "art": "Malcoda",
-                "caption": "PAY UP",
-                "x": 52,
-                "y": 48,
-                "w": 76,
-                "h": 90,
-                "fit": "cover",
-                "zoom": 1.2
-              },
-              {
-                "art": "Renault",
-                "caption": "",
-                "x": 82,
-                "y": 18,
-                "w": 27,
-                "h": 28,
-                "fit": "circle",
-                "rotate": 14
-              }
-            ],
-            "footer": "Your next clover roll is not accepted as collateral.",
-            "palette": "paper"
-          }
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796107326002
-    },
-    {
-      "id": 10664,
-      "user": "CollarLinkWitness",
-      "main": "Grix",
-      "body": "this mf is trying to refinance a four leaf clover",
-      "score": 56,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796107326003
-    },
-    {
-      "id": 10665,
-      "user": "QuarryTax",
-      "main": "Renault",
-      "body": "i hate the agenda but the art is killing me",
-      "score": 14,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796107326004
-    }
-  ]
-},
-{
-  "tab": "Agenda layered composition 2",
-  "sub": "NexusAgenda",
-  "author": "FourKarmaAndNoBitches",
-  "title": "lightning mains finally got a family portrait",
-  "body": "this is all of us btw",
-  "flair": "Catching strays",
-  "votes": 82,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire",
-  "createdAt": 1796107386000,
-  "publishedAt": 1796107386000,
-  "memeRecipe": {
-    "kind": "layers",
-    "title": "THE LIGHTNING CONVENTION",
-    "items": [
-      {
-        "art": "cut_asteria2",
-        "caption": "",
-        "x": 30,
-        "y": 54,
-        "w": 52,
-        "h": 90
-      },
-      {
-        "art": "cut_ipheion2",
-        "caption": "",
-        "x": 72,
-        "y": 54,
-        "w": 52,
-        "h": 90
-      },
-      {
-        "art": "Planos",
-        "caption": "WHO INVITED HIM",
-        "x": 53,
-        "y": 18,
-        "w": 26,
-        "h": 30,
-        "fit": "circle",
-        "rotate": -13
-      }
-    ],
-    "footer": "attendance: 2 characters, 4 fans, one guy who walked in by mistake",
-    "palette": "blue"
-  },
-  "comments": [
-    {
-      "id": 10666,
-      "user": "FuinWitness",
-      "main": "Ipheion",
-      "body": "YOU COUNTED THE WRONG MAN",
-      "score": 22,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796107386001
-    },
-    {
-      "id": 10667,
-      "user": "NoEyesStillHits",
-      "main": "Planos",
-      "body": "i can't read the sign",
-      "score": 66,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796107386002
-    },
-    {
-      "id": 10668,
-      "user": "Timeline.exe",
-      "main": "Asteria",
-      "body": "we have a venue problem not a people problem",
-      "score": 9,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796107386003
-    },
-    {
-      "id": 10669,
-      "user": "GodEngineLeaker",
-      "main": "Asteria",
-      "body": "give us the fucking toaster already",
-      "score": 31,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796107386004
-    }
-  ]
-},
-{
-  "tab": "Knowledge agenda 1",
-  "sub": "NexusAgenda",
-  "author": "CollarLinkWitness",
-  "title": "imagine doing a whole animation to deal ZERO damage",
-  "body": "i checked Renault's Skill 2 description and this mf really took a personal day mid fight.",
-  "flair": "Slander",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "THE HUNT EXPERIENCE",
-    "items": [
-      {
-        "art": "Renault",
-        "caption": "25% ACTION ADVANCE"
-      },
-      {
-        "art": "Grix",
-        "caption": "JUST HIT THE GUY"
-      }
-    ],
-    "footer": "Skill 2 does no damage. The rest is agenda."
-  },
-  "comments": [
-    {
-      "id": 10672,
-      "user": "CasinoMain",
-      "main": "Renault",
-      "body": "its called investing you broke bitch",
-      "score": 48,
-      "replies": [
-        {
-          "id": 10670,
-          "user": "TheRealCarryIsRent",
-          "main": "Malcoda",
-          "body": "",
-          "score": 73,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796150041000,
-          "memeRecipe": {
-            "kind": "template",
-            "title": "",
-            "items": [
-              {
-                "art": "Malcoda",
-                "caption": "THE COURT WOULD LIKE TO SEE THE RETURNS"
-              }
-            ],
-            "footer": "",
-            "template": "court"
-          }
-        },
-        {
-          "id": 10671,
-          "user": "QuarryTax",
-          "main": "Renault",
-          "body": "it's CRIT DMG and action advance. you guys are actually playing with your monitors off",
-          "score": -4,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796150042000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150043000
-    },
-    {
-      "id": 10673,
-      "user": "NoEyesStillHits",
-      "main": "Planos",
-      "body": "i feel attacked",
-      "score": 91,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150044000
-    },
-    {
-      "id": 10674,
-      "user": "CollarLinkWitness",
-      "main": "Grix",
-      "body": "oh my god the blind guy is here",
-      "score": 37,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150045000
-    }
-  ],
-  "votes": 183,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire · based on player-facing knowledge",
-  "createdAt": 1796150040000,
-  "publishedAt": 1796150040000
-},
-{
-  "tab": "Knowledge agenda 2",
-  "sub": "NexusAgenda",
-  "author": "WhitefireApologist",
-  "title": "his greatest enemy isn't the Dictum its IKEA",
-  "body": "Vega's tail voice line confirms he keeps breaking furniture. I demand compensation for the people of Ashveil.",
-  "flair": "Catching strays",
-  "memeRecipe": {
-    "kind": "template",
-    "title": "CALDERA PROPERTY DAMAGE WATCH",
-    "items": [
-      {
-        "art": "Vega",
-        "caption": "REPEAT FURNITURE OFFENDER"
-      }
-    ],
-    "footer": "",
-    "template": "wanted"
-  },
-  "comments": [
-    {
-      "id": 10675,
-      "user": "AshveilHeart",
-      "main": "Vega",
-      "body": "how big is the repair budget holy shit",
-      "score": 23,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150042000
-    },
-    {
-      "id": 10676,
-      "user": "PinkFlameNurse",
-      "main": "Vindell",
-      "body": "",
-      "score": 68,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150043000,
-      "memeRecipe": {
-        "kind": "comparison",
-        "title": "Before and after the inspection",
-        "items": [
-          {
-            "art": "Vega",
-            "caption": "COMMAND PRESENCE"
+            "id": 10670,
+            "user": "TheRealCarryIsRent",
+            "main": "Malcoda",
+            "body": "",
+            "score": 73,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796150041000,
+            "memeRecipe": {
+              "kind": "template",
+              "title": "",
+              "items": [
+                {
+                  "art": "Malcoda",
+                  "caption": "THE COURT WOULD LIKE TO SEE THE RETURNS"
+                }
+              ],
+              "footer": "",
+              "template": "court"
+            }
           },
           {
-            "art": "Vindell",
-            "caption": "THE GUY WHO HAS TO DEAL WITH IT"
+            "id": 10671,
+            "user": "QuarryTax",
+            "main": "Renault",
+            "body": "it's CRIT DMG and action advance. you guys are actually playing with your monitors off",
+            "score": -4,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796150042000
           }
         ],
-        "footer": "Fanon, obviously."
-      }
-    },
-    {
-      "id": 10677,
-      "user": "TheRealCarryIsRent",
-      "main": "Malcoda",
-      "body": "we sell reinforced chairs. dm for wholesale pricing",
-      "score": 44,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150044000
-    },
-    {
-      "id": 10678,
-      "user": "FortySevenPercent",
-      "main": "Vega",
-      "body": "he spends his own hp on basic attacks do you genuinely think he gives a fuck about a chair",
-      "score": 79,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150045000
-    }
-  ],
-  "votes": 251,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire · based on player-facing knowledge",
-  "createdAt": 1796150041000,
-  "publishedAt": 1796150041000
-},
-{
-  "tab": "Knowledge agenda 3",
-  "sub": "NexusAgenda",
-  "author": "NoEyesStillHits",
-  "title": "six arrows at dawn and yall still call him blind for a living",
-  "body": "Glintfall is SIX hits in one Basic. Put some respect on Aimless Eros.",
-  "flair": "Glaze",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "ACCURACY CHECK",
-    "items": [
-      {
-        "art": "Planos",
-        "caption": "SIX HITS. NO EYES."
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150043000
       },
       {
-        "art": "Renault",
-        "caption": "EYES. STILL HAS TO COUNT LEAVES."
+        "id": 10673,
+        "user": "NoEyesStillHits",
+        "main": "Planos",
+        "body": "i feel attacked",
+        "score": 91,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150044000
+      },
+      {
+        "id": 10674,
+        "user": "CollarLinkWitness",
+        "main": "Grix",
+        "body": "oh my god the blind guy is here",
+        "score": 37,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150045000
       }
     ],
-    "footer": "Comparing hit counts is not a damage benchmark. I do not care."
+    "votes": 183,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire · based on player-facing knowledge",
+    "createdAt": 1796150040000,
+    "publishedAt": 1796150040000
   },
-  "comments": [
-    {
-      "id": 10680,
-      "user": "CasinoMain",
-      "main": "Renault",
-      "body": "the fact you have to announce his job title every post is so fucking sad",
-      "score": 27,
-      "replies": [
+  {
+    "tab": "Knowledge agenda 2",
+    "sub": "NexusAgenda",
+    "author": "WhitefireApologist",
+    "title": "his greatest enemy isn't the Dictum its IKEA",
+    "body": "Vega's tail voice line confirms he keeps breaking furniture. I demand compensation for the people of Ashveil.",
+    "flair": "Catching strays",
+    "memeRecipe": {
+      "kind": "template",
+      "title": "CALDERA PROPERTY DAMAGE WATCH",
+      "items": [
         {
-          "id": 10679,
-          "user": "NoEyesStillHits",
-          "main": "Planos",
-          "body": "",
-          "score": 64,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796150043000,
-          "memeRecipe": {
-            "kind": "template",
-            "title": "",
-            "items": [
-              {
-                "art": "Planos",
-                "caption": "I WOULD READ THE ALLEGATIONS IF I COULD"
-              }
-            ],
-            "footer": "",
-            "template": "podium"
-          }
+          "art": "Vega",
+          "caption": "REPEAT FURNITURE OFFENDER"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150044000
+      "footer": "",
+      "template": "wanted"
     },
-    {
-      "id": 10681,
-      "user": "QuarryTax",
-      "main": "Renault",
-      "body": "how did we get dragged into this",
-      "score": 41,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150045000
-    },
-    {
-      "id": 10682,
-      "user": "FuinWitness",
-      "main": "Ipheion",
-      "body": "yall have six hits and we have beads. god help us",
-      "score": 39,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150046000
-    }
-  ],
-  "votes": 204,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire · based on player-facing knowledge",
-  "createdAt": 1796150042000,
-  "publishedAt": 1796150042000
-},
-{
-  "tab": "Knowledge agenda 4",
-  "sub": "NexusAgenda",
-  "author": "Timeline.exe",
-  "title": "Finality when somebody opens their arms",
-  "body": "Asteria has an entire greeting about not knowing where to put her hands during a hug. Please read the voice lines before you tell me she's personally plotting the end of the universe.",
-  "flair": "Shitpost",
-  "memeRecipe": {
-    "kind": "reaction",
-    "title": "THE ESCHATON AUTOMATON",
-    "items": [
+    "comments": [
       {
-        "art": "Asteria",
-        "caption": "calculating an unknown equation",
-        "label": "Lore enthusiasts"
+        "id": 10675,
+        "user": "AshveilHeart",
+        "main": "Vega",
+        "body": "how big is the repair budget holy shit",
+        "score": 23,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150042000
       },
       {
-        "art": "Asteria",
-        "caption": "WAIT WHERE DO MY HANDS GO",
-        "label": "One hug later"
+        "id": 10676,
+        "user": "PinkFlameNurse",
+        "main": "Vindell",
+        "body": "",
+        "score": 68,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150043000,
+        "memeRecipe": {
+          "kind": "comparison",
+          "title": "Before and after the inspection",
+          "items": [
+            {
+              "art": "Vega",
+              "caption": "COMMAND PRESENCE"
+            },
+            {
+              "art": "Vindell",
+              "caption": "THE GUY WHO HAS TO DEAL WITH IT"
+            }
+          ],
+          "footer": "Fanon, obviously."
+        }
+      },
+      {
+        "id": 10677,
+        "user": "TheRealCarryIsRent",
+        "main": "Malcoda",
+        "body": "we sell reinforced chairs. dm for wholesale pricing",
+        "score": 44,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150044000
+      },
+      {
+        "id": 10678,
+        "user": "FortySevenPercent",
+        "main": "Vega",
+        "body": "he spends his own hp on basic attacks do you genuinely think he gives a fuck about a chair",
+        "score": 79,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150045000
       }
     ],
-    "footer": "Paraphrased from her Data Bank and awkward greeting."
+    "votes": 251,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire · based on player-facing knowledge",
+    "createdAt": 1796150041000,
+    "publishedAt": 1796150041000
   },
-  "comments": [
-    {
-      "id": 10685,
-      "user": "GodEngineLeaker",
-      "main": "Asteria",
-      "body": "the hug is a metaphor for the convergence of two timelines",
-      "score": 7,
-      "replies": [
+  {
+    "tab": "Knowledge agenda 3",
+    "sub": "NexusAgenda",
+    "author": "NoEyesStillHits",
+    "title": "six arrows at dawn and yall still call him blind for a living",
+    "body": "Glintfall is SIX hits in one Basic. Put some respect on Aimless Eros.",
+    "flair": "Glaze",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "ACCURACY CHECK",
+      "items": [
         {
-          "id": 10683,
-          "user": "Timeline.exe",
-          "main": "Asteria",
-          "body": "what the fuck are you talking about",
-          "score": 104,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796150044000
+          "art": "Planos",
+          "caption": "SIX HITS. NO EYES."
         },
         {
-          "id": 10684,
-          "user": "ArchiveCartographer",
-          "main": "Serre",
-          "body": "she literally doesn't know what the equation means. leave her alone",
-          "score": 34,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796150045000
+          "art": "Renault",
+          "caption": "EYES. STILL HAS TO COUNT LEAVES."
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150046000
+      "footer": "Comparing hit counts is not a damage benchmark. I do not care."
     },
-    {
-      "id": 10686,
-      "user": "FourKarmaAndNoBitches",
-      "main": "Ipheion",
-      "body": "idk man that's my daughter",
-      "score": 28,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150047000
-    },
-    {
-      "id": 10687,
-      "user": "AsteriaCalendarClub",
-      "main": "Asteria",
-      "body": "i love her so much",
-      "score": 57,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150048000
-    }
-  ],
-  "votes": 329,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire · based on player-facing knowledge",
-  "createdAt": 1796150043000,
-  "publishedAt": 1796150043000
-},
-{
-  "tab": "Knowledge agenda 5",
-  "sub": "NexusAgenda",
-  "author": "GremoryLabEthics",
-  "title": "the Data Bank is clearly written by Grix mains",
-  "body": "They put violations of autonomy in the overview right next to being brilliant and fashionable. The prosecution is obsessed with her.",
-  "flair": "Slander",
-  "memeRecipe": {
-    "kind": "template",
-    "title": "GREMORY DEFENSE STRATEGY",
-    "items": [
+    "comments": [
       {
-        "art": "Gremory",
-        "caption": "YOUR HONOR SHE HAD A CUTE OUTFIT"
-      }
-    ],
-    "footer": "",
-    "template": "court"
-  },
-  "comments": [
-    {
-      "id": 10688,
-      "user": "GrixDefenseLeague",
-      "main": "Grix",
-      "body": "",
-      "score": 87,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150045000,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "",
-        "items": [
+        "id": 10680,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "the fact you have to announce his job title every post is so fucking sad",
+        "score": 27,
+        "replies": [
           {
-            "art": "Gremory",
-            "caption": "THE DATA BANK LITERALLY NAMED THE VICTIM"
+            "id": 10679,
+            "user": "NoEyesStillHits",
+            "main": "Planos",
+            "body": "",
+            "score": 64,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796150043000,
+            "memeRecipe": {
+              "kind": "template",
+              "title": "",
+              "items": [
+                {
+                  "art": "Planos",
+                  "caption": "I WOULD READ THE ALLEGATIONS IF I COULD"
+                }
+              ],
+              "footer": "",
+              "template": "podium"
+            }
           }
         ],
-        "footer": "",
-        "template": "wanted"
-      }
-    },
-    {
-      "id": 10690,
-      "user": "ReagentSafetyInspector",
-      "main": "Gremory",
-      "body": "as a gremory main i am begging you to shut the fuck up",
-      "score": 111,
-      "replies": [
-        {
-          "id": 10689,
-          "user": "RiggedSinceDayOne",
-          "main": "Gremory",
-          "body": "this is why i play with the lore tab closed",
-          "score": 14,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796150046000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150047000
-    },
-    {
-      "id": 10691,
-      "user": "CollarLinkWitness",
-      "main": "Grix",
-      "body": "calling the literal character bio a hit piece is generational cope",
-      "score": 53,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796150048000
-    }
-  ],
-  "votes": 387,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire · based on player-facing knowledge",
-  "createdAt": 1796150044000,
-  "publishedAt": 1796150044000
-},
-{
-  "tab": "Knowledge agenda II 1",
-  "sub": "NexusAgenda",
-  "author": "SixOfSixAgain",
-  "title": "telling hanae a secret is basically posting on this subreddit",
-  "body": "her databank says she encourages confidences and is bad at keeping them. my priestess is a fucking push notification.",
-  "flair": "Slander",
-  "memeRecipe": {
-    "kind": "reaction",
-    "title": "THE JIAOREN CONFESSIONAL",
-    "items": [
-      {
-        "art": "Hanae",
-        "caption": "you can tell me anything"
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150044000
       },
       {
-        "art": "Malcoda",
-        "caption": "why do i already know about this"
-      }
-    ],
-    "footer": "Fanon conversation; the biography is real."
-  },
-  "comments": [
-    {
-      "id": 10694,
-      "user": "PrayForTulia",
-      "main": "Hanae",
-      "body": "shes just sociable leave her alone 😭",
-      "score": 48,
-      "replies": [
-        {
-          "id": 10692,
-          "user": "JellyfishPropaganda",
-          "main": "Hanae",
-          "body": "girl is a peer to peer information network",
-          "score": 93,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152160455
-        },
-        {
-          "id": 10693,
-          "user": "SixOfSixAgain",
-          "main": "Hanae",
-          "body": "i pulled a fucking group chat",
-          "score": 122,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152160555
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152160655
-    },
-    {
-      "id": 10696,
-      "user": "NoueConfessional",
-      "main": "Noue",
-      "body": "our confessionals have terms and conditions",
-      "score": 33,
-      "replies": [
-        {
-          "id": 10695,
-          "user": "MrSanctuary",
-          "main": "Noue",
-          "body": "",
-          "score": 47,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152160755,
-          "memeRecipe": {
-            "kind": "template",
-            "title": "",
-            "items": [
-              {
-                "art": "Hanae",
-                "caption": "UNAUTHORIZED DISCLOSURE"
-              }
-            ],
-            "footer": "",
-            "template": "wanted"
-          }
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152160855
-    },
-    {
-      "id": 10697,
-      "user": "HanaeWardrobe",
-      "main": "Hanae",
-      "body": "she'd look so cute with a little notebook of everyone's business",
-      "score": 21,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152160955
-    }
-  ],
-  "votes": 271,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire and discussion",
-  "createdAt": 1796152160355,
-  "publishedAt": 1796152160355
-},
-{
-  "tab": "Knowledge agenda II 2",
-  "sub": "NexusAgenda",
-  "author": "CanopyCFO",
-  "title": "delia fans after the databank calls her prejudiced",
-  "body": "We call it a highly selective residency policy.",
-  "flair": "Agenda",
-  "memeRecipe": {
-    "kind": "template",
-    "title": "NIGHTSHADE PRESS OFFICE",
-    "items": [
-      {
-        "art": "Delia",
-        "caption": "THE CANOPY HAS NO COMMENT AT THIS TIME"
-      }
-    ],
-    "footer": "",
-    "template": "podium"
-  },
-  "comments": [
-    {
-      "id": 10700,
-      "user": "NightshadeLoreNerd",
-      "main": "Delia",
-      "body": "The overview is pretty explicit about the tension between protecting a community after the destruction of Eclipse and treating outsiders unfairly. That's a character flaw. I like that she has one.",
-      "score": 61,
-      "replies": [
-        {
-          "id": 10698,
-          "user": "ColdShoulderElf",
-          "main": "Delia",
-          "body": "i did not spend all that stillglass to have my main audited by the forest HOA",
-          "score": 28,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152161455
-        },
-        {
-          "id": 10699,
-          "user": "CanopyCFO",
-          "main": "Delia",
-          "body": "please submit your appeal in writing. processing time 600 years",
-          "score": 77,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152161555
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152161655
-    },
-    {
-      "id": 10702,
-      "user": "WestermarkLocal",
-      "main": "Banami",
-      "body": "can i just walk through the fucking woods",
-      "score": 112,
-      "replies": [
-        {
-          "id": 10701,
-          "user": "CanopyCFO",
-          "main": "Delia",
-          "body": "",
-          "score": 49,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152161755,
-          "memeRecipe": {
-            "kind": "template",
-            "title": "",
-            "items": [
-              {
-                "art": "Delia",
-                "caption": "DENIED"
-              }
-            ],
-            "footer": "",
-            "template": "court"
-          }
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152161855
-    },
-    {
-      "id": 10703,
-      "user": "ArchiveCartographer",
-      "main": "Serre",
-      "body": "Eclipse's destruction gives context for her attitude. It would be interesting to see an outsider who makes her reconsider it.",
-      "score": 23,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152161955
-    }
-  ],
-  "votes": 316,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire and discussion",
-  "createdAt": 1796152161355,
-  "publishedAt": 1796152161355
-},
-{
-  "tab": "Knowledge agenda II 3",
-  "sub": "NexusAgenda",
-  "author": "APBudgetOffice",
-  "title": "why the fuck is the village doctor doing the whole team's break homework",
-  "body": "Kallen's healing restores part of the depleted Break Meter, grants Break Effect, and turns overheal into Barkskin. They gave my man a medical degree and a second job.",
-  "flair": "Glaze",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "QINGLIN HEALTHCARE",
-    "items": [
-      {
-        "art": "Kallen",
-        "caption": "HEAL. BREAK METER. BARKSKIN."
+        "id": 10681,
+        "user": "QuarryTax",
+        "main": "Renault",
+        "body": "how did we get dragged into this",
+        "score": 41,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150045000
       },
       {
-        "art": "Banami",
-        "caption": "I FOUND ANOTHER ROAD"
+        "id": 10682,
+        "user": "FuinWitness",
+        "main": "Ipheion",
+        "body": "yall have six hits and we have beads. god help us",
+        "score": 39,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150046000
       }
     ],
-    "footer": "Actual Skill 1 benefits; fictional workload."
+    "votes": 204,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire · based on player-facing knowledge",
+    "createdAt": 1796150042000,
+    "publishedAt": 1796150042000
   },
-  "comments": [
-    {
-      "id": 10706,
-      "user": "BanamiTaxiService",
-      "main": "Banami",
-      "body": "do NOT bring his little sister into your healthcare discourse",
-      "score": 53,
-      "replies": [
+  {
+    "tab": "Knowledge agenda 4",
+    "sub": "NexusAgenda",
+    "author": "Timeline.exe",
+    "title": "Finality when somebody opens their arms",
+    "body": "Asteria has an entire greeting about not knowing where to put her hands during a hug. Please read the voice lines before you tell me she's personally plotting the end of the universe.",
+    "flair": "Shitpost",
+    "memeRecipe": {
+      "kind": "reaction",
+      "title": "THE ESCHATON AUTOMATON",
+      "items": [
         {
-          "id": 10704,
-          "user": "APBudgetOffice",
-          "main": "Kallen",
-          "body": "she is the reason he's doing overtime",
-          "score": 84,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152162455
+          "art": "Asteria",
+          "caption": "calculating an unknown equation",
+          "label": "Lore enthusiasts"
         },
         {
-          "id": 10705,
-          "user": "TwentyPercentAndADream",
-          "main": "Banami",
-          "body": "family synergy baby",
-          "score": 31,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152162555
+          "art": "Asteria",
+          "caption": "WAIT WHERE DO MY HANDS GO",
+          "label": "One hug later"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152162655
+      "footer": "Paraphrased from her Data Bank and awkward greeting."
     },
-    {
-      "id": 10707,
-      "user": "Kallen2ndOpinion",
-      "main": "Kallen",
-      "body": "I actually like the overheal conversion a lot. Makes the heal less wasted when you need the Break support more than HP.",
-      "score": 38,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152162755
-    },
-    {
-      "id": 10709,
-      "user": "WhitefireApologist",
-      "main": "Vega",
-      "body": "if this man tells me to rest one more time im uninstalling",
-      "score": 26,
-      "replies": [
-        {
-          "id": 10708,
-          "user": "ResourceSeamIntern",
-          "main": "Kallen",
-          "body": "",
-          "score": 68,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152162855,
-          "memeRecipe": {
-            "kind": "template",
-            "title": "",
-            "items": [
-              {
-                "art": "Kallen",
-                "caption": "THE PATIENT HAS REFUSED TREATMENT"
-              }
-            ],
-            "footer": "",
-            "template": "court"
-          }
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152162955
-    }
-  ],
-  "votes": 189,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire and discussion",
-  "createdAt": 1796152162355,
-  "publishedAt": 1796152162355
-},
-{
-  "tab": "Knowledge agenda II 4",
-  "sub": "NexusLore",
-  "author": "NoueConfessional",
-  "title": "we need to talk about noue's past without turning the thread into a sainthood application",
-  "body": "The Data Bank says his penance follows years of justifying his own cruelty. I like him because the current compassion feels like a choice he has to keep making. Some fans act like the old Noue never existed.",
-  "flair": "Discussion",
-  "comments": [
-    {
-      "id": 10710,
-      "user": "MrSanctuary",
-      "main": "Noue",
-      "body": "my priest has a criminally good shield and an actual character arc. yall can cope",
-      "score": 35,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152163455
-    },
-    {
-      "id": 10713,
-      "user": "ArteaTranslationTeam",
-      "main": "Neutral",
-      "body": "The interesting thing is that sincere penance doesn't erase what he did. I'd like to see someone refuse to forgive him and how he handles that.",
-      "score": 92,
-      "replies": [
-        {
-          "id": 10711,
-          "user": "NoueConfessional",
-          "main": "Noue",
-          "body": "YES. exactly. forgiving himself and being forgiven are different things.",
-          "score": 47,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152163555
-        },
-        {
-          "id": 10712,
-          "user": "BumwatchArtea",
-          "main": "Neutral",
-          "body": "finally some fucking food. i am so tired of the fanbase trying to expunge the man's entire biography",
-          "score": 30,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152163655
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152163755
-    },
-    {
-      "id": 10714,
-      "user": "CanopyCFO",
-      "main": "Delia",
-      "body": "",
-      "score": 17,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152163855,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "",
-        "items": [
+    "comments": [
+      {
+        "id": 10685,
+        "user": "GodEngineLeaker",
+        "main": "Asteria",
+        "body": "the hug is a metaphor for the convergence of two timelines",
+        "score": 7,
+        "replies": [
           {
-            "art": "Noue",
-            "caption": "THE PENANCE DEPARTMENT IS IN SESSION"
-          }
-        ],
-        "footer": "",
-        "template": "court"
-      }
-    },
-    {
-      "id": 10715,
-      "user": "AshveilHeart",
-      "main": "Vega",
-      "body": "i want this kind of conversation for Vega and Vindell too. following orders can still ruin someone's life.",
-      "score": 62,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152163955
-    }
-  ],
-  "votes": 144,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire and discussion",
-  "createdAt": 1796152163355,
-  "publishedAt": 1796152163355
-},
-{
-  "tab": "Knowledge agenda II 5",
-  "sub": "NexusAgenda",
-  "author": "TrespassOnMyLawn",
-  "title": "astarte having a foreign policy while everyone else is playing friendship impact",
-  "body": "She serves Pandemonium when its interests align with her obligations to Qinglin. this woman has a diplomatic flowchart for whether she likes you.",
-  "flair": "Agenda",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "ASTARTE'S FOREIGN POLICY",
-    "items": [
-      {
-        "art": "Astarte",
-        "caption": "DOES THIS PROTECT QINGLIN?"
-      },
-      {
-        "art": "Vega",
-        "caption": "I THOUGHT WE WERE COWORKERS"
-      }
-    ],
-    "footer": "Fanon, not a scene from the game."
-  },
-  "comments": [
-    {
-      "id": 10716,
-      "user": "AstarteFrontline",
-      "main": "Astarte",
-      "body": "the fact she uses fear as a tool is why i want more of her story. It can absolutely come back to bite her.",
-      "score": 36,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152164455
-    },
-    {
-      "id": 10718,
-      "user": "CrownOfAshes",
-      "main": "Vega",
-      "body": "how did my commander become a business expense",
-      "score": -2,
-      "replies": [
-        {
-          "id": 10717,
-          "user": "MalcodaMarketIndex",
-          "main": "Malcoda",
-          "body": "everyone eventually becomes a business expense",
-          "score": 75,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152164555
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152164655
-    },
-    {
-      "id": 10719,
-      "user": "RetaliationLobby",
-      "main": "Astarte",
-      "body": "her policy is deterrence. your policy is posting this dogshit in every regional thread",
-      "score": 57,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152164755
-    },
-    {
-      "id": 10720,
-      "user": "WestermarkLocal",
-      "main": "Banami",
-      "body": "i am just trying to travel",
-      "score": 14,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152164855
-    }
-  ],
-  "votes": 152,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire and discussion",
-  "createdAt": 1796152164355,
-  "publishedAt": 1796152164355
-},
-{
-  "tab": "Knowledge agenda II 6",
-  "sub": "NexusAgenda",
-  "author": "FourKarmaAndNoBitches",
-  "title": "ipheion is literally named genkei and we are still calling him bead man",
-  "body": "Read the Data Bank for the Kunlun connection. Actually a fascinating backstory. Meanwhile our entire fandom identity is fucking beads.",
-  "flair": "Catching strays",
-  "memeRecipe": {
-    "kind": "roster",
-    "title": "IPHEION FANBASE KNOWLEDGE TEST",
-    "items": [
-      {
-        "art": "Ipheion",
-        "caption": "GENKEI"
-      },
-      {
-        "art": "Noue",
-        "caption": "KUNLUN / DICTUM DISCOURSE"
-      },
-      {
-        "art": "Ipheion",
-        "caption": "CANGHE"
-      },
-      {
-        "art": "Ipheion",
-        "caption": "B E A D S"
-      }
-    ],
-    "footer": "All four lightning mains failed question one."
-  },
-  "comments": [
-    {
-      "id": 10721,
-      "user": "FuinWitness",
-      "main": "Ipheion",
-      "body": "YOU LEAVE OUR CRANE OUT OF THIS",
-      "score": 43,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152165455
-    },
-    {
-      "id": 10723,
-      "user": "DoTDoesNotCrit",
-      "main": "Ipheion",
-      "body": "Fuin is his status. The beads are the hits against sealed enemies. At least insult him accurately.",
-      "score": 22,
-      "replies": [
-        {
-          "id": 10722,
-          "user": "FourKarmaAndNoBitches",
-          "main": "Ipheion",
-          "body": "you are the reason we have a terrible reputation",
-          "score": 75,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152165555
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152165655
-    },
-    {
-      "id": 10724,
-      "user": "ArchiveCartographer",
-      "main": "Serre",
-      "body": "I want to know how Kunlun's incorporation affected his training and what Canghe remembers about it. There's room for a real story there.",
-      "score": 33,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152165755
-    },
-    {
-      "id": 10725,
-      "user": "EnergyIsNotFree",
-      "main": "Rien",
-      "body": "you guys have more names for your main than we have energy",
-      "score": 51,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152165855
-    }
-  ],
-  "votes": 206,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire and discussion",
-  "createdAt": 1796152165355,
-  "publishedAt": 1796152165355
-},
-{
-  "tab": "Knowledge agenda II 7",
-  "sub": "NexusAgenda",
-  "author": "RienComboSurvivor",
-  "title": "rien's biography explains why she would hate a meet and greet",
-  "body": "She doesn't care about performing conversational conventions. I respect it. My fan interaction would last seven seconds.",
-  "flair": "Shitpost",
-  "memeRecipe": {
-    "kind": "reaction",
-    "title": "VECTRA FAN CONVENTION",
-    "items": [
-      {
-        "art": "Rien",
-        "caption": "hello"
-      },
-      {
-        "art": "Rien",
-        "caption": "are we done"
-      }
-    ],
-    "footer": "Imagined dialogue, not an actual voice line."
-  },
-  "comments": [
-    {
-      "id": 10726,
-      "user": "RienInputBuffer",
-      "main": "Rien",
-      "body": "honestly that sounds like my ideal meet and greet",
-      "score": 63,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152166455
-    },
-    {
-      "id": 10728,
-      "user": "PleaseFixMyKata",
-      "main": "Rien",
-      "body": "can i ask her to do the combo for me while shes there",
-      "score": 44,
-      "replies": [
-        {
-          "id": 10727,
-          "user": "RienComboSurvivor",
-          "main": "Rien",
-          "body": "she'll make you do it until you get it right",
-          "score": 27,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152166555
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152166655
-    },
-    {
-      "id": 10729,
-      "user": "SerreWardrobe",
-      "main": "Serre",
-      "body": "the way her design communicates so much through the silhouette alone. i want more casual art of her",
-      "score": 28,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152166755
-    },
-    {
-      "id": 10730,
-      "user": "BumwatchArtea",
-      "main": "Neutral",
-      "body": "",
-      "score": 31,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152166855,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "",
-        "items": [
-          {
-            "art": "Rien",
-            "caption": "NO FURTHER FUCKING QUESTIONS"
-          }
-        ],
-        "footer": "",
-        "template": "podium"
-      }
-    }
-  ],
-  "votes": 176,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire and discussion",
-  "createdAt": 1796152166355,
-  "publishedAt": 1796152166355
-},
-{
-  "tab": "Knowledge agenda II 8",
-  "sub": "NexusAgenda",
-  "author": "FoggyGlasses",
-  "title": "which character would be the worst person to coauthor a research paper with",
-  "body": "Serre's actual bio says she makes enemies of scholars whose help she needs. My girl has beef with the peer review process.",
-  "flair": "Shitpost",
-  "memeRecipe": {
-    "kind": "chart",
-    "title": "RESEARCH COLLABORATION RISK (MADE UP)",
-    "items": [
-      {
-        "art": "Serre",
-        "caption": "Calls reviewer 2 an idiot",
-        "value": 97
-      },
-      {
-        "art": "Gremory",
-        "caption": "Ethics committee emergency",
-        "value": 91
-      },
-      {
-        "art": "Hanae",
-        "caption": "Publishes the group chat",
-        "value": 86
-      },
-      {
-        "art": "Kallen",
-        "caption": "Actually finishes his assigned section",
-        "value": 4
-      }
-    ],
-    "footer": "These are fictional vibes, not game data."
-  },
-  "comments": [
-    {
-      "id": 10733,
-      "user": "ZoneApologist",
-      "main": "Serre",
-      "body": "she would be right about reviewer 2",
-      "score": 51,
-      "replies": [
-        {
-          "id": 10731,
-          "user": "HalfOpenInterval",
-          "main": "Neutral",
-          "body": "you haven't even seen the paper",
-          "score": 35,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152167455
-        },
-        {
-          "id": 10732,
-          "user": "ZoneApologist",
-          "main": "Serre",
-          "body": "don't need to",
-          "score": 79,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796152167555
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152167655
-    },
-    {
-      "id": 10734,
-      "user": "ReagentSafetyInspector",
-      "main": "Gremory",
-      "body": "why is everyone in this fucking image getting fired",
-      "score": 61,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152167755
-    },
-    {
-      "id": 10735,
-      "user": "APBudgetOffice",
-      "main": "Kallen",
-      "body": "he's doing the bibliography too isn't he",
-      "score": 28,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152167855
-    },
-    {
-      "id": 10736,
-      "user": "NightshadeLoreNerd",
-      "main": "Delia",
-      "body": "Delia would write a devastating review of Serre's work and then invite her to tea. I'd read that.",
-      "score": 46,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796152167955
-    }
-  ],
-  "votes": 304,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional fan satire and discussion",
-  "createdAt": 1796152167355,
-  "publishedAt": 1796152167355
-},
-{
-  "tab": "Late night Artea 1",
-  "sub": "NexusAgenda",
-  "author": "AtenaApologist",
-  "title": "she has ONE introduction and immediately cooks his ass",
-  "body": "Atena's voice line introducing herself after Aiax talks about his shoulders. Investigators of the Dictum, everybody.",
-  "flair": "Glaze",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "SOL-ARBITRIUM'S FINEST",
-    "items": [
-      {
-        "art": "Aiax",
-        "caption": "MY SHOULDERS"
-      },
-      {
-        "art": "Atena",
-        "caption": "THE ACTUAL INVESTIGATION"
-      }
-    ],
-    "footer": "Fanon summary of their approved introduction."
-  },
-  "comments": [
-    {
-      "id": 10739,
-      "user": "AiaxGymMembership",
-      "main": "Aiax & Atena",
-      "body": "if the shoulders are so irrelevant why does she keep bringing them up",
-      "score": 87,
-      "replies": [
-        {
-          "id": 10737,
-          "user": "AtenaEnthusiast",
-          "main": "Aiax & Atena",
-          "body": "because he keeps fucking introducing them",
-          "score": 126,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181024400
-        },
-        {
-          "id": 10738,
-          "user": "AperturaEnjoyer",
-          "main": "Aiax & Atena",
-          "body": "case closed",
-          "score": 39,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181024600
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181024200
-    },
-    {
-      "id": 10740,
-      "user": "CrackedShieldEnjoyer",
-      "main": "Aiax & Atena",
-      "body": "I like the fact that the shield interception works even when she's the active stance. He actually feels like a partner.",
-      "score": 41,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181024800
-    },
-    {
-      "id": 10741,
-      "user": "BumwatchArtea",
-      "main": "Neutral",
-      "body": "",
-      "score": 61,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "",
-        "items": [
-          {
-            "art": "Aiax",
-            "caption": "YOUR HONOR CHECK HIS DELTS"
-          }
-        ],
-        "footer": "",
-        "template": "court"
-      },
-      "createdAt": 1796181025000
-    }
-  ],
-  "votes": 220,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181024000,
-  "publishedAt": 1796181024000
-},
-{
-  "tab": "Late night Artea 2",
-  "sub": "NexusLore",
-  "author": "PinkFlameNurse",
-  "title": "i need people to stop treating vindell's exile as an aesthetic",
-  "body": "Read his line about the courtyard and Inés. The thing that bothers him is that the other person could barely look at him. It's such an understated detail for a game where everyone is surrounded by cosmic catastrophes. I want the story to stay with that discomfort instead of resolving it in one dramatic speech.",
-  "flair": "Lore",
-  "comments": [
-    {
-      "id": 10742,
-      "user": "RefusalToCope",
-      "main": "Vindell",
-      "body": "He sounds like someone still trying to understand whether he was worth defending. The delivery makes it hurt.",
-      "score": 76,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181029200
-    },
-    {
-      "id": 10745,
-      "user": "AshveilHeart",
-      "main": "Vega",
-      "body": "I want the Pandemonium story to let characters be angry at the institutions they served. Loyalty gets complicated fast.",
-      "score": 49,
-      "replies": [
-        {
-          "id": 10743,
-          "user": "CrownOfAshes",
-          "main": "Vega",
-          "body": "agreed but if we get another thread about how my main is personally responsible for every bad decision in the caldera im going to scream",
-          "score": -8,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181029600
-        },
-        {
-          "id": 10744,
-          "user": "PinkFlameNurse",
-          "main": "Vindell",
-          "body": "nobody named him here man",
-          "score": 104,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181029800
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181029400
-    },
-    {
-      "id": 10746,
-      "user": "WhitefireApologist",
-      "main": "Vega",
-      "body": "damn. i came here to make furniture jokes",
-      "score": 63,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181030000
-    }
-  ],
-  "votes": 137,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181029000,
-  "publishedAt": 1796181029000
-},
-{
-  "tab": "Late night Artea 3",
-  "sub": "NexusAgenda",
-  "author": "BalthazarsUnion",
-  "title": "pandemonium labor department please investigate this household",
-  "body": "Lua Skill 1 orders Briar to respond to an ally's Skill or Ultimate. Skill 2 orders Balthazar to answer attacks. And her voice line demands a decent pastry. The union has questions.",
-  "flair": "Shitpost",
-  "memeRecipe": {
-    "kind": "roster",
-    "title": "TODAY'S PALACE SHIFT",
-    "items": [
-      {
-        "art": "Lua",
-        "caption": "EXECUTIVE PASTRY ACQUISITION"
-      },
-      {
-        "art": "Lua",
-        "caption": "DELEGATE ALL VIOLENCE"
-      },
-      {
-        "art": "Lua",
-        "caption": "COMPLAIN ABOUT SUPERVISION"
-      },
-      {
-        "art": "Lua",
-        "caption": "ANOTHER CANNON"
-      }
-    ],
-    "footer": "Imaginary employee schedule, not a gameplay rotation."
-  },
-  "comments": [
-    {
-      "id": 10747,
-      "user": "LuasLegalGuardian",
-      "main": "Lua",
-      "body": "she is royalty what did you think she was going to do, payroll?",
-      "score": 64,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181034200
-    },
-    {
-      "id": 10749,
-      "user": "LittleMissCannon",
-      "main": "Lua",
-      "body": "the pastry is a human right",
-      "score": 32,
-      "replies": [
-        {
-          "id": 10748,
-          "user": "TheRealCarryIsRent",
-          "main": "Malcoda",
-          "body": "finally a sensible business proposal",
-          "score": 28,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181034600
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181034400
-    },
-    {
-      "id": 10750,
-      "user": "FourStarLobby",
-      "main": "Lua",
-      "body": "i'm going to name my next team unpaid overtime",
-      "score": 79,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181034800
-    },
-    {
-      "id": 10751,
-      "user": "BalthazarsUnion",
-      "main": "Lua",
-      "body": "",
-      "score": 58,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "",
-        "items": [
-          {
-            "art": "Lua",
-            "caption": "PAY YOUR FUCKING STAFF"
-          }
-        ],
-        "footer": "",
-        "template": "button"
-      },
-      "createdAt": 1796181035000
-    }
-  ],
-  "votes": 311,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181034000,
-  "publishedAt": 1796181034000
-},
-{
-  "tab": "Late night Artea 4",
-  "sub": "NexusAgenda",
-  "author": "FrenzyFingerPain",
-  "title": "moyin mains explaining the basic attack button to a normal person",
-  "body": "Six hits. Execution options after hit three. Different Debt costs. A woman can smile politely and hand you an entire tax code.",
-  "flair": "Slander",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "THE BASIC ATTACK EXPERIENCE",
-    "items": [
-      {
-        "art": "Renault",
-        "caption": "BUILD LEAVES / CASH OUT"
-      },
-      {
-        "art": "Xie Moyin",
-        "caption": "PLEASE REFER TO APPENDIX C"
-      }
-    ],
-    "footer": "A joke about inputs, not a damage ranking."
-  },
-  "comments": [
-    {
-      "id": 10754,
-      "user": "DebtNation",
-      "main": "Xie Moyin",
-      "body": "skill issue",
-      "score": 91,
-      "replies": [
-        {
-          "id": 10752,
-          "user": "FrenzyFingerPain",
-          "main": "Xie Moyin",
-          "body": "i MAIN HER you dickhead",
-          "score": 146,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181039400
-        },
-        {
-          "id": 10753,
-          "user": "DebtTimingLab",
-          "main": "Xie Moyin",
-          "body": "the execution timing is what makes it fun though",
-          "score": 23,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181039600
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181039200
-    },
-    {
-      "id": 10756,
-      "user": "CasinoMain",
-      "main": "Renault",
-      "body": "why are we in every damn post",
-      "score": 42,
-      "replies": [
-        {
-          "id": 10755,
-          "user": "CollarLinkWitness",
-          "main": "Grix",
-          "body": "rent free",
-          "score": 29,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "memeRecipe": {
-            "kind": "template",
-            "title": "",
-            "items": [
-              {
-                "art": "Renault",
-                "caption": "FOUR LEAVES ZERO PEACE"
-              }
-            ],
-            "footer": "",
-            "template": "clown"
-          },
-          "createdAt": 1796181040000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181039800
-    },
-    {
-      "id": 10757,
-      "user": "ActuallyReadsKits",
-      "main": "Neutral",
-      "body": "For anyone genuinely confused: the execution buttons end the sequence. You can choose the option for the situation instead of always doing the full chain.",
-      "score": 54,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181040200
-    }
-  ],
-  "votes": 286,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181039000,
-  "publishedAt": 1796181039000
-},
-{
-  "tab": "Late night Artea 5",
-  "sub": "NexusLore",
-  "author": "GoldLeafScholar",
-  "title": "malcoda would be a terrifying person to owe an apology to",
-  "body": "His biography makes a distinction between enjoying hospitality and needing admiration. It says public humiliation threatens his authority. A generous character who can become possessive is a much more interesting merchant prince than a flawless rich benefactor.",
-  "flair": "Discussion",
-  "comments": [
-    {
-      "id": 10758,
-      "user": "GoldenSpoonEnjoyer",
-      "main": "Malcoda",
-      "body": "I love that he's both actually generous and extremely conscious of the social leverage it gives him.",
-      "score": 44,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181044200
-    },
-    {
-      "id": 10760,
-      "user": "MalcodaMarketIndex",
-      "main": "Malcoda",
-      "body": "my goat has excellent customer retention",
-      "score": -3,
-      "replies": [
-        {
-          "id": 10759,
-          "user": "ShipTaxCollector",
-          "main": "Malcoda",
-          "body": "that's a genuinely deranged way to describe a relationship",
-          "score": 96,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181044600
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181044400
-    },
-    {
-      "id": 10761,
-      "user": "TheRealCarryIsRent",
-      "main": "Malcoda",
-      "body": "",
-      "score": 53,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "",
-        "items": [
-          {
-            "art": "Malcoda",
-            "caption": "APOLOGY INVOICE: OVERDUE"
-          }
-        ],
-        "footer": "",
-        "template": "wanted"
-      },
-      "createdAt": 1796181044800
-    },
-    {
-      "id": 10762,
-      "user": "NoueConfessional",
-      "main": "Noue",
-      "body": "Would be interesting if he helped someone who had no way to reciprocate, and we saw how that went over time.",
-      "score": 32,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181045000
-    }
-  ],
-  "votes": 125,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181044000,
-  "publishedAt": 1796181044000
-},
-{
-  "tab": "Late night Artea 6",
-  "sub": "NexusAgenda",
-  "author": "GrixDefenseLeague",
-  "title": "the ARM BRACE is the funniest part of that grix voice line",
-  "body": "He goes off about Gremory and the examination table, then admits the new arm brace isn't bad. Man cannot compliment a piece of equipment without filing a restraining order first.",
-  "flair": "Discussion",
-  "memeRecipe": {
-    "kind": "reaction",
-    "title": "GRIX'S PRODUCT REVIEW",
-    "items": [
-      {
-        "art": "Grix",
-        "caption": "ABSOLUTELY FUCKING NOT"
-      },
-      {
-        "art": "Grix",
-        "caption": "the brace is decent though"
-      }
-    ],
-    "footer": "Paraphrased from the approved voice line."
-  },
-  "comments": [
-    {
-      "id": 10765,
-      "user": "GremoryLabEthics",
-      "main": "Gremory",
-      "body": "a satisfied customer!",
-      "score": -22,
-      "replies": [
-        {
-          "id": 10763,
-          "user": "ReagentSafetyInspector",
-          "main": "Gremory",
-          "body": "please stop speaking on behalf of us",
-          "score": 134,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181049400
-        },
-        {
-          "id": 10764,
-          "user": "CollarLinkWitness",
-          "main": "Grix",
-          "body": "i know you're doing this on purpose and it's still pissing me off",
-          "score": 88,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181049600
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181049200
-    },
-    {
-      "id": 10766,
-      "user": "BleedAndBelieve",
-      "main": "Grix",
-      "body": "The actual line is surprisingly vulnerable. He can appreciate something she made without trusting her again.",
-      "score": 70,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181049800
-    },
-    {
-      "id": 10767,
-      "user": "RiggedSinceDayOne",
-      "main": "Gremory",
-      "body": "",
-      "score": 17,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "",
-        "items": [
-          {
-            "art": "Gremory",
-            "caption": "ONE POSITIVE PRODUCT REVIEW"
-          }
-        ],
-        "footer": "",
-        "template": "court"
-      },
-      "createdAt": 1796181050000
-    }
-  ],
-  "votes": 351,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181049000,
-  "publishedAt": 1796181049000
-},
-{
-  "tab": "Late night Artea 7",
-  "sub": "NexusAgenda",
-  "author": "WestermarkLocal",
-  "title": "banami's companions should have an emergency contract clause",
-  "body": "Her own Data Bank says she makes generous promises before asking other people. Kallen packs twelve unused bandages and still somehow has to deal with this.",
-  "flair": "Catching strays",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "FREE LEAGUE TRIP PLANNING",
-    "items": [
-      {
-        "art": "Banami",
-        "caption": "WE CAN ABSOLUTELY HELP!"
-      },
-      {
-        "art": "Kallen",
-        "caption": "WHO THE HELL IS WE"
-      }
-    ],
-    "footer": "Fanon based on approved character descriptions."
-  },
-  "comments": [
-    {
-      "id": 10768,
-      "user": "BanamiTaxiService",
-      "main": "Banami",
-      "body": "she would offer to help YOU too you miserable bastards",
-      "score": 68,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181054200
-    },
-    {
-      "id": 10769,
-      "user": "Kallen2ndOpinion",
-      "main": "Kallen",
-      "body": "The medicine voice line made me smile. He clearly worries about her being far away.",
-      "score": 48,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181054400
-    },
-    {
-      "id": 10771,
-      "user": "APBudgetOffice",
-      "main": "Kallen",
-      "body": "the doctor's resource management extends to the family finances",
-      "score": 71,
-      "replies": [
-        {
-          "id": 10770,
-          "user": "TwentyPercentAndADream",
-          "main": "Banami",
-          "body": "paid departure irl",
-          "score": 112,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181054800
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181054600
-    },
-    {
-      "id": 10772,
-      "user": "WestermarkLocal",
-      "main": "Banami",
-      "body": "",
-      "score": 41,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "",
-        "items": [
-          {
-            "art": "Banami",
-            "caption": "UNAUTHORIZED VOLUNTEERING"
-          }
-        ],
-        "footer": "",
-        "template": "wanted"
-      },
-      "createdAt": 1796181055000
-    }
-  ],
-  "votes": 198,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181054000,
-  "publishedAt": 1796181054000
-},
-{
-  "tab": "Late night Artea 8",
-  "sub": "NexusLore",
-  "author": "ArchiveCartographer",
-  "title": "the freezing the door shut line is actually kind of sad",
-  "body": "Serre says she owes Delia her life more than once, but wants to be allowed to risk it occasionally. I keep thinking about what protection means to the two of them. For Delia an expedition can mean losing another person; for Serre it might mean giving up the entire reason she survived. That's my reading, anyway.",
-  "flair": "Lore",
-  "comments": [
-    {
-      "id": 10773,
-      "user": "NightshadeLoreNerd",
-      "main": "Delia",
-      "body": "This is the conflict I want explored. They have good reasons for their different priorities and it can still become controlling.",
-      "score": 83,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181059200
-    },
-    {
-      "id": 10774,
-      "user": "NotAnActualTC",
-      "main": "Serre",
-      "body": "serre fans need to accept that she can be a disaster to collaborate with. love her regardless",
-      "score": 52,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181059400
-    },
-    {
-      "id": 10777,
-      "user": "ColdShoulderElf",
-      "main": "Delia",
-      "body": "LOCK THAT DOOR QUEEN",
-      "score": -13,
-      "replies": [
-        {
-          "id": 10775,
-          "user": "FoggyGlasses",
-          "main": "Serre",
-          "body": "you are literally the reason she needs a window",
-          "score": 99,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181059800
-        },
-        {
-          "id": 10776,
-          "user": "CanopyCFO",
-          "main": "Delia",
-          "body": "windows are now subject to regional permit review",
-          "score": 76,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181060000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181059600
-    },
-    {
-      "id": 10778,
-      "user": "SerreWardrobe",
-      "main": "Serre",
-      "body": "I would love fanart of the two quietly working in the archive, before the next argument.",
-      "score": 34,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181060200
-    }
-  ],
-  "votes": 186,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181059000,
-  "publishedAt": 1796181059000
-},
-{
-  "tab": "Late night Artea 9",
-  "sub": "NexusAgenda",
-  "author": "NkwaMortgage",
-  "title": "genesis investors discovering the god has an energy budget",
-  "body": "Nsoromma's overview explicitly describes his Genesis abilities as limited by energy and control. I swear half of the powerscaling threads think he can just click 'delete universe'.",
-  "flair": "Agenda",
-  "memeRecipe": {
-    "kind": "comparison",
-    "title": "GENESIS POWERSCALING",
-    "items": [
-      {
-        "art": "Nsoromma",
-        "caption": "ACTUAL BIO: ENERGY AND CONTROL LIMITS"
-      },
-      {
-        "art": "Nsoromma adult",
-        "caption": "FANDOM: INFINITE EVERYTHING"
-      }
-    ],
-    "footer": "Fictional fan exaggeration; no canon power ranking."
-  },
-  "comments": [
-    {
-      "id": 10779,
-      "user": "GenesisInvestmentTrust",
-      "main": "Nsoromma",
-      "body": "let me glaze in peace goddamn",
-      "score": 83,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181064200
-    },
-    {
-      "id": 10780,
-      "user": "EbanRecipient",
-      "main": "Nsoromma",
-      "body": "he literally talks about learning to decide where he goes. His agency is way more interesting than some universal power ranking.",
-      "score": 54,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181064400
-    },
-    {
-      "id": 10781,
-      "user": "SankofaStockholder",
-      "main": "Nsoromma",
-      "body": "when he finally hits sankofa i forgive every bad turn leading up to it",
-      "score": 41,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181064600
-    },
-    {
-      "id": 10783,
-      "user": "HalfOpenInterval",
-      "main": "Neutral",
-      "body": "The funny thing is his basic guarantees more Nkwa when solo. That's an actual mechanic worth talking about.",
-      "score": 23,
-      "replies": [
-        {
-          "id": 10782,
-          "user": "NkwaMortgage",
-          "main": "Nsoromma",
-          "body": "the investment has disclosed its risks and i accept them",
-          "score": 35,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181065000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181064800
-    }
-  ],
-  "votes": 239,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181064000,
-  "publishedAt": 1796181064000
-},
-{
-  "tab": "Late night Artea 10",
-  "sub": "NexusTheorycrafting",
-  "author": "BleedAndBelieve",
-  "title": "grix's skill 2 can apply bleed without breaking the enemy btw",
-  "body": "For people picking up Grix: hit one applies Physical Break Bleed without actually causing a Break. When the target is already Bleeding, the final hit triggers an immediate tick and keeps the duration. This is why setting up the target matters for his other attacks.",
-  "flair": "Gameplay",
-  "comments": [
-    {
-      "id": 10784,
-      "user": "CollarLinkWitness",
-      "main": "Grix",
-      "body": "also the other bleeding enemies get echoed by skill 1 if the primary is bleeding at cast start. that's the satisfying part",
-      "score": 45,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181069200
-    },
-    {
-      "id": 10785,
-      "user": "WeekendBetaTester",
-      "main": "Neutral",
-      "body": "oh THAT'S why my second target wasn't getting hit. i was attacking the wrong one first",
-      "score": 22,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181069400
-    },
-    {
-      "id": 10787,
-      "user": "QuarryTax",
-      "main": "Renault",
-      "body": "i know we fight a lot but thanks for this actually",
-      "score": 13,
-      "replies": [
-        {
-          "id": 10786,
-          "user": "BleedAndBelieve",
-          "main": "Grix",
-          "body": "np",
-          "score": 15,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181069800
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181069600
-    },
-    {
-      "id": 10788,
-      "user": "CasinoMain",
-      "main": "Renault",
-      "body": "this is the first useful post ive seen all evening",
-      "score": 38,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181070000
-    }
-  ],
-  "votes": 72,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181069000,
-  "publishedAt": 1796181069000
-},
-{
-  "tab": "Late night Artea 11",
-  "sub": "NexusFanart",
-  "author": "HanaeWardrobe",
-  "title": "outfits i'd draw if the fandom would stop making spreadsheets for five seconds",
-  "body": "Free League rainy-day outfits. Delia in an enormous winter coat. Planos with an equally enormous scarf. Asteria with a little embroidered carrying bag. I'm looking for character fashion prompts rather than kit buffs.",
-  "flair": "Art discussion",
-  "memeRecipe": {
-    "kind": "roster",
-    "title": "FANART OUTFIT CONCEPT BOARD",
-    "items": [
-      {
-        "art": "Banami",
-        "caption": "RAINY-DAY SCOUT"
-      },
-      {
-        "art": "Delia",
-        "caption": "WINTER LAYERS"
-      },
-      {
-        "art": "Planos",
-        "caption": "OVERSIZED SCARF"
-      },
-      {
-        "art": "Asteria",
-        "caption": "EMBROIDERED BAG"
-      }
-    ],
-    "footer": "Existing art used as reference; outfit concepts only."
-  },
-  "comments": [
-    {
-      "id": 10789,
-      "user": "SerreWardrobe",
-      "main": "Serre",
-      "body": "serre with ink stains all over her sleeves and a satchel full of papers please",
-      "score": 37,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181074200
-    },
-    {
-      "id": 10790,
-      "user": "AsteriaCalendarClub",
-      "main": "Asteria",
-      "body": "THE LITTLE BAG. please",
-      "score": 51,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181074400
-    },
-    {
-      "id": 10791,
-      "user": "NoEyesStillHits",
-      "main": "Planos",
-      "body": "my glorious scarf king",
-      "score": 23,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181074600
-    },
-    {
-      "id": 10792,
-      "user": "RiggedSinceDayOne",
-      "main": "Gremory",
-      "body": "gremory in civilian clothes with an obnoxious pair of sunglasses",
-      "score": 15,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181074800
-    },
-    {
-      "id": 10793,
-      "user": "HanaeWardrobe",
-      "main": "Hanae",
-      "body": "these are all going on the list",
-      "score": 28,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181075000
-    }
-  ],
-  "votes": 102,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181074000,
-  "publishedAt": 1796181074000
-},
-{
-  "tab": "Late night Artea 12",
-  "sub": "NexusAgenda",
-  "author": "BumwatchArtea",
-  "title": "breaking news: fourth renault dissertation has been cancelled",
-  "body": "the forum's recent guides are forming a coalition. if i see one more leaf economy debate before i see another normal human conversation i'm putting my phone in a drawer.",
-  "flair": "Fraudwatch",
-  "memeRecipe": {
-    "kind": "template",
-    "title": "PHD IN LEAF STUDIES",
-    "items": [
-      {
-        "art": "Renault",
-        "caption": "THE FOUR-LEAF UNIVERSITY OF ARTEA"
-      }
-    ],
-    "footer": "",
-    "template": "clown"
-  },
-  "comments": [
-    {
-      "id": 10796,
-      "user": "CasinoMain",
-      "main": "Renault",
-      "body": "you guys are obsessed with us",
-      "score": -16,
-      "replies": [
-        {
-          "id": 10794,
-          "user": "NormalAttackVictim",
-          "main": "Renault",
-          "body": "i am literally a renault main and im begging for another topic",
-          "score": 93,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181079400
-        },
-        {
-          "id": 10795,
-          "user": "NoEyesStillHits",
-          "main": "Planos",
-          "body": "finally a blind peer reviewer can contribute",
-          "score": 52,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181079600
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181079200
-    },
-    {
-      "id": 10798,
-      "user": "FourKarmaAndNoBitches",
-      "main": "Ipheion",
-      "body": "BEAD MATH THREAD TOMORROW",
-      "score": 87,
-      "replies": [
-        {
-          "id": 10797,
-          "user": "BumwatchArtea",
-          "main": "Neutral",
-          "body": "blocked",
-          "score": 134,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181080000
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181079800
-    },
-    {
-      "id": 10799,
-      "user": "WeekendBetaTester",
-      "main": "Neutral",
-      "body": "i just want to go exploring man",
-      "score": 45,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181080200
-    },
-    {
-      "id": 10800,
-      "user": "HalfOpenInterval",
-      "main": "Neutral",
-      "body": "",
-      "score": 62,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "",
-        "items": [
-          {
-            "art": "Renault",
-            "caption": "HERE LIES THE FIFTH PROVISIONAL GUIDE"
-          }
-        ],
-        "footer": "",
-        "template": "gravestone"
-      },
-      "createdAt": 1796181080400
-    }
-  ],
-  "votes": 422,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181079000,
-  "publishedAt": 1796181079000
-},
-{
-  "tab": "Artea after hours 1",
-  "sub": "NexusLore",
-  "author": "ArchiveCartographer",
-  "title": "Noue has read Serre's research. She apparently hasn't met him. Please give me this quest.",
-  "body": "Data Bank: Noue, About Serre: Unfamiliar. He expects his collar to be the first thing she notices, and thinks she has good reason. I want a joint investigation in which neither trusts the other's institution. My pitch (NOT announced content): an incomplete map of the Eclipse ruins contradicts an old Dictum record. Serre needs access to the record; Noue has to decide whether to challenge the official account. Let them actually disagree about what counts as evidence.",
-  "flair": "Quest concept",
-  "comments": [
-    {
-      "id": 10803,
-      "user": "NoueConfessional",
-      "main": "Noue",
-      "body": "He acknowledges the problem before even meeting her. That is a nice detail. I don't want the eventual quest to reward him with instant forgiveness for being polite.",
-      "score": 62,
-      "replies": [
-        {
-          "id": 10801,
-          "user": "FoggyGlasses",
-          "main": "Serre",
-          "body": "she would spend the first ten minutes making sure the archive hadn't been conveniently edited",
-          "score": 47,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181587200
-        },
-        {
-          "id": 10802,
-          "user": "MrSanctuary",
-          "main": "Noue",
-          "body": "good. make him work for the trust",
-          "score": 34,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181587300
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181587100
-    },
-    {
-      "id": 10804,
-      "user": "NightshadeLoreNerd",
-      "main": "Delia",
-      "body": "Delia should be allowed to object to that expedition for reasons beyond being protective of Serre. Those records could affect other survivors.",
-      "score": 45,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181587400
-    },
-    {
-      "id": 10805,
-      "user": "EclipseTaxpayer",
-      "main": "Serre",
-      "body": "if they make me fetch three pieces of paper and fight a slime i'm going to lose my fucking mind",
-      "score": 104,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181587500
-    },
-    {
-      "id": 10806,
-      "user": "DataBankIntern",
-      "main": "Neutral",
-      "body": "Important distinction: the line establishes that he has read some of her work. It doesn't establish that he's already investigated Eclipse or knows what happened there.",
-      "score": 29,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181587600
-    },
-    {
-      "id": 10807,
-      "user": "ZoneApologist",
-      "main": "Serre",
-      "body": "",
-      "score": 38,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "CARTOGRAPHER VS THE ARCHIVE",
-        "items": [
-          {
-            "art": "Serre",
-            "caption": "SOURCE?"
-          }
-        ],
-        "footer": "",
-        "template": "court"
-      },
-      "createdAt": 1796181587700
-    }
-  ],
-  "votes": 204,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181587000,
-  "publishedAt": 1796181587000
-},
-{
-  "tab": "Artea after hours 2",
-  "sub": "NexusLore",
-  "author": "NoEyesStillHits",
-  "title": "why does no one talk about Planos calling her Sweet Moyin",
-  "body": "His About Xie Moyin: Affectionate Suspicion line is incredible. He thinks her apparent devotion might involve taking something apart, and still enjoys her company. I want the two of them in a quest where the player slowly realizes both of them know more about a missing manuscript than they're saying. This is a theory/pitch, not a leak.",
-  "flair": "Lore",
-  "comments": [
-    {
-      "id": 10808,
-      "user": "DebtNation",
-      "main": "Xie Moyin",
-      "body": "everyone hears the affectionate part. i'm fascinated by the fact that he recognizes the act and keeps her company anyway",
-      "score": 76,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181590100
-    },
-    {
-      "id": 10811,
-      "user": "BladeWithoutSight",
-      "main": "Planos",
-      "body": "the guy who hates conditional freedom voluntarily befriends someone who talks about hunters gaining their prey's confidence. that contrast is so good",
-      "score": 57,
-      "replies": [
-        {
-          "id": 10809,
-          "user": "DebtCollector_200",
-          "main": "Xie Moyin",
-          "body": "you are cooking",
-          "score": 35,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181590300
-        },
-        {
-          "id": 10810,
-          "user": "ShipTaxCollector",
-          "main": "Malcoda",
-          "body": "i'm choosing to be insufferable about them until the next story drops",
-          "score": 88,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181590400
-        }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181590200
-    },
-    {
-      "id": 10812,
-      "user": "FrenzyFingerPain",
-      "main": "Xie Moyin",
-      "body": "there is no reciprocal line for him in her current visible set. i'm starving here",
-      "score": 44,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181590500
-    },
-    {
-      "id": 10813,
-      "user": "BumwatchArtea",
-      "main": "Neutral",
-      "body": "the blind man sees through her better than the fandom",
-      "score": 127,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181590600
-    },
-    {
-      "id": 10814,
-      "user": "NoEyesStillHits",
-      "main": "Planos",
-      "body": "",
-      "score": 52,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "memeRecipe": {
-        "kind": "comparison",
-        "title": "ROAD TRIP PARTNERS",
-        "items": [
-          {
-            "art": "Planos",
-            "caption": "ENJOYING THE COMPANY"
+            "id": 10683,
+            "user": "Timeline.exe",
+            "main": "Asteria",
+            "body": "what the fuck are you talking about",
+            "score": 104,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796150044000
           },
           {
-            "art": "Xie Moyin",
-            "caption": "DEFINITELY A NORMAL BOOK"
+            "id": 10684,
+            "user": "ArchiveCartographer",
+            "main": "Serre",
+            "body": "she literally doesn't know what the equation means. leave her alone",
+            "score": 34,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796150045000
           }
         ],
-        "footer": "Fanon, not a canon scene."
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150046000
       },
-      "createdAt": 1796181590700
-    }
-  ],
-  "votes": 248,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181590000,
-  "publishedAt": 1796181590000
-},
-{
-  "tab": "Artea after hours 3",
-  "sub": "NexusLore",
-  "author": "AstarteFrontline",
-  "title": "Astarte's line about Lua is a whole political subplot waiting to happen",
-  "body": "About Princess Lua: she refuses to let a child's ambitions determine Qinglin's safety, while acknowledging Lua can negotiate. Imagine an optional diplomatic story where a requested passage through Qinglin forces Lua to offer genuine concessions instead of relying on status. No crowned-child destiny speech, please. I want to see the actual bargain.",
-  "flair": "Quest concept",
-  "comments": [
-    {
-      "id": 10815,
-      "user": "LuasLegalGuardian",
-      "main": "Lua",
-      "body": "Lua keeping a record of her siblings' contradictory claims to the throne tells me she would at least come prepared.",
-      "score": 45,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181593100
-    },
-    {
-      "id": 10818,
-      "user": "TrespassOnMyLawn",
-      "main": "Astarte",
-      "body": "Astarte likes treaties because they're cheaper than battles. She also makes a point of ensuring the other side knows how fucked they'd be for breaking one. This pairing is PERFECT.",
-      "score": 65,
-      "replies": [
+      {
+        "id": 10686,
+        "user": "FourKarmaAndNoBitches",
+        "main": "Ipheion",
+        "body": "idk man that's my daughter",
+        "score": 28,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150047000
+      },
+      {
+        "id": 10687,
+        "user": "AsteriaCalendarClub",
+        "main": "Asteria",
+        "body": "i love her so much",
+        "score": 57,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150048000
+      }
+    ],
+    "votes": 329,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire · based on player-facing knowledge",
+    "createdAt": 1796150043000,
+    "publishedAt": 1796150043000
+  },
+  {
+    "tab": "Knowledge agenda 5",
+    "sub": "NexusAgenda",
+    "author": "GremoryLabEthics",
+    "title": "the Data Bank is clearly written by Grix mains",
+    "body": "They put violations of autonomy in the overview right next to being brilliant and fashionable. The prosecution is obsessed with her.",
+    "flair": "Slander",
+    "memeRecipe": {
+      "kind": "template",
+      "title": "GREMORY DEFENSE STRATEGY",
+      "items": [
         {
-          "id": 10816,
-          "user": "LittleMissCannon",
-          "main": "Lua",
-          "body": "the princess offers one pastry and two cannons",
-          "score": 52,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181593300
-        },
-        {
-          "id": 10817,
-          "user": "RetaliationLobby",
-          "main": "Astarte",
-          "body": "the general declines your offer",
-          "score": 71,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181593400
+          "art": "Gremory",
+          "caption": "YOUR HONOR SHE HAD A CUTE OUTFIT"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181593200
+      "footer": "",
+      "template": "court"
     },
-    {
-      "id": 10819,
-      "user": "GoldLeafScholar",
-      "main": "Malcoda",
-      "body": "I'd want an actual local Qinglin interest represented in negotiations. Astarte's obligations should matter even when the royal family is entertaining.",
-      "score": 36,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181593500
-    },
-    {
-      "id": 10820,
-      "user": "BalthazarsUnion",
-      "main": "Lua",
-      "body": "let the employees read the damn contract before she signs it",
-      "score": 84,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181593600
-    }
-  ],
-  "votes": 163,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181593000,
-  "publishedAt": 1796181593000
-},
-{
-  "tab": "Artea after hours 4",
-  "sub": "NexusLore",
-  "author": "WestermarkLocal",
-  "title": "the unpaid wardrobe incident deserves a commission",
-  "body": "Renault's About Banami: An Expensive Conscience says they were already carrying a wardrobe before she admitted there was no payment. Banami's Being Helpful line actually admits Renault complained about this. Fan quest pitch: start with a paid delivery and have the scout volunteer the pair for a detour to help a stranded family. The dilemma should be about how they honor their commitments and who bears the cost, not whether Renault is secretly evil.",
-  "flair": "Quest concept",
-  "comments": [
-    {
-      "id": 10823,
-      "user": "CloverLeafCasino",
-      "main": "Renault",
-      "body": "my man's opening line literally says travel expenses are separate. she knew what she was getting into",
-      "score": 56,
-      "replies": [
-        {
-          "id": 10821,
-          "user": "BanamiTaxiService",
-          "main": "Banami",
-          "body": "he also admits sometimes people are right to call him selfish. you guys selectively read everything",
-          "score": 44,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181596200
-        },
-        {
-          "id": 10822,
-          "user": "QuarryTax",
-          "main": "Renault",
-          "body": "yes and she is learning to ask first. both of them can grow",
-          "score": 39,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181596300
+    "comments": [
+      {
+        "id": 10688,
+        "user": "GrixDefenseLeague",
+        "main": "Grix",
+        "body": "",
+        "score": 87,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150045000,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Gremory",
+              "caption": "THE DATA BANK LITERALLY NAMED THE VICTIM"
+            }
+          ],
+          "footer": "",
+          "template": "wanted"
         }
-      ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181596100
-    },
-    {
-      "id": 10824,
-      "user": "Kallen2ndOpinion",
-      "main": "Kallen",
-      "body": "A simple ordinary commission would give them breathing room between world-ending plots.",
-      "score": 31,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181596400
-    },
-    {
-      "id": 10825,
-      "user": "TwentyPercentAndADream",
-      "main": "Banami",
-      "body": "put the wardrobe in the actual map. let me inspect it. i need closure",
-      "score": 92,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181596500
-    },
-    {
-      "id": 10826,
-      "user": "CasinoMain",
-      "main": "Renault",
-      "body": "",
-      "score": 52,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "memeRecipe": {
-        "kind": "template",
-        "title": "",
-        "items": [
+      },
+      {
+        "id": 10690,
+        "user": "ReagentSafetyInspector",
+        "main": "Gremory",
+        "body": "as a gremory main i am begging you to shut the fuck up",
+        "score": 111,
+        "replies": [
           {
-            "art": "Banami",
-            "caption": "UNPAID MOVING SERVICES"
+            "id": 10689,
+            "user": "RiggedSinceDayOne",
+            "main": "Gremory",
+            "body": "this is why i play with the lore tab closed",
+            "score": 14,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796150046000
           }
         ],
-        "footer": "",
-        "template": "wanted"
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150047000
       },
-      "createdAt": 1796181596600
-    }
-  ],
-  "votes": 178,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181596000,
-  "publishedAt": 1796181596000
-},
-{
-  "tab": "Artea after hours 5",
-  "sub": "NexusLore",
-  "author": "FuinWitness",
-  "title": "Canghe is a person to Ipheion, apparently, and I adore that",
-  "body": "The Crane voice line asks you to complain directly to Canghe if he steals food from your plate. Pair that with Inherited Wisdom, where Ipheion says he has to take responsibility for what he still believes. I'd enjoy a Kunlun side story about a teaching he has to reconsider outside the mountain. No secret god reveal required. Let Canghe be an independent companion rather than a convenient plot device.",
-  "flair": "Lore",
-  "comments": [
-    {
-      "id": 10827,
-      "user": "DoTDoesNotCrit",
-      "main": "Ipheion",
-      "body": "the ad greeting line is genuinely funny too. He isn't stupid. He just sees no reason to stop being courteous.",
-      "score": 79,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181599100
-    },
-    {
-      "id": 10829,
-      "user": "FourKarmaAndNoBitches",
-      "main": "Ipheion",
-      "body": "CANGHE HAS LEGAL PERSONHOOD IN MY HEART",
-      "score": 98,
-      "replies": [
+      {
+        "id": 10691,
+        "user": "CollarLinkWitness",
+        "main": "Grix",
+        "body": "calling the literal character bio a hit piece is generational cope",
+        "score": 53,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796150048000
+      }
+    ],
+    "votes": 387,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire · based on player-facing knowledge",
+    "createdAt": 1796150044000,
+    "publishedAt": 1796150044000
+  },
+  {
+    "tab": "Knowledge agenda II 1",
+    "sub": "NexusAgenda",
+    "author": "SixOfSixAgain",
+    "title": "telling hanae a secret is basically posting on this subreddit",
+    "body": "her databank says she encourages confidences and is bad at keeping them. my priestess is a fucking push notification.",
+    "flair": "Slander",
+    "memeRecipe": {
+      "kind": "reaction",
+      "title": "THE JIAOREN CONFESSIONAL",
+      "items": [
         {
-          "id": 10828,
-          "user": "BumwatchArtea",
-          "main": "Neutral",
-          "body": "your crane owes me a fucking sandwich",
-          "score": 73,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181599300
+          "art": "Hanae",
+          "caption": "you can tell me anything"
+        },
+        {
+          "art": "Malcoda",
+          "caption": "why do i already know about this"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181599200
+      "footer": "Fanon conversation; the biography is real."
     },
-    {
-      "id": 10830,
-      "user": "MrSanctuary",
-      "main": "Noue",
-      "body": "A conversation between Ipheion and Noue about inherited teachings would be interesting as an imagined pairing, considering their different backgrounds. I don't think the released lines establish they've met.",
-      "score": 37,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181599400
-    },
-    {
-      "id": 10831,
-      "user": "NightshadeLoreNerd",
-      "main": "Delia",
-      "body": "Could show how ordinary people practice tradition away from its place of origin. I'd read the hell out of that.",
-      "score": 41,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181599500
-    }
-  ],
-  "votes": 141,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181599000,
-  "publishedAt": 1796181599000
-},
-{
-  "tab": "Artea after hours 6",
-  "sub": "NexusLore",
-  "author": "EbanRecipient",
-  "title": "the empty house line is doing more for Nsoromma than the powerscaling threads",
-  "body": "About the Woman Who Fed Him: he remembers sitting near her, returning to find the house empty, and disliking that. About the First Villagers also establishes that they started asking him to fix things after offering food and shelter. Does he associate affection with being useful? That's an interpretation, but I'd love a small quest about what he chooses to do when nobody is asking him for a miracle.",
-  "flair": "Lore",
-  "comments": [
-    {
-      "id": 10832,
-      "user": "SankofaStockholder",
-      "main": "Nsoromma",
-      "body": "The greeting where he says he likes the name the villagers gave him fits that. He sounds like he's forming attachments on his own terms.",
-      "score": 54,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181602100
-    },
-    {
-      "id": 10833,
-      "user": "GenesisInvestmentTrust",
-      "main": "Nsoromma",
-      "body": "okay fine this is more interesting than another tier list",
-      "score": 29,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181602200
-    },
-    {
-      "id": 10835,
-      "user": "NkwaMortgage",
-      "main": "Nsoromma",
-      "body": "a god who has to learn that people can leave without him being responsible. damn.",
-      "score": 62,
-      "replies": [
+    "comments": [
+      {
+        "id": 10694,
+        "user": "PrayForTulia",
+        "main": "Hanae",
+        "body": "shes just sociable leave her alone 😭",
+        "score": 48,
+        "replies": [
+          {
+            "id": 10692,
+            "user": "JellyfishPropaganda",
+            "main": "Hanae",
+            "body": "girl is a peer to peer information network",
+            "score": 93,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152160455
+          },
+          {
+            "id": 10693,
+            "user": "SixOfSixAgain",
+            "main": "Hanae",
+            "body": "i pulled a fucking group chat",
+            "score": 122,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152160555
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152160655
+      },
+      {
+        "id": 10696,
+        "user": "NoueConfessional",
+        "main": "Noue",
+        "body": "our confessionals have terms and conditions",
+        "score": 33,
+        "replies": [
+          {
+            "id": 10695,
+            "user": "MrSanctuary",
+            "main": "Noue",
+            "body": "",
+            "score": 47,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152160755,
+            "memeRecipe": {
+              "kind": "template",
+              "title": "",
+              "items": [
+                {
+                  "art": "Hanae",
+                  "caption": "UNAUTHORIZED DISCLOSURE"
+                }
+              ],
+              "footer": "",
+              "template": "wanted"
+            }
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152160855
+      },
+      {
+        "id": 10697,
+        "user": "HanaeWardrobe",
+        "main": "Hanae",
+        "body": "she'd look so cute with a little notebook of everyone's business",
+        "score": 21,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152160955
+      }
+    ],
+    "votes": 271,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire and discussion",
+    "createdAt": 1796152160355,
+    "publishedAt": 1796152160355
+  },
+  {
+    "tab": "Knowledge agenda II 2",
+    "sub": "NexusAgenda",
+    "author": "CanopyCFO",
+    "title": "delia fans after the databank calls her prejudiced",
+    "body": "We call it a highly selective residency policy.",
+    "flair": "Agenda",
+    "memeRecipe": {
+      "kind": "template",
+      "title": "NIGHTSHADE PRESS OFFICE",
+      "items": [
         {
-          "id": 10834,
-          "user": "DataBankIntern",
-          "main": "Neutral",
-          "body": "Worth preserving the uncertainty about the woman's fate. Empty house alone doesn't tell us what happened.",
-          "score": 48,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181602400
+          "art": "Delia",
+          "caption": "THE CANOPY HAS NO COMMENT AT THIS TIME"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181602300
+      "footer": "",
+      "template": "podium"
     },
-    {
-      "id": 10836,
-      "user": "EbanRecipient",
-      "main": "Nsoromma",
-      "body": "exactly. no need to invent a tragedy to make the memory meaningful",
-      "score": 36,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181602500
-    }
-  ],
-  "votes": 157,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181602000,
-  "publishedAt": 1796181602000
-},
-{
-  "tab": "Artea after hours 7",
-  "sub": "NexusTheorycrafting",
-  "author": "RienInputBuffer",
-  "title": "Iai is four separate payments. Stop treating Q as a one-button nuke.",
-  "body": "Rien's Iai costs 28 Energy at the start of each stage, so the full sequence requires 112 Energy in gross payments. You can earn Energy between stages. Nōtō gives 18 Energy and Charged Edge for two natural turns; Cross Slash '88 also gives 18. Frame Cut gives 12 on a resolved ordinary hit. Suggested conditional sequence: prepare Nōtō, open Iai when affordable, use the appropriate Kata/Skill inputs to rebuild Energy, then continue the queued stages. Save No Continue for a broken target if it can be arranged without losing the useful opportunity. This is a kit-derived rotation suggestion, not a measured optimal loop.",
-  "flair": "Rotation help",
-  "comments": [
-    {
-      "id": 10837,
-      "user": "IaiStepFour",
-      "main": "Rien",
-      "body": "the chain survives a wave transition too. i didn't realize that when first reading her kit",
-      "score": 58,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181605100
-    },
-    {
-      "id": 10838,
-      "user": "KataAccounting",
-      "main": "Rien",
-      "body": "4 Energy back after the final hit, 8 if all four stages complete within one natural-turn interval. Do not subtract that from the amount you need to start the last stage.",
-      "score": 41,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181605200
-    },
-    {
-      "id": 10840,
-      "user": "PleaseFixMyKata",
-      "main": "Rien",
-      "body": "so when i have 27 energy i'm not bugged i'm just poor",
-      "score": 96,
-      "replies": [
+    "comments": [
+      {
+        "id": 10700,
+        "user": "NightshadeLoreNerd",
+        "main": "Delia",
+        "body": "The overview is pretty explicit about the tension between protecting a community after the destruction of Eclipse and treating outsiders unfairly. That's a character flaw. I like that she has one.",
+        "score": 61,
+        "replies": [
+          {
+            "id": 10698,
+            "user": "ColdShoulderElf",
+            "main": "Delia",
+            "body": "i did not spend all that stillglass to have my main audited by the forest HOA",
+            "score": 28,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152161455
+          },
+          {
+            "id": 10699,
+            "user": "CanopyCFO",
+            "main": "Delia",
+            "body": "please submit your appeal in writing. processing time 600 years",
+            "score": 77,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152161555
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152161655
+      },
+      {
+        "id": 10702,
+        "user": "WestermarkLocal",
+        "main": "Banami",
+        "body": "can i just walk through the fucking woods",
+        "score": 112,
+        "replies": [
+          {
+            "id": 10701,
+            "user": "CanopyCFO",
+            "main": "Delia",
+            "body": "",
+            "score": 49,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152161755,
+            "memeRecipe": {
+              "kind": "template",
+              "title": "",
+              "items": [
+                {
+                  "art": "Delia",
+                  "caption": "DENIED"
+                }
+              ],
+              "footer": "",
+              "template": "court"
+            }
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152161855
+      },
+      {
+        "id": 10703,
+        "user": "ArchiveCartographer",
+        "main": "Serre",
+        "body": "Eclipse's destruction gives context for her attitude. It would be interesting to see an outsider who makes her reconsider it.",
+        "score": 23,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152161955
+      }
+    ],
+    "votes": 316,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire and discussion",
+    "createdAt": 1796152161355,
+    "publishedAt": 1796152161355
+  },
+  {
+    "tab": "Knowledge agenda II 3",
+    "sub": "NexusAgenda",
+    "author": "APBudgetOffice",
+    "title": "why the fuck is the village doctor doing the whole team's break homework",
+    "body": "Kallen's healing restores part of the depleted Break Meter, grants Break Effect, and turns overheal into Barkskin. They gave my man a medical degree and a second job.",
+    "flair": "Glaze",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "QINGLIN HEALTHCARE",
+      "items": [
         {
-          "id": 10839,
-          "user": "EnergyIsNotFree",
-          "main": "Rien",
-          "body": "welcome to vectra",
-          "score": 67,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181605400
+          "art": "Kallen",
+          "caption": "HEAL. BREAK METER. BARKSKIN."
+        },
+        {
+          "art": "Banami",
+          "caption": "I FOUND ANOTHER ROAD"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181605300
+      "footer": "Actual Skill 1 benefits; fictional workload."
     },
-    {
-      "id": 10841,
-      "user": "HalfOpenInterval",
-      "main": "Neutral",
-      "body": "P2 copies at 30% damage and doesn't earn Energy/SP or Toughness. Don't count its copied hits as extra inputs for resource generation.",
-      "score": 32,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181605500
-    },
-    {
-      "id": 10842,
-      "user": "RienComboSurvivor",
-      "main": "Rien",
-      "body": "Would be interested in whether waiting for break loses more than it gains on a short wave. No Continue gets a benefit but a dead wave is a dead wave.",
-      "score": 24,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181605600
-    }
-  ],
-  "votes": 167,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181605000,
-  "publishedAt": 1796181605000
-},
-{
-  "tab": "Artea after hours 8",
-  "sub": "NexusTheorycrafting",
-  "author": "SolarFlareDefender",
-  "title": "Planos: when do you actually press Ult instead of hoarding Radiance?",
-  "body": "At 40–74 Radiance, Grounded Verdict spends 40 and deals 360% ATK AoE with +20% against Glint-marked enemies, keeping Glints. At 75+ the mode changes to Solar Flare, spending the entire gauge for 240% ATK AoE and a three-turn buff/form. Exactly 100 extends it to four turns and adds more detonation damage. My working approach: mark enemies with Thermal Rise or Glintfall; activate Solar Halo when allies can actually attack marked targets; use Vanishing Point when detonating is useful. For short fights consider taking the early Verdict instead of waiting for 100. For wave chains Solar-Lunge's kill behavior may justify waiting. Anyone have a preferred threshold by encounter?",
-  "flair": "Rotation discussion",
-  "comments": [
-    {
-      "id": 10843,
-      "user": "GlintAccountant",
-      "main": "Planos",
-      "body": "Halo is up to 3 arrows per Planos natural turn, once per allied offensive action. Six hits on a Basic aren't six Halo triggers.",
-      "score": 44,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181608100
-    },
-    {
-      "id": 10844,
-      "user": "NoEyesStillHits",
-      "main": "Planos",
-      "body": "i see 100 and my neurons activate. please do not take this away from me",
-      "score": 92,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181608200
-    },
-    {
-      "id": 10845,
-      "user": "BladeWithoutSight",
-      "main": "Planos",
-      "body": "For a lone boss, the first eligible Halo arrow between Planos turns also returns 4 Radiance. Still, Solar-Lunge can't chain kills on a single living boss.",
-      "score": 38,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181608300
-    },
-    {
-      "id": 10847,
-      "user": "ActuallyReadsKits",
-      "main": "Neutral",
-      "body": "Raw multiplier sanity check: against a marked enemy, Grounded Verdict's 360% x 1.2 = 432% before other modifiers if the stated increase is applied multiplicatively to its base. That's initial cast only, not a comparison with a full Solar Flare window.",
-      "score": 27,
-      "replies": [
+    "comments": [
+      {
+        "id": 10706,
+        "user": "BanamiTaxiService",
+        "main": "Banami",
+        "body": "do NOT bring his little sister into your healthcare discourse",
+        "score": 53,
+        "replies": [
+          {
+            "id": 10704,
+            "user": "APBudgetOffice",
+            "main": "Kallen",
+            "body": "she is the reason he's doing overtime",
+            "score": 84,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152162455
+          },
+          {
+            "id": 10705,
+            "user": "TwentyPercentAndADream",
+            "main": "Banami",
+            "body": "family synergy baby",
+            "score": 31,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152162555
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152162655
+      },
+      {
+        "id": 10707,
+        "user": "Kallen2ndOpinion",
+        "main": "Kallen",
+        "body": "I actually like the overheal conversion a lot. Makes the heal less wasted when you need the Break support more than HP.",
+        "score": 38,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152162755
+      },
+      {
+        "id": 10709,
+        "user": "WhitefireApologist",
+        "main": "Vega",
+        "body": "if this man tells me to rest one more time im uninstalling",
+        "score": 26,
+        "replies": [
+          {
+            "id": 10708,
+            "user": "ResourceSeamIntern",
+            "main": "Kallen",
+            "body": "",
+            "score": 68,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152162855,
+            "memeRecipe": {
+              "kind": "template",
+              "title": "",
+              "items": [
+                {
+                  "art": "Kallen",
+                  "caption": "THE PATIENT HAS REFUSED TREATMENT"
+                }
+              ],
+              "footer": "",
+              "template": "court"
+            }
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152162955
+      }
+    ],
+    "votes": 189,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire and discussion",
+    "createdAt": 1796152162355,
+    "publishedAt": 1796152162355
+  },
+  {
+    "tab": "Knowledge agenda II 4",
+    "sub": "NexusLore",
+    "author": "NoueConfessional",
+    "title": "we need to talk about noue's past without turning the thread into a sainthood application",
+    "body": "The Data Bank says his penance follows years of justifying his own cruelty. I like him because the current compassion feels like a choice he has to keep making. Some fans act like the old Noue never existed.",
+    "flair": "Discussion",
+    "comments": [
+      {
+        "id": 10710,
+        "user": "MrSanctuary",
+        "main": "Noue",
+        "body": "my priest has a criminally good shield and an actual character arc. yall can cope",
+        "score": 35,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152163455
+      },
+      {
+        "id": 10713,
+        "user": "ArteaTranslationTeam",
+        "main": "Neutral",
+        "body": "The interesting thing is that sincere penance doesn't erase what he did. I'd like to see someone refuse to forgive him and how he handles that.",
+        "score": 92,
+        "replies": [
+          {
+            "id": 10711,
+            "user": "NoueConfessional",
+            "main": "Noue",
+            "body": "YES. exactly. forgiving himself and being forgiven are different things.",
+            "score": 47,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152163555
+          },
+          {
+            "id": 10712,
+            "user": "BumwatchArtea",
+            "main": "Neutral",
+            "body": "finally some fucking food. i am so tired of the fanbase trying to expunge the man's entire biography",
+            "score": 30,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152163655
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152163755
+      },
+      {
+        "id": 10714,
+        "user": "CanopyCFO",
+        "main": "Delia",
+        "body": "",
+        "score": 17,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152163855,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Noue",
+              "caption": "THE PENANCE DEPARTMENT IS IN SESSION"
+            }
+          ],
+          "footer": "",
+          "template": "court"
+        }
+      },
+      {
+        "id": 10715,
+        "user": "AshveilHeart",
+        "main": "Vega",
+        "body": "i want this kind of conversation for Vega and Vindell too. following orders can still ruin someone's life.",
+        "score": 62,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152163955
+      }
+    ],
+    "votes": 144,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire and discussion",
+    "createdAt": 1796152163355,
+    "publishedAt": 1796152163355
+  },
+  {
+    "tab": "Knowledge agenda II 5",
+    "sub": "NexusAgenda",
+    "author": "TrespassOnMyLawn",
+    "title": "astarte having a foreign policy while everyone else is playing friendship impact",
+    "body": "She serves Pandemonium when its interests align with her obligations to Qinglin. this woman has a diplomatic flowchart for whether she likes you.",
+    "flair": "Agenda",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "ASTARTE'S FOREIGN POLICY",
+      "items": [
         {
-          "id": 10846,
-          "user": "SolarFlareDefender",
-          "main": "Planos",
-          "body": "this is the distinction i was looking for. burst now vs value later",
-          "score": 19,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181608500
+          "art": "Astarte",
+          "caption": "DOES THIS PROTECT QINGLIN?"
+        },
+        {
+          "art": "Vega",
+          "caption": "I THOUGHT WE WERE COWORKERS"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181608400
+      "footer": "Fanon, not a scene from the game."
     },
-    {
-      "id": 10848,
-      "user": "CasinoMain",
-      "main": "Renault",
-      "body": "why does he have a gambling decision without the gambling",
-      "score": 37,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181608600
-    }
-  ],
-  "votes": 189,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181608000,
-  "publishedAt": 1796181608000
-},
-{
-  "tab": "Artea after hours 9",
-  "sub": "NexusTheorycrafting",
-  "author": "RetaliationLobby",
-  "title": "Astarte: stop consuming Trespass immediately before her Ultimate",
-  "body": "The Red Line marks all enemies. Qinglin Boundary boosts her Reprisal and adds Burn on an attacker. The Forest's Last Word consumes Trespass, while Mercy Was the Warning gets an extra lash on already-marked enemies and then refreshes Trespass without consuming it. If both attacks are ready, Ult before Skill 3 can preserve the marked-target benefits, assuming turn order and mark expiry allow it. For a marked target, the listed Ult and Skill 3 ATK coefficients are 320+100 and 210+120 respectively, before mitigation, Burn-dependent CRIT effects or other bonuses. Don't treat the combined 750% as final damage.",
-  "flair": "Kit details",
-  "comments": [
-    {
-      "id": 10849,
-      "user": "AstarT0DefenseForce",
-      "main": "Astarte",
-      "body": "Finally somebody acknowledges order matters. I used to just press whatever had the prettiest animation.",
-      "score": 61,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181611100
-    },
-    {
-      "id": 10850,
-      "user": "TrespassOnMyLawn",
-      "main": "Astarte",
-      "body": "Her Basic has the isolated marked target lash too. Once between natural turns and only if she hasn't used Reprisal. Don't count it on every Basic in a single interval.",
-      "score": 42,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181611200
-    },
-    {
-      "id": 10851,
-      "user": "HalfOpenInterval",
-      "main": "Neutral",
-      "body": "Enemy turns matter since the mark lasts 2 of theirs. Against fast enemies the clean sequence can fail.",
-      "score": 34,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181611300
-    },
-    {
-      "id": 10853,
-      "user": "WhitefireApologist",
-      "main": "Vega",
-      "body": "so her optimal rotation is paperwork then violence",
-      "score": 71,
-      "replies": [
+    "comments": [
+      {
+        "id": 10716,
+        "user": "AstarteFrontline",
+        "main": "Astarte",
+        "body": "the fact she uses fear as a tool is why i want more of her story. It can absolutely come back to bite her.",
+        "score": 36,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152164455
+      },
+      {
+        "id": 10718,
+        "user": "CrownOfAshes",
+        "main": "Vega",
+        "body": "how did my commander become a business expense",
+        "score": -2,
+        "replies": [
+          {
+            "id": 10717,
+            "user": "MalcodaMarketIndex",
+            "main": "Malcoda",
+            "body": "everyone eventually becomes a business expense",
+            "score": 75,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152164555
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152164655
+      },
+      {
+        "id": 10719,
+        "user": "RetaliationLobby",
+        "main": "Astarte",
+        "body": "her policy is deterrence. your policy is posting this dogshit in every regional thread",
+        "score": 57,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152164755
+      },
+      {
+        "id": 10720,
+        "user": "WestermarkLocal",
+        "main": "Banami",
+        "body": "i am just trying to travel",
+        "score": 14,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152164855
+      }
+    ],
+    "votes": 152,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire and discussion",
+    "createdAt": 1796152164355,
+    "publishedAt": 1796152164355
+  },
+  {
+    "tab": "Knowledge agenda II 6",
+    "sub": "NexusAgenda",
+    "author": "FourKarmaAndNoBitches",
+    "title": "ipheion is literally named genkei and we are still calling him bead man",
+    "body": "Read the Data Bank for the Kunlun connection. Actually a fascinating backstory. Meanwhile our entire fandom identity is fucking beads.",
+    "flair": "Catching strays",
+    "memeRecipe": {
+      "kind": "roster",
+      "title": "IPHEION FANBASE KNOWLEDGE TEST",
+      "items": [
         {
-          "id": 10852,
-          "user": "AstarteFrontline",
-          "main": "Astarte",
-          "body": "always has been",
-          "score": 49,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181611500
+          "art": "Ipheion",
+          "caption": "GENKEI"
+        },
+        {
+          "art": "Noue",
+          "caption": "KUNLUN / DICTUM DISCOURSE"
+        },
+        {
+          "art": "Ipheion",
+          "caption": "CANGHE"
+        },
+        {
+          "art": "Ipheion",
+          "caption": "B E A D S"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181611400
-    }
-  ],
-  "votes": 154,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181611000,
-  "publishedAt": 1796181611000
-},
-{
-  "tab": "Artea after hours 10",
-  "sub": "NexusTheorycrafting",
-  "author": "DEFMathEnjoyer",
-  "title": "Noue's stored shield damage is a separate reason to actually Basic",
-  "body": "Green Pastures gives a barrier of 24% DEF + 320. The listed stored damage is 20% of damage absorbed on allies or 35% on himself, capped at DEF, and the next landed chosen damaging Basic spends it. Example at 2000 DEF: if 500 damage is absorbed by a self shield, 175 is stored. A later landed Basic has a base 2000 + 175 = 2175 before damage modifiers. A blocked attack preserves the storage. I would use shield/taunt when incoming pressure warrants it, then cash out when a clean hit is available; don't neglect the party to chase a damage number.",
-  "flair": "Damage & rotation",
-  "comments": [
-    {
-      "id": 10854,
-      "user": "ParryStandard",
-      "main": "Noue",
-      "body": "The cap is the important bit. Stored damage isn't a license to stall forever and keep stacking it.",
-      "score": 42,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181614100
+      "footer": "All four lightning mains failed question one."
     },
-    {
-      "id": 10855,
-      "user": "MrSanctuary",
-      "main": "Noue",
-      "body": "I like using Skill 2 for the taunt and damage reduction, but the reflection isn't the same thing as stored shield absorption.",
-      "score": 47,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181614200
-    },
-    {
-      "id": 10856,
-      "user": "CrackedShieldEnjoyer",
-      "main": "Aiax & Atena",
-      "body": "aiax mains when the priest starts hitting back",
-      "score": 43,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181614300
-    },
-    {
-      "id": 10858,
-      "user": "NoueConfessional",
-      "main": "Noue",
-      "body": "imagine confessing to a man who is actively accumulating your damage as evidence",
-      "score": 81,
-      "replies": [
+    "comments": [
+      {
+        "id": 10721,
+        "user": "FuinWitness",
+        "main": "Ipheion",
+        "body": "YOU LEAVE OUR CRANE OUT OF THIS",
+        "score": 43,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152165455
+      },
+      {
+        "id": 10723,
+        "user": "DoTDoesNotCrit",
+        "main": "Ipheion",
+        "body": "Fuin is his status. The beads are the hits against sealed enemies. At least insult him accurately.",
+        "score": 22,
+        "replies": [
+          {
+            "id": 10722,
+            "user": "FourKarmaAndNoBitches",
+            "main": "Ipheion",
+            "body": "you are the reason we have a terrible reputation",
+            "score": 75,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152165555
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152165655
+      },
+      {
+        "id": 10724,
+        "user": "ArchiveCartographer",
+        "main": "Serre",
+        "body": "I want to know how Kunlun's incorporation affected his training and what Canghe remembers about it. There's room for a real story there.",
+        "score": 33,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152165755
+      },
+      {
+        "id": 10725,
+        "user": "EnergyIsNotFree",
+        "main": "Rien",
+        "body": "you guys have more names for your main than we have energy",
+        "score": 51,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152165855
+      }
+    ],
+    "votes": 206,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire and discussion",
+    "createdAt": 1796152165355,
+    "publishedAt": 1796152165355
+  },
+  {
+    "tab": "Knowledge agenda II 7",
+    "sub": "NexusAgenda",
+    "author": "RienComboSurvivor",
+    "title": "rien's biography explains why she would hate a meet and greet",
+    "body": "She doesn't care about performing conversational conventions. I respect it. My fan interaction would last seven seconds.",
+    "flair": "Shitpost",
+    "memeRecipe": {
+      "kind": "reaction",
+      "title": "VECTRA FAN CONVENTION",
+      "items": [
         {
-          "id": 10857,
-          "user": "DEFMathEnjoyer",
-          "main": "Noue",
-          "body": "theological debt collection",
-          "score": 49,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181614500
+          "art": "Rien",
+          "caption": "hello"
+        },
+        {
+          "art": "Rien",
+          "caption": "are we done"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181614400
-    }
-  ],
-  "votes": 143,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181614000,
-  "publishedAt": 1796181614000
-},
-{
-  "tab": "Artea after hours 11",
-  "sub": "NexusTheorycrafting",
-  "author": "HimitsuDefenseForce",
-  "title": "Hanae and Nsoromma: Territory slots are my actual rotation problem",
-  "body": "Hanae's Matumbawe Miko lasts two Hanae natural turns, boosts effigy speed and allied Summon/Companion DMG, remembers first effigy actions and replays them at expiry. Only one allied Territory can be active. Her description explicitly provides the attached Zone instead when the Territory is blocked. Nsoromma's Sankofa creates Abode Santann as a Territory. I want to use them together without wasting Hanae's main window. Tentative plan: summon Himitsu/Tulia as needed, let them establish actions before Recall if I'm using it for a replay, and choose a deliberate Territory order instead of blindly casting both Ultimates. What sequencing do people prefer?",
-  "flair": "Team rotation",
-  "comments": [
-    {
-      "id": 10859,
-      "user": "PrayForTulia",
-      "main": "Hanae",
-      "body": "if i cast the recall before they've acted i summon both instead. different use case, not a failed replay",
-      "score": 52,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181617100
+      "footer": "Imagined dialogue, not an actual voice line."
     },
-    {
-      "id": 10860,
-      "user": "SixOfSixAgain",
-      "main": "Hanae",
-      "body": "3 Habari for the full-output Recall when there's an eligible remembered action. That's in the visible description.",
-      "score": 38,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181617200
-    },
-    {
-      "id": 10861,
-      "user": "SankofaStockholder",
-      "main": "Nsoromma",
-      "body": "I would let Hanae's Territory expire before starting Sankofa if the fight allows it. But waiting may cost actual damage and turns, so depends on the stage.",
-      "score": 33,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181617300
-    },
-    {
-      "id": 10862,
-      "user": "EbanRecipient",
-      "main": "Nsoromma",
-      "body": "the Zone fallback is at least a way to salvage the cast; it doesn't give the full Territory effects.",
-      "score": 27,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181617400
-    },
-    {
-      "id": 10863,
-      "user": "NoMoreCaps",
-      "main": "Hanae",
-      "body": "great another reason my team is a fucking calendar",
-      "score": 85,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181617500
-    }
-  ],
-  "votes": 175,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181617000,
-  "publishedAt": 1796181617000
-},
-{
-  "tab": "Artea after hours 12",
-  "sub": "NexusTheorycrafting",
-  "author": "AuditTheSun",
-  "title": "Asteria's Calibration window is worth planning around your carry's actual turn",
-  "body": "Seconds Borrowed from Tomorrow advances the selected ally 35%, gives 15% SPD for two of their natural turns, and grants 25% Ultimate DMG (40% during Convergence). Calibrated also gives DEF ignore, 12% on the Divination target or 6% elsewhere, through their next natural turn. Convergence adds a 15% CRIT DMG bonus on Skill 2. If you're setting up an Ultimate carry, try to line up the buff and actual target before their burst. An Ultimate cast after the bonus expires isn't magically buffed because it was part of a planned rotation.",
-  "flair": "Rotation help",
-  "comments": [
-    {
-      "id": 10864,
-      "user": "Timeline.exe",
-      "main": "Asteria",
-      "body": "35% action advance is a scheduling tool. Sometimes i want the support to act first instead of bringing the damage dealer forward prematurely.",
-      "score": 45,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181620100
-    },
-    {
-      "id": 10865,
-      "user": "HUDGrievance",
-      "main": "Asteria",
-      "body": "please show me a clean icon countdown so my tiny brain can handle the buffs",
-      "score": 61,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181620200
-    },
-    {
-      "id": 10866,
-      "user": "GodEngineLeaker",
-      "main": "Asteria",
-      "body": "Convergence also reduces Reversal cost from 30 to 15. Don't spend all your time calculating the carry's damage if your protected ally is about to get hammered.",
-      "score": 31,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181620300
-    },
-    {
-      "id": 10867,
-      "user": "APBudgetOffice",
-      "main": "Kallen",
-      "body": "good point. don't assume SPD and advance mean a free extra action within any arbitrary AV window.",
-      "score": 23,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181620400
-    },
-    {
-      "id": 10868,
-      "user": "AsteriaCalendarClub",
-      "main": "Asteria",
-      "body": "my toaster has an appointment book",
-      "score": 77,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181620500
-    }
-  ],
-  "votes": 132,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181620000,
-  "publishedAt": 1796181620000
-},
-{
-  "tab": "Artea after hours 13",
-  "sub": "NexusTheorycrafting",
-  "author": "FuinWitness",
-  "title": "Ipheion is literally borrowing from his health bar. Where is the repayment in your rotation?",
-  "body": "Kari: Canghe, Lend Me pays 10% Max HP nonlethally, records Owed and gives 3 Karma. Fūin no Ji applies a seal on hit one; if the target was sealed already, the final hit triggers a tick and keeps duration. Pin the Current refreshes the primary seal and spreads it to one adjacent unsealed enemy. The Ultimate benefits from Karma against sealed enemies and repays Owed, healing himself and the lowest-HP% ally, then resetting both counters. My suggested pattern is establish Fuin, use the loan when safe, spread or refresh as needed, then cash out on sealed targets. Order can change with HP, enemy turns and available Skill Points.",
-  "flair": "Kit details",
-  "comments": [
-    {
-      "id": 10869,
-      "user": "DoTDoesNotCrit",
-      "main": "Ipheion",
-      "body": "the Basic has extra bead hits and a 6% next-action delay against a sealed target. Use the seal for your low-resource turns too.",
-      "score": 46,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181623100
-    },
-    {
-      "id": 10870,
-      "user": "FourKarmaAndNoBitches",
-      "main": "Ipheion",
-      "body": "WE FINALLY GOT A GUIDE THAT ISNT ABOUT FUCKING CLOVERS",
-      "score": 108,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181623200
-    },
-    {
-      "id": 10871,
-      "user": "PinkFlameNurse",
-      "main": "Vindell",
-      "body": "I would like to try him with Vindell to see how the sustain feels when using his HP payment. No actual test yet.",
-      "score": 33,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181623300
-    },
-    {
-      "id": 10872,
-      "user": "HalfOpenInterval",
-      "main": "Neutral",
-      "body": "Avoid claiming that the nonlethal HP cost is enemy damage, or that a shield absorbs it, without checking runtime. Different mechanics.",
-      "score": 25,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181623400
-    },
-    {
-      "id": 10873,
-      "user": "FuinWitness",
-      "main": "Ipheion",
-      "body": "yes. my crane is not a credit card",
-      "score": 72,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181623500
-    }
-  ],
-  "votes": 196,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181623000,
-  "publishedAt": 1796181623000
-},
-{
-  "tab": "Artea after hours 14",
-  "sub": "NexusLore",
-  "author": "RienComboSurvivor",
-  "title": "Rien's dumpling line is my favorite kind of regional worldbuilding",
-  "body": "Something to Share: Street Food says the Eight-Bit Quarter stall changed to a softer wrapper. She prefers the old one but still buys them. I want an ordinary Vectra quest where we help the vendor source the old ingredient, with Rien debating whether the change actually matters. Maybe Ipheion visits and politely greets another advertisement. That pairing is fanon; his Outside World line does establish the tea advertisement incident.",
-  "flair": "Quest concept",
-  "comments": [
-    {
-      "id": 10874,
-      "user": "RienInputBuffer",
-      "main": "Rien",
-      "body": "a small local quest with no forced emotional climax would be so nice",
-      "score": 56,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181626100
-    },
-    {
-      "id": 10876,
-      "user": "FuinWitness",
-      "main": "Ipheion",
-      "body": "the advertisement is going to remember him as its most loyal customer",
-      "score": 88,
-      "replies": [
+    "comments": [
+      {
+        "id": 10726,
+        "user": "RienInputBuffer",
+        "main": "Rien",
+        "body": "honestly that sounds like my ideal meet and greet",
+        "score": 63,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152166455
+      },
+      {
+        "id": 10728,
+        "user": "PleaseFixMyKata",
+        "main": "Rien",
+        "body": "can i ask her to do the combo for me while shes there",
+        "score": 44,
+        "replies": [
+          {
+            "id": 10727,
+            "user": "RienComboSurvivor",
+            "main": "Rien",
+            "body": "she'll make you do it until you get it right",
+            "score": 27,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152166555
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152166655
+      },
+      {
+        "id": 10729,
+        "user": "SerreWardrobe",
+        "main": "Serre",
+        "body": "the way her design communicates so much through the silhouette alone. i want more casual art of her",
+        "score": 28,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152166755
+      },
+      {
+        "id": 10730,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "",
+        "score": 31,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152166855,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Rien",
+              "caption": "NO FURTHER FUCKING QUESTIONS"
+            }
+          ],
+          "footer": "",
+          "template": "podium"
+        }
+      }
+    ],
+    "votes": 176,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire and discussion",
+    "createdAt": 1796152166355,
+    "publishedAt": 1796152166355
+  },
+  {
+    "tab": "Knowledge agenda II 8",
+    "sub": "NexusAgenda",
+    "author": "FoggyGlasses",
+    "title": "which character would be the worst person to coauthor a research paper with",
+    "body": "Serre's actual bio says she makes enemies of scholars whose help she needs. My girl has beef with the peer review process.",
+    "flair": "Shitpost",
+    "memeRecipe": {
+      "kind": "chart",
+      "title": "RESEARCH COLLABORATION RISK (MADE UP)",
+      "items": [
         {
-          "id": 10875,
-          "user": "FourKarmaAndNoBitches",
-          "main": "Ipheion",
-          "body": "Canghe steals the dumpling. quest complete.",
-          "score": 64,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181626300
+          "art": "Serre",
+          "caption": "Calls reviewer 2 an idiot",
+          "value": 97
+        },
+        {
+          "art": "Gremory",
+          "caption": "Ethics committee emergency",
+          "value": 91
+        },
+        {
+          "art": "Hanae",
+          "caption": "Publishes the group chat",
+          "value": 86
+        },
+        {
+          "art": "Kallen",
+          "caption": "Actually finishes his assigned section",
+          "value": 4
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181626200
+      "footer": "These are fictional vibes, not game data."
     },
-    {
-      "id": 10877,
-      "user": "EnergyIsNotFree",
-      "main": "Rien",
-      "body": "i would actually like optional small tasks that establish the city economy. not every tech setting needs another murderous robot",
-      "score": 41,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181626400
-    },
-    {
-      "id": 10878,
-      "user": "PleaseFixMyKata",
-      "main": "Rien",
-      "body": "can we learn how to make the dumplings instead of fighting 16 dudes behind the stall",
-      "score": 76,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181626500
-    }
-  ],
-  "votes": 174,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181626000,
-  "publishedAt": 1796181626000
-},
-{
-  "tab": "Artea after hours 15",
-  "sub": "NexusTheorycrafting",
-  "author": "GremoryLabEthics",
-  "title": "Gremory's devices are not an infinite follow-up machine",
-  "body": "Hold for Measurement attaches the Manipulator if the target survives; if it dies, the old Manipulator stays. Overpressure can trigger Reflex Test on the attached target, within the same once-per-scheduled-turn allowance. Catastrophic Yield can also trigger that test if the attached target survives, and refreshes active devices to 3 turns. Blind Assay deploys the Reagent Rig and rolls a buff/debuff/shield, doing no damage itself. My conditional plan is attach to a durable target, deploy Rig if needed, use Overpressure when it can actually trigger a useful test, and time Ult before devices expire. Do not add a Reflex Test for every hit in the Ultimate.",
-  "flair": "Rotation discussion",
-  "comments": [
-    {
-      "id": 10879,
-      "user": "ReagentSafetyInspector",
-      "main": "Gremory",
-      "body": "eleven Ult hits. first eight equal, last three each 40% larger. That means 12.2 equal-hit units across the full animation, assuming the displayed total already includes the distribution. Don't multiply the listed TOTAL by 11.",
-      "score": 54,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181629100
-    },
-    {
-      "id": 10880,
-      "user": "RiggedSinceDayOne",
-      "main": "Gremory",
-      "body": "i am begging people to stop calling Rig a dead button when etchant exists",
-      "score": 61,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181629200
-    },
-    {
-      "id": 10881,
-      "user": "EtchantEnjoyer",
-      "main": "Gremory",
-      "body": "Catalyst, Etchant and Stabilizer give different kinds of value. Rig can be useful even if your damage test doesn't show the shield's value.",
-      "score": 40,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181629300
-    },
-    {
-      "id": 10883,
-      "user": "CollarLinkWitness",
-      "main": "Grix",
-      "body": "she gives you a questionnaire before the nuke",
-      "score": 76,
-      "replies": [
+    "comments": [
+      {
+        "id": 10733,
+        "user": "ZoneApologist",
+        "main": "Serre",
+        "body": "she would be right about reviewer 2",
+        "score": 51,
+        "replies": [
+          {
+            "id": 10731,
+            "user": "HalfOpenInterval",
+            "main": "Neutral",
+            "body": "you haven't even seen the paper",
+            "score": 35,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152167455
+          },
+          {
+            "id": 10732,
+            "user": "ZoneApologist",
+            "main": "Serre",
+            "body": "don't need to",
+            "score": 79,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796152167555
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152167655
+      },
+      {
+        "id": 10734,
+        "user": "ReagentSafetyInspector",
+        "main": "Gremory",
+        "body": "why is everyone in this fucking image getting fired",
+        "score": 61,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152167755
+      },
+      {
+        "id": 10735,
+        "user": "APBudgetOffice",
+        "main": "Kallen",
+        "body": "he's doing the bibliography too isn't he",
+        "score": 28,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152167855
+      },
+      {
+        "id": 10736,
+        "user": "NightshadeLoreNerd",
+        "main": "Delia",
+        "body": "Delia would write a devastating review of Serre's work and then invite her to tea. I'd read that.",
+        "score": 46,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796152167955
+      }
+    ],
+    "votes": 304,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional fan satire and discussion",
+    "createdAt": 1796152167355,
+    "publishedAt": 1796152167355
+  },
+  {
+    "tab": "Late night Artea 1",
+    "sub": "NexusAgenda",
+    "author": "AtenaApologist",
+    "title": "she has ONE introduction and immediately cooks his ass",
+    "body": "Atena's voice line introducing herself after Aiax talks about his shoulders. Investigators of the Dictum, everybody.",
+    "flair": "Glaze",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "SOL-ARBITRIUM'S FINEST",
+      "items": [
         {
-          "id": 10882,
-          "user": "GremoryLabEthics",
-          "main": "Gremory",
-          "body": "for science",
-          "score": 21,
-          "replies": [],
-          "time": 0,
-          "pinned": false,
-          "createdAt": 1796181629500
+          "art": "Aiax",
+          "caption": "MY SHOULDERS"
+        },
+        {
+          "art": "Atena",
+          "caption": "THE ACTUAL INVESTIGATION"
         }
       ],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181629400
+      "footer": "Fanon summary of their approved introduction."
     },
-    {
-      "id": 10884,
-      "user": "ActuallyReadsKits",
-      "main": "Neutral",
-      "body": "If you use the Ult and Skill in the same scheduled turn, check whether the shared Reflex allowance was already spent. The text explicitly says same allowance.",
-      "score": 30,
-      "replies": [],
-      "time": 0,
-      "pinned": false,
-      "createdAt": 1796181629600
-    }
-  ],
-  "votes": 183,
-  "age": 0,
-  "archived": false,
-  "status": "Fictional community editorial simulation",
-  "createdAt": 1796181629000,
-  "publishedAt": 1796181629000
-}
+    "comments": [
+      {
+        "id": 10739,
+        "user": "AiaxGymMembership",
+        "main": "Aiax & Atena",
+        "body": "if the shoulders are so irrelevant why does she keep bringing them up",
+        "score": 87,
+        "replies": [
+          {
+            "id": 10737,
+            "user": "AtenaEnthusiast",
+            "main": "Aiax & Atena",
+            "body": "because he keeps fucking introducing them",
+            "score": 126,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181024400
+          },
+          {
+            "id": 10738,
+            "user": "AperturaEnjoyer",
+            "main": "Aiax & Atena",
+            "body": "case closed",
+            "score": 39,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181024600
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181024200
+      },
+      {
+        "id": 10740,
+        "user": "CrackedShieldEnjoyer",
+        "main": "Aiax & Atena",
+        "body": "I like the fact that the shield interception works even when she's the active stance. He actually feels like a partner.",
+        "score": 41,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181024800
+      },
+      {
+        "id": 10741,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "",
+        "score": 61,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Aiax",
+              "caption": "YOUR HONOR CHECK HIS DELTS"
+            }
+          ],
+          "footer": "",
+          "template": "court"
+        },
+        "createdAt": 1796181025000
+      }
+    ],
+    "votes": 220,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181024000,
+    "publishedAt": 1796181024000
+  },
+  {
+    "tab": "Late night Artea 2",
+    "sub": "NexusLore",
+    "author": "PinkFlameNurse",
+    "title": "i need people to stop treating vindell's exile as an aesthetic",
+    "body": "Read his line about the courtyard and Inés. The thing that bothers him is that the other person could barely look at him. It's such an understated detail for a game where everyone is surrounded by cosmic catastrophes. I want the story to stay with that discomfort instead of resolving it in one dramatic speech.",
+    "flair": "Lore",
+    "comments": [
+      {
+        "id": 10742,
+        "user": "RefusalToCope",
+        "main": "Vindell",
+        "body": "He sounds like someone still trying to understand whether he was worth defending. The delivery makes it hurt.",
+        "score": 76,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181029200
+      },
+      {
+        "id": 10745,
+        "user": "AshveilHeart",
+        "main": "Vega",
+        "body": "I want the Pandemonium story to let characters be angry at the institutions they served. Loyalty gets complicated fast.",
+        "score": 49,
+        "replies": [
+          {
+            "id": 10743,
+            "user": "CrownOfAshes",
+            "main": "Vega",
+            "body": "agreed but if we get another thread about how my main is personally responsible for every bad decision in the caldera im going to scream",
+            "score": -8,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181029600
+          },
+          {
+            "id": 10744,
+            "user": "PinkFlameNurse",
+            "main": "Vindell",
+            "body": "nobody named him here man",
+            "score": 104,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181029800
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181029400
+      },
+      {
+        "id": 10746,
+        "user": "WhitefireApologist",
+        "main": "Vega",
+        "body": "damn. i came here to make furniture jokes",
+        "score": 63,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181030000
+      }
+    ],
+    "votes": 137,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181029000,
+    "publishedAt": 1796181029000
+  },
+  {
+    "tab": "Late night Artea 3",
+    "sub": "NexusAgenda",
+    "author": "BalthazarsUnion",
+    "title": "pandemonium labor department please investigate this household",
+    "body": "Lua Skill 1 orders Briar to respond to an ally's Skill or Ultimate. Skill 2 orders Balthazar to answer attacks. And her voice line demands a decent pastry. The union has questions.",
+    "flair": "Shitpost",
+    "memeRecipe": {
+      "kind": "roster",
+      "title": "TODAY'S PALACE SHIFT",
+      "items": [
+        {
+          "art": "Lua",
+          "caption": "EXECUTIVE PASTRY ACQUISITION"
+        },
+        {
+          "art": "Lua",
+          "caption": "DELEGATE ALL VIOLENCE"
+        },
+        {
+          "art": "Lua",
+          "caption": "COMPLAIN ABOUT SUPERVISION"
+        },
+        {
+          "art": "Lua",
+          "caption": "ANOTHER CANNON"
+        }
+      ],
+      "footer": "Imaginary employee schedule, not a gameplay rotation."
+    },
+    "comments": [
+      {
+        "id": 10747,
+        "user": "LuasLegalGuardian",
+        "main": "Lua",
+        "body": "she is royalty what did you think she was going to do, payroll?",
+        "score": 64,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181034200
+      },
+      {
+        "id": 10749,
+        "user": "LittleMissCannon",
+        "main": "Lua",
+        "body": "the pastry is a human right",
+        "score": 32,
+        "replies": [
+          {
+            "id": 10748,
+            "user": "TheRealCarryIsRent",
+            "main": "Malcoda",
+            "body": "finally a sensible business proposal",
+            "score": 28,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181034600
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181034400
+      },
+      {
+        "id": 10750,
+        "user": "FourStarLobby",
+        "main": "Lua",
+        "body": "i'm going to name my next team unpaid overtime",
+        "score": 79,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181034800
+      },
+      {
+        "id": 10751,
+        "user": "BalthazarsUnion",
+        "main": "Lua",
+        "body": "",
+        "score": 58,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Lua",
+              "caption": "PAY YOUR FUCKING STAFF"
+            }
+          ],
+          "footer": "",
+          "template": "button"
+        },
+        "createdAt": 1796181035000
+      }
+    ],
+    "votes": 311,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181034000,
+    "publishedAt": 1796181034000
+  },
+  {
+    "tab": "Late night Artea 4",
+    "sub": "NexusAgenda",
+    "author": "FrenzyFingerPain",
+    "title": "moyin mains explaining the basic attack button to a normal person",
+    "body": "Six hits. Execution options after hit three. Different Debt costs. A woman can smile politely and hand you an entire tax code.",
+    "flair": "Slander",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "THE BASIC ATTACK EXPERIENCE",
+      "items": [
+        {
+          "art": "Renault",
+          "caption": "BUILD LEAVES / CASH OUT"
+        },
+        {
+          "art": "Xie Moyin",
+          "caption": "PLEASE REFER TO APPENDIX C"
+        }
+      ],
+      "footer": "A joke about inputs, not a damage ranking."
+    },
+    "comments": [
+      {
+        "id": 10754,
+        "user": "DebtNation",
+        "main": "Xie Moyin",
+        "body": "skill issue",
+        "score": 91,
+        "replies": [
+          {
+            "id": 10752,
+            "user": "FrenzyFingerPain",
+            "main": "Xie Moyin",
+            "body": "i MAIN HER you dickhead",
+            "score": 146,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181039400
+          },
+          {
+            "id": 10753,
+            "user": "DebtTimingLab",
+            "main": "Xie Moyin",
+            "body": "the execution timing is what makes it fun though",
+            "score": 23,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181039600
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181039200
+      },
+      {
+        "id": 10756,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "why are we in every damn post",
+        "score": 42,
+        "replies": [
+          {
+            "id": 10755,
+            "user": "CollarLinkWitness",
+            "main": "Grix",
+            "body": "rent free",
+            "score": 29,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "memeRecipe": {
+              "kind": "template",
+              "title": "",
+              "items": [
+                {
+                  "art": "Renault",
+                  "caption": "FOUR LEAVES ZERO PEACE"
+                }
+              ],
+              "footer": "",
+              "template": "clown"
+            },
+            "createdAt": 1796181040000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181039800
+      },
+      {
+        "id": 10757,
+        "user": "ActuallyReadsKits",
+        "main": "Neutral",
+        "body": "For anyone genuinely confused: the execution buttons end the sequence. You can choose the option for the situation instead of always doing the full chain.",
+        "score": 54,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181040200
+      }
+    ],
+    "votes": 286,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181039000,
+    "publishedAt": 1796181039000
+  },
+  {
+    "tab": "Late night Artea 5",
+    "sub": "NexusLore",
+    "author": "GoldLeafScholar",
+    "title": "malcoda would be a terrifying person to owe an apology to",
+    "body": "His biography makes a distinction between enjoying hospitality and needing admiration. It says public humiliation threatens his authority. A generous character who can become possessive is a much more interesting merchant prince than a flawless rich benefactor.",
+    "flair": "Discussion",
+    "comments": [
+      {
+        "id": 10758,
+        "user": "GoldenSpoonEnjoyer",
+        "main": "Malcoda",
+        "body": "I love that he's both actually generous and extremely conscious of the social leverage it gives him.",
+        "score": 44,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181044200
+      },
+      {
+        "id": 10760,
+        "user": "MalcodaMarketIndex",
+        "main": "Malcoda",
+        "body": "my goat has excellent customer retention",
+        "score": -3,
+        "replies": [
+          {
+            "id": 10759,
+            "user": "ShipTaxCollector",
+            "main": "Malcoda",
+            "body": "that's a genuinely deranged way to describe a relationship",
+            "score": 96,
+            "replies": [
+              {
+                "id": 11000,
+                "user": "MalcodaMarketIndex",
+                "main": "Malcoda",
+                "body": "I mean. He IS a merchant. I'd like to see how he treats someone he can't win over.",
+                "score": 32,
+                "replies": [
+                  {
+                    "id": 11001,
+                    "user": "ShipTaxCollector",
+                    "main": "Malcoda",
+                    "body": "that's what i meant! I'm tired of rich characters whose money solves all their social conflicts.",
+                    "score": 43,
+                    "replies": [
+                      {
+                        "id": 11002,
+                        "user": "TheRealCarryIsRent",
+                        "main": "Malcoda",
+                        "body": "have you considered buying better conflicts",
+                        "score": 69,
+                        "replies": [
+                          {
+                            "id": 11003,
+                            "user": "GoldLeafScholar",
+                            "main": "Malcoda",
+                            "body": "this is why the apology invoice meme was a mistake",
+                            "score": 41,
+                            "replies": [],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181796700
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181796050
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181795400
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181794750
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181044600
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181044400
+      },
+      {
+        "id": 10761,
+        "user": "TheRealCarryIsRent",
+        "main": "Malcoda",
+        "body": "",
+        "score": 53,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Malcoda",
+              "caption": "APOLOGY INVOICE: OVERDUE"
+            }
+          ],
+          "footer": "",
+          "template": "wanted"
+        },
+        "createdAt": 1796181044800
+      },
+      {
+        "id": 10762,
+        "user": "NoueConfessional",
+        "main": "Noue",
+        "body": "Would be interesting if he helped someone who had no way to reciprocate, and we saw how that went over time.",
+        "score": 32,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181045000
+      }
+    ],
+    "votes": 125,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181044000,
+    "publishedAt": 1796181044000
+  },
+  {
+    "tab": "Late night Artea 6",
+    "sub": "NexusAgenda",
+    "author": "GrixDefenseLeague",
+    "title": "the ARM BRACE is the funniest part of that grix voice line",
+    "body": "He goes off about Gremory and the examination table, then admits the new arm brace isn't bad. Man cannot compliment a piece of equipment without filing a restraining order first.",
+    "flair": "Discussion",
+    "memeRecipe": {
+      "kind": "reaction",
+      "title": "GRIX'S PRODUCT REVIEW",
+      "items": [
+        {
+          "art": "Grix",
+          "caption": "ABSOLUTELY FUCKING NOT"
+        },
+        {
+          "art": "Grix",
+          "caption": "the brace is decent though"
+        }
+      ],
+      "footer": "Paraphrased from the approved voice line."
+    },
+    "comments": [
+      {
+        "id": 10765,
+        "user": "GremoryLabEthics",
+        "main": "Gremory",
+        "body": "a satisfied customer!",
+        "score": -22,
+        "replies": [
+          {
+            "id": 10763,
+            "user": "ReagentSafetyInspector",
+            "main": "Gremory",
+            "body": "please stop speaking on behalf of us",
+            "score": 134,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181049400
+          },
+          {
+            "id": 10764,
+            "user": "CollarLinkWitness",
+            "main": "Grix",
+            "body": "i know you're doing this on purpose and it's still pissing me off",
+            "score": 88,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181049600
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181049200
+      },
+      {
+        "id": 10766,
+        "user": "BleedAndBelieve",
+        "main": "Grix",
+        "body": "The actual line is surprisingly vulnerable. He can appreciate something she made without trusting her again.",
+        "score": 70,
+        "replies": [
+          {
+            "id": 10996,
+            "user": "GrixDefenseLeague",
+            "main": "Grix",
+            "body": "Thank you. I don't want every conversation between them to be a joke about the lab. It could get really uncomfortable if she genuinely tries to apologize and he doesn't want to hear it.",
+            "score": 49,
+            "replies": [
+              {
+                "id": 10997,
+                "user": "GremoryLabEthics",
+                "main": "Gremory",
+                "body": "I can see that. I still want her to have the chance to change, but the brace shouldn't be the price of forgiveness.",
+                "score": 44,
+                "replies": [
+                  {
+                    "id": 10998,
+                    "user": "CollarLinkWitness",
+                    "main": "Grix",
+                    "body": "holy shit. did we actually agree on something",
+                    "score": 91,
+                    "replies": [
+                      {
+                        "id": 10999,
+                        "user": "GremoryLabEthics",
+                        "main": "Gremory",
+                        "body": "don't make it weird",
+                        "score": 72,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181794100
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181793450
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181792800
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181792150
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181049800
+      },
+      {
+        "id": 10767,
+        "user": "RiggedSinceDayOne",
+        "main": "Gremory",
+        "body": "",
+        "score": 17,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Gremory",
+              "caption": "ONE POSITIVE PRODUCT REVIEW"
+            }
+          ],
+          "footer": "",
+          "template": "court"
+        },
+        "createdAt": 1796181050000
+      }
+    ],
+    "votes": 351,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181049000,
+    "publishedAt": 1796181049000
+  },
+  {
+    "tab": "Late night Artea 7",
+    "sub": "NexusAgenda",
+    "author": "WestermarkLocal",
+    "title": "banami's companions should have an emergency contract clause",
+    "body": "Her own Data Bank says she makes generous promises before asking other people. Kallen packs twelve unused bandages and still somehow has to deal with this.",
+    "flair": "Catching strays",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "FREE LEAGUE TRIP PLANNING",
+      "items": [
+        {
+          "art": "Banami",
+          "caption": "WE CAN ABSOLUTELY HELP!"
+        },
+        {
+          "art": "Kallen",
+          "caption": "WHO THE HELL IS WE"
+        }
+      ],
+      "footer": "Fanon based on approved character descriptions."
+    },
+    "comments": [
+      {
+        "id": 10768,
+        "user": "BanamiTaxiService",
+        "main": "Banami",
+        "body": "she would offer to help YOU too you miserable bastards",
+        "score": 68,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181054200
+      },
+      {
+        "id": 10769,
+        "user": "Kallen2ndOpinion",
+        "main": "Kallen",
+        "body": "The medicine voice line made me smile. He clearly worries about her being far away.",
+        "score": 48,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181054400
+      },
+      {
+        "id": 10771,
+        "user": "APBudgetOffice",
+        "main": "Kallen",
+        "body": "the doctor's resource management extends to the family finances",
+        "score": 71,
+        "replies": [
+          {
+            "id": 10770,
+            "user": "TwentyPercentAndADream",
+            "main": "Banami",
+            "body": "paid departure irl",
+            "score": 112,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181054800
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181054600
+      },
+      {
+        "id": 10772,
+        "user": "WestermarkLocal",
+        "main": "Banami",
+        "body": "",
+        "score": 41,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Banami",
+              "caption": "UNAUTHORIZED VOLUNTEERING"
+            }
+          ],
+          "footer": "",
+          "template": "wanted"
+        },
+        "createdAt": 1796181055000
+      }
+    ],
+    "votes": 198,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181054000,
+    "publishedAt": 1796181054000
+  },
+  {
+    "tab": "Late night Artea 8",
+    "sub": "NexusLore",
+    "author": "ArchiveCartographer",
+    "title": "the freezing the door shut line is actually kind of sad",
+    "body": "Serre says she owes Delia her life more than once, but wants to be allowed to risk it occasionally. I keep thinking about what protection means to the two of them. For Delia an expedition can mean losing another person; for Serre it might mean giving up the entire reason she survived. That's my reading, anyway.",
+    "flair": "Lore",
+    "comments": [
+      {
+        "id": 10773,
+        "user": "NightshadeLoreNerd",
+        "main": "Delia",
+        "body": "This is the conflict I want explored. They have good reasons for their different priorities and it can still become controlling.",
+        "score": 83,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181059200
+      },
+      {
+        "id": 10774,
+        "user": "NotAnActualTC",
+        "main": "Serre",
+        "body": "serre fans need to accept that she can be a disaster to collaborate with. love her regardless",
+        "score": 52,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181059400
+      },
+      {
+        "id": 10777,
+        "user": "ColdShoulderElf",
+        "main": "Delia",
+        "body": "LOCK THAT DOOR QUEEN",
+        "score": -13,
+        "replies": [
+          {
+            "id": 10775,
+            "user": "FoggyGlasses",
+            "main": "Serre",
+            "body": "you are literally the reason she needs a window",
+            "score": 99,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181059800
+          },
+          {
+            "id": 10776,
+            "user": "CanopyCFO",
+            "main": "Delia",
+            "body": "windows are now subject to regional permit review",
+            "score": 76,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181060000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181059600
+      },
+      {
+        "id": 10778,
+        "user": "SerreWardrobe",
+        "main": "Serre",
+        "body": "I would love fanart of the two quietly working in the archive, before the next argument.",
+        "score": 34,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181060200
+      }
+    ],
+    "votes": 186,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181059000,
+    "publishedAt": 1796181059000
+  },
+  {
+    "tab": "Late night Artea 9",
+    "sub": "NexusAgenda",
+    "author": "NkwaMortgage",
+    "title": "genesis investors discovering the god has an energy budget",
+    "body": "Nsoromma's overview explicitly describes his Genesis abilities as limited by energy and control. I swear half of the powerscaling threads think he can just click 'delete universe'.",
+    "flair": "Agenda",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "GENESIS POWERSCALING",
+      "items": [
+        {
+          "art": "Nsoromma",
+          "caption": "ACTUAL BIO: ENERGY AND CONTROL LIMITS"
+        },
+        {
+          "art": "Nsoromma adult",
+          "caption": "FANDOM: INFINITE EVERYTHING"
+        }
+      ],
+      "footer": "Fictional fan exaggeration; no canon power ranking."
+    },
+    "comments": [
+      {
+        "id": 10779,
+        "user": "GenesisInvestmentTrust",
+        "main": "Nsoromma",
+        "body": "let me glaze in peace goddamn",
+        "score": 83,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181064200
+      },
+      {
+        "id": 10780,
+        "user": "EbanRecipient",
+        "main": "Nsoromma",
+        "body": "he literally talks about learning to decide where he goes. His agency is way more interesting than some universal power ranking.",
+        "score": 54,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181064400
+      },
+      {
+        "id": 10781,
+        "user": "SankofaStockholder",
+        "main": "Nsoromma",
+        "body": "when he finally hits sankofa i forgive every bad turn leading up to it",
+        "score": 41,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181064600
+      },
+      {
+        "id": 10783,
+        "user": "HalfOpenInterval",
+        "main": "Neutral",
+        "body": "The funny thing is his basic guarantees more Nkwa when solo. That's an actual mechanic worth talking about.",
+        "score": 23,
+        "replies": [
+          {
+            "id": 10782,
+            "user": "NkwaMortgage",
+            "main": "Nsoromma",
+            "body": "the investment has disclosed its risks and i accept them",
+            "score": 35,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181065000
+          },
+          {
+            "id": 10964,
+            "user": "NkwaMortgage",
+            "main": "Nsoromma",
+            "body": "At 20k Max HP, Threads' 16% coefficient gives 3200 raw Imaginary base per eligible trigger. One trigger per second per attacking ally is the important limit. You can't multiply that by every hit in a multi-hit animation.",
+            "score": 43,
+            "replies": [
+              {
+                "id": 10965,
+                "user": "GenesisInvestmentTrust",
+                "main": "Nsoromma",
+                "body": "but what if the hits look really impressive",
+                "score": 28,
+                "replies": [
+                  {
+                    "id": 10966,
+                    "user": "HalfOpenInterval",
+                    "main": "Neutral",
+                    "body": "then you have impressive hits and the same trigger limit",
+                    "score": 72,
+                    "replies": [
+                      {
+                        "id": 10967,
+                        "user": "SankofaStockholder",
+                        "main": "Nsoromma",
+                        "body": "People keep arguing solo versus team as if he's getting the same sources of Nkwa in both. The solo guarantee matters; team buffs and allied triggers matter too.",
+                        "score": 48,
+                        "replies": [
+                          {
+                            "id": 10968,
+                            "user": "BumwatchArtea",
+                            "main": "Neutral",
+                            "body": "we were promised the cancellation of the dissertation and got divine statistics instead",
+                            "score": 78,
+                            "replies": [],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181773950
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181773300
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181772650
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181772000
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181771350
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181064800
+      }
+    ],
+    "votes": 239,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181064000,
+    "publishedAt": 1796181064000
+  },
+  {
+    "tab": "Late night Artea 10",
+    "sub": "NexusTheorycrafting",
+    "author": "BleedAndBelieve",
+    "title": "grix's skill 2 can apply bleed without breaking the enemy btw",
+    "body": "For people picking up Grix: hit one applies Physical Break Bleed without actually causing a Break. When the target is already Bleeding, the final hit triggers an immediate tick and keeps the duration. This is why setting up the target matters for his other attacks.",
+    "flair": "Gameplay",
+    "comments": [
+      {
+        "id": 10784,
+        "user": "CollarLinkWitness",
+        "main": "Grix",
+        "body": "also the other bleeding enemies get echoed by skill 1 if the primary is bleeding at cast start. that's the satisfying part",
+        "score": 45,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181069200
+      },
+      {
+        "id": 10785,
+        "user": "WeekendBetaTester",
+        "main": "Neutral",
+        "body": "oh THAT'S why my second target wasn't getting hit. i was attacking the wrong one first",
+        "score": 22,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181069400
+      },
+      {
+        "id": 10787,
+        "user": "QuarryTax",
+        "main": "Renault",
+        "body": "i know we fight a lot but thanks for this actually",
+        "score": 13,
+        "replies": [
+          {
+            "id": 10786,
+            "user": "BleedAndBelieve",
+            "main": "Grix",
+            "body": "np",
+            "score": 15,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181069800
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181069600
+      },
+      {
+        "id": 10788,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "this is the first useful post ive seen all evening",
+        "score": 38,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181070000
+      }
+    ],
+    "votes": 72,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181069000,
+    "publishedAt": 1796181069000
+  },
+  {
+    "tab": "Late night Artea 11",
+    "sub": "NexusFanart",
+    "author": "HanaeWardrobe",
+    "title": "outfits i'd draw if the fandom would stop making spreadsheets for five seconds",
+    "body": "Free League rainy-day outfits. Delia in an enormous winter coat. Planos with an equally enormous scarf. Asteria with a little embroidered carrying bag. I'm looking for character fashion prompts rather than kit buffs.",
+    "flair": "Art discussion",
+    "memeRecipe": {
+      "kind": "roster",
+      "title": "FANART OUTFIT CONCEPT BOARD",
+      "items": [
+        {
+          "art": "Banami",
+          "caption": "RAINY-DAY SCOUT"
+        },
+        {
+          "art": "Delia",
+          "caption": "WINTER LAYERS"
+        },
+        {
+          "art": "Planos",
+          "caption": "OVERSIZED SCARF"
+        },
+        {
+          "art": "Asteria",
+          "caption": "EMBROIDERED BAG"
+        }
+      ],
+      "footer": "Existing art used as reference; outfit concepts only."
+    },
+    "comments": [
+      {
+        "id": 10789,
+        "user": "SerreWardrobe",
+        "main": "Serre",
+        "body": "serre with ink stains all over her sleeves and a satchel full of papers please",
+        "score": 37,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181074200
+      },
+      {
+        "id": 10790,
+        "user": "AsteriaCalendarClub",
+        "main": "Asteria",
+        "body": "THE LITTLE BAG. please",
+        "score": 51,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181074400
+      },
+      {
+        "id": 10791,
+        "user": "NoEyesStillHits",
+        "main": "Planos",
+        "body": "my glorious scarf king",
+        "score": 23,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181074600
+      },
+      {
+        "id": 10792,
+        "user": "RiggedSinceDayOne",
+        "main": "Gremory",
+        "body": "gremory in civilian clothes with an obnoxious pair of sunglasses",
+        "score": 15,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181074800
+      },
+      {
+        "id": 10793,
+        "user": "HanaeWardrobe",
+        "main": "Hanae",
+        "body": "these are all going on the list",
+        "score": 28,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181075000
+      }
+    ],
+    "votes": 102,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181074000,
+    "publishedAt": 1796181074000
+  },
+  {
+    "tab": "Late night Artea 12",
+    "sub": "NexusAgenda",
+    "author": "BumwatchArtea",
+    "title": "breaking news: fourth renault dissertation has been cancelled",
+    "body": "the forum's recent guides are forming a coalition. if i see one more leaf economy debate before i see another normal human conversation i'm putting my phone in a drawer.",
+    "flair": "Fraudwatch",
+    "memeRecipe": {
+      "kind": "template",
+      "title": "PHD IN LEAF STUDIES",
+      "items": [
+        {
+          "art": "Renault",
+          "caption": "THE FOUR-LEAF UNIVERSITY OF ARTEA"
+        }
+      ],
+      "footer": "",
+      "template": "clown"
+    },
+    "comments": [
+      {
+        "id": 10796,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "you guys are obsessed with us",
+        "score": -16,
+        "replies": [
+          {
+            "id": 10794,
+            "user": "NormalAttackVictim",
+            "main": "Renault",
+            "body": "i am literally a renault main and im begging for another topic",
+            "score": 93,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181079400
+          },
+          {
+            "id": 10795,
+            "user": "NoEyesStillHits",
+            "main": "Planos",
+            "body": "finally a blind peer reviewer can contribute",
+            "score": 52,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181079600
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181079200
+      },
+      {
+        "id": 10798,
+        "user": "FourKarmaAndNoBitches",
+        "main": "Ipheion",
+        "body": "BEAD MATH THREAD TOMORROW",
+        "score": 87,
+        "replies": [
+          {
+            "id": 10797,
+            "user": "BumwatchArtea",
+            "main": "Neutral",
+            "body": "blocked",
+            "score": 134,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181080000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181079800
+      },
+      {
+        "id": 10799,
+        "user": "WeekendBetaTester",
+        "main": "Neutral",
+        "body": "i just want to go exploring man",
+        "score": 45,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181080200
+      },
+      {
+        "id": 10800,
+        "user": "HalfOpenInterval",
+        "main": "Neutral",
+        "body": "",
+        "score": 62,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Renault",
+              "caption": "HERE LIES THE FIFTH PROVISIONAL GUIDE"
+            }
+          ],
+          "footer": "",
+          "template": "gravestone"
+        },
+        "createdAt": 1796181080400
+      }
+    ],
+    "votes": 422,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181079000,
+    "publishedAt": 1796181079000
+  },
+  {
+    "tab": "Artea after hours 1",
+    "sub": "NexusLore",
+    "author": "ArchiveCartographer",
+    "title": "Noue has read Serre's research. She apparently hasn't met him. Please give me this quest.",
+    "body": "Data Bank: Noue, About Serre: Unfamiliar. He expects his collar to be the first thing she notices, and thinks she has good reason. I want a joint investigation in which neither trusts the other's institution. My pitch (NOT announced content): an incomplete map of the Eclipse ruins contradicts an old Dictum record. Serre needs access to the record; Noue has to decide whether to challenge the official account. Let them actually disagree about what counts as evidence.",
+    "flair": "Quest concept",
+    "comments": [
+      {
+        "id": 10803,
+        "user": "NoueConfessional",
+        "main": "Noue",
+        "body": "He acknowledges the problem before even meeting her. That is a nice detail. I don't want the eventual quest to reward him with instant forgiveness for being polite.",
+        "score": 62,
+        "replies": [
+          {
+            "id": 10801,
+            "user": "FoggyGlasses",
+            "main": "Serre",
+            "body": "she would spend the first ten minutes making sure the archive hadn't been conveniently edited",
+            "score": 47,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181587200
+          },
+          {
+            "id": 10802,
+            "user": "MrSanctuary",
+            "main": "Noue",
+            "body": "good. make him work for the trust",
+            "score": 34,
+            "replies": [
+              {
+                "id": 10885,
+                "user": "FoggyGlasses",
+                "main": "Serre",
+                "body": "the actual question is whether he'd hand her evidence that makes his own church look worse. Saying sorry is the cheap part.",
+                "score": 53,
+                "replies": [
+                  {
+                    "id": 10886,
+                    "user": "MrSanctuary",
+                    "main": "Noue",
+                    "body": "If he hides it because he's worried how she'll react I'm gonna be so disappointed. That's exactly the behavior he needs to confront.",
+                    "score": 42,
+                    "replies": [
+                      {
+                        "id": 10887,
+                        "user": "NoueConfessional",
+                        "main": "Noue",
+                        "body": "And she should be allowed to reject the apology even if he does everything right. I don't want him to have to earn a collectible Forgiveness From Woman token.",
+                        "score": 68,
+                        "replies": [
+                          {
+                            "id": 10888,
+                            "user": "CanopyCFO",
+                            "main": "Delia",
+                            "body": "we will require a second copy of the documents for our records",
+                            "score": 19,
+                            "replies": [
+                              {
+                                "id": 10889,
+                                "user": "WestermarkLocal",
+                                "main": "Banami",
+                                "body": "YOU AGAIN. let me through the woods.",
+                                "score": 47,
+                                "replies": [],
+                                "time": 0,
+                                "pinned": false,
+                                "createdAt": 1796181722600
+                              }
+                            ],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181721950
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181721300
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181720650
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181720000
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181587300
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181587100
+      },
+      {
+        "id": 10804,
+        "user": "NightshadeLoreNerd",
+        "main": "Delia",
+        "body": "Delia should be allowed to object to that expedition for reasons beyond being protective of Serre. Those records could affect other survivors.",
+        "score": 45,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181587400
+      },
+      {
+        "id": 10805,
+        "user": "EclipseTaxpayer",
+        "main": "Serre",
+        "body": "if they make me fetch three pieces of paper and fight a slime i'm going to lose my fucking mind",
+        "score": 104,
+        "replies": [
+          {
+            "id": 10890,
+            "user": "ArchiveCartographer",
+            "main": "Serre",
+            "body": "I'd rather have the quest end with an unresolved discrepancy than a boss conveniently confessing to everything.",
+            "score": 32,
+            "replies": [
+              {
+                "id": 10891,
+                "user": "EclipseTaxpayer",
+                "main": "Serre",
+                "body": "you have no idea how much i would pay for a quest objective that just says ask a better question",
+                "score": 46,
+                "replies": [
+                  {
+                    "id": 10892,
+                    "user": "BumwatchArtea",
+                    "main": "Neutral",
+                    "body": "objective failed: reddit user unable to ask a better question",
+                    "score": 61,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181724550
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181723900
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181723250
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181587500
+      },
+      {
+        "id": 10806,
+        "user": "DataBankIntern",
+        "main": "Neutral",
+        "body": "Important distinction: the line establishes that he has read some of her work. It doesn't establish that he's already investigated Eclipse or knows what happened there.",
+        "score": 29,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181587600
+      },
+      {
+        "id": 10807,
+        "user": "ZoneApologist",
+        "main": "Serre",
+        "body": "",
+        "score": 38,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "CARTOGRAPHER VS THE ARCHIVE",
+          "items": [
+            {
+              "art": "Serre",
+              "caption": "SOURCE?"
+            }
+          ],
+          "footer": "",
+          "template": "court"
+        },
+        "createdAt": 1796181587700
+      }
+    ],
+    "votes": 204,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181587000,
+    "publishedAt": 1796181587000
+  },
+  {
+    "tab": "Artea after hours 2",
+    "sub": "NexusLore",
+    "author": "NoEyesStillHits",
+    "title": "why does no one talk about Planos calling her Sweet Moyin",
+    "body": "His About Xie Moyin: Affectionate Suspicion line is incredible. He thinks her apparent devotion might involve taking something apart, and still enjoys her company. I want the two of them in a quest where the player slowly realizes both of them know more about a missing manuscript than they're saying. This is a theory/pitch, not a leak.",
+    "flair": "Lore",
+    "comments": [
+      {
+        "id": 10808,
+        "user": "DebtNation",
+        "main": "Xie Moyin",
+        "body": "everyone hears the affectionate part. i'm fascinated by the fact that he recognizes the act and keeps her company anyway",
+        "score": 76,
+        "replies": [
+          {
+            "id": 10893,
+            "user": "NoEyesStillHits",
+            "main": "Planos",
+            "body": "exactly! he chooses to be around her knowing she's probably hiding something. I want to know what his boundary actually is.",
+            "score": 49,
+            "replies": [
+              {
+                "id": 10894,
+                "user": "DebtNation",
+                "main": "Xie Moyin",
+                "body": "What I don't want is him being the one special person who makes all her schemes disappear. Let him get angry at her if she crosses a line.",
+                "score": 56,
+                "replies": [
+                  {
+                    "id": 10895,
+                    "user": "ShipTaxCollector",
+                    "main": "Malcoda",
+                    "body": "enemies to mutual suspicion to whatever the fuck this is",
+                    "score": 93,
+                    "replies": [
+                      {
+                        "id": 10896,
+                        "user": "FrenzyFingerPain",
+                        "main": "Xie Moyin",
+                        "body": "we've invented a relationship status called pending investigation",
+                        "score": 72,
+                        "replies": [
+                          {
+                            "id": 10897,
+                            "user": "BladeWithoutSight",
+                            "main": "Planos",
+                            "body": "",
+                            "score": 38,
+                            "replies": [],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181727800,
+                            "memeRecipe": {
+                              "kind": "template",
+                              "template": "court",
+                              "title": "",
+                              "footer": "",
+                              "items": [
+                                {
+                                  "art": "Planos",
+                                  "caption": "I CANNOT CONFIRM OR DENY THE ALLEGATIONS"
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181727150
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181726500
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181725850
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181725200
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181590100
+      },
+      {
+        "id": 10811,
+        "user": "BladeWithoutSight",
+        "main": "Planos",
+        "body": "the guy who hates conditional freedom voluntarily befriends someone who talks about hunters gaining their prey's confidence. that contrast is so good",
+        "score": 57,
+        "replies": [
+          {
+            "id": 10809,
+            "user": "DebtCollector_200",
+            "main": "Xie Moyin",
+            "body": "you are cooking",
+            "score": 35,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181590300
+          },
+          {
+            "id": 10810,
+            "user": "ShipTaxCollector",
+            "main": "Malcoda",
+            "body": "i'm choosing to be insufferable about them until the next story drops",
+            "score": 88,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181590400
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181590200
+      },
+      {
+        "id": 10812,
+        "user": "FrenzyFingerPain",
+        "main": "Xie Moyin",
+        "body": "there is no reciprocal line for him in her current visible set. i'm starving here",
+        "score": 44,
+        "replies": [
+          {
+            "id": 10898,
+            "user": "DataBankIntern",
+            "main": "Neutral",
+            "body": "That absence is interesting, but I wouldn't read it as proof she doesn't care about him. The visible voice collection isn't a complete inventory of every relationship.",
+            "score": 36,
+            "replies": [
+              {
+                "id": 10899,
+                "user": "FrenzyFingerPain",
+                "main": "Xie Moyin",
+                "body": "i know. im just a starving consumer with a shopping cart and no groceries",
+                "score": 81,
+                "replies": [
+                  {
+                    "id": 10900,
+                    "user": "NoEyesStillHits",
+                    "main": "Planos",
+                    "body": "our grocery store has six arrows and a blindfold",
+                    "score": 42,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181729750
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181729100
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181728450
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181590500
+      },
+      {
+        "id": 10813,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "the blind man sees through her better than the fandom",
+        "score": 127,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181590600
+      },
+      {
+        "id": 10814,
+        "user": "NoEyesStillHits",
+        "main": "Planos",
+        "body": "",
+        "score": 52,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "comparison",
+          "title": "ROAD TRIP PARTNERS",
+          "items": [
+            {
+              "art": "Planos",
+              "caption": "ENJOYING THE COMPANY"
+            },
+            {
+              "art": "Xie Moyin",
+              "caption": "DEFINITELY A NORMAL BOOK"
+            }
+          ],
+          "footer": "Fanon, not a canon scene."
+        },
+        "createdAt": 1796181590700
+      }
+    ],
+    "votes": 248,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181590000,
+    "publishedAt": 1796181590000
+  },
+  {
+    "tab": "Artea after hours 3",
+    "sub": "NexusLore",
+    "author": "AstarteFrontline",
+    "title": "Astarte's line about Lua is a whole political subplot waiting to happen",
+    "body": "About Princess Lua: she refuses to let a child's ambitions determine Qinglin's safety, while acknowledging Lua can negotiate. Imagine an optional diplomatic story where a requested passage through Qinglin forces Lua to offer genuine concessions instead of relying on status. No crowned-child destiny speech, please. I want to see the actual bargain.",
+    "flair": "Quest concept",
+    "comments": [
+      {
+        "id": 10815,
+        "user": "LuasLegalGuardian",
+        "main": "Lua",
+        "body": "Lua keeping a record of her siblings' contradictory claims to the throne tells me she would at least come prepared.",
+        "score": 45,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181593100
+      },
+      {
+        "id": 10818,
+        "user": "TrespassOnMyLawn",
+        "main": "Astarte",
+        "body": "Astarte likes treaties because they're cheaper than battles. She also makes a point of ensuring the other side knows how fucked they'd be for breaking one. This pairing is PERFECT.",
+        "score": 65,
+        "replies": [
+          {
+            "id": 10816,
+            "user": "LittleMissCannon",
+            "main": "Lua",
+            "body": "the princess offers one pastry and two cannons",
+            "score": 52,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181593300
+          },
+          {
+            "id": 10817,
+            "user": "RetaliationLobby",
+            "main": "Astarte",
+            "body": "the general declines your offer",
+            "score": 71,
+            "replies": [
+              {
+                "id": 10901,
+                "user": "LittleMissCannon",
+                "main": "Lua",
+                "body": "fine. TWO pastries.",
+                "score": 46,
+                "replies": [
+                  {
+                    "id": 10902,
+                    "user": "BalthazarsUnion",
+                    "main": "Lua",
+                    "body": "those are from the staff break room",
+                    "score": 77,
+                    "replies": [
+                      {
+                        "id": 10903,
+                        "user": "LuasLegalGuardian",
+                        "main": "Lua",
+                        "body": "the princess will compensate you at a later date",
+                        "score": 12,
+                        "replies": [
+                          {
+                            "id": 10904,
+                            "user": "TheRealCarryIsRent",
+                            "main": "Malcoda",
+                            "body": "I see a financing opportunity.",
+                            "score": 55,
+                            "replies": [
+                              {
+                                "id": 10905,
+                                "user": "GoldLeafScholar",
+                                "main": "Malcoda",
+                                "body": "how did we get Malcoda involved in a Qinglin border negotiation",
+                                "score": 43,
+                                "replies": [
+                                  {
+                                    "id": 10906,
+                                    "user": "WestermarkLocal",
+                                    "main": "Banami",
+                                    "body": "he owns the fucking table they're negotiating on",
+                                    "score": 90,
+                                    "replies": [],
+                                    "time": 0,
+                                    "pinned": false,
+                                    "createdAt": 1796181733650
+                                  }
+                                ],
+                                "time": 0,
+                                "pinned": false,
+                                "createdAt": 1796181733000
+                              }
+                            ],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181732350
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181731700
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181731050
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181730400
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181593400
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181593200
+      },
+      {
+        "id": 10819,
+        "user": "GoldLeafScholar",
+        "main": "Malcoda",
+        "body": "I'd want an actual local Qinglin interest represented in negotiations. Astarte's obligations should matter even when the royal family is entertaining.",
+        "score": 36,
+        "replies": [
+          {
+            "id": 10907,
+            "user": "AstarteFrontline",
+            "main": "Astarte",
+            "body": "Yes! A merchant worried about a closed trade route and a farmer worried about troops on the road could want completely different outcomes.",
+            "score": 35,
+            "replies": [
+              {
+                "id": 10908,
+                "user": "TrespassOnMyLawn",
+                "main": "Astarte",
+                "body": "and if the general chooses the option that frightens everyone into cooperating i want the story to show the consequences later",
+                "score": 40,
+                "replies": [
+                  {
+                    "id": 10909,
+                    "user": "CrownOfAshes",
+                    "main": "Vega",
+                    "body": "can we have one regional thread where diplomacy doesn't end in my faction getting called an international incident",
+                    "score": -4,
+                    "replies": [
+                      {
+                        "id": 10910,
+                        "user": "RetaliationLobby",
+                        "main": "Astarte",
+                        "body": "read the room commander",
+                        "score": 44,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181736250
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181735600
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181734950
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181734300
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181593500
+      },
+      {
+        "id": 10820,
+        "user": "BalthazarsUnion",
+        "main": "Lua",
+        "body": "let the employees read the damn contract before she signs it",
+        "score": 84,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181593600
+      }
+    ],
+    "votes": 163,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181593000,
+    "publishedAt": 1796181593000
+  },
+  {
+    "tab": "Artea after hours 4",
+    "sub": "NexusLore",
+    "author": "WestermarkLocal",
+    "title": "the unpaid wardrobe incident deserves a commission",
+    "body": "Renault's About Banami: An Expensive Conscience says they were already carrying a wardrobe before she admitted there was no payment. Banami's Being Helpful line actually admits Renault complained about this. Fan quest pitch: start with a paid delivery and have the scout volunteer the pair for a detour to help a stranded family. The dilemma should be about how they honor their commitments and who bears the cost, not whether Renault is secretly evil.",
+    "flair": "Quest concept",
+    "comments": [
+      {
+        "id": 10823,
+        "user": "CloverLeafCasino",
+        "main": "Renault",
+        "body": "my man's opening line literally says travel expenses are separate. she knew what she was getting into",
+        "score": 56,
+        "replies": [
+          {
+            "id": 10821,
+            "user": "BanamiTaxiService",
+            "main": "Banami",
+            "body": "he also admits sometimes people are right to call him selfish. you guys selectively read everything",
+            "score": 44,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181596200
+          },
+          {
+            "id": 10822,
+            "user": "QuarryTax",
+            "main": "Renault",
+            "body": "yes and she is learning to ask first. both of them can grow",
+            "score": 39,
+            "replies": [
+              {
+                "id": 10911,
+                "user": "CloverLeafCasino",
+                "main": "Renault",
+                "body": "i actually agree. i just get sick of the idea that wanting to get paid is a character defect",
+                "score": 41,
+                "replies": [
+                  {
+                    "id": 10912,
+                    "user": "BanamiTaxiService",
+                    "main": "Banami",
+                    "body": "Fair. I think the funny part of the line is that he was already helping by the time he found out.",
+                    "score": 63,
+                    "replies": [
+                      {
+                        "id": 10913,
+                        "user": "Kallen2ndOpinion",
+                        "main": "Kallen",
+                        "body": "That's why I like their dynamic. He has reasons to object to her behavior and still sticks around.",
+                        "score": 38,
+                        "replies": [
+                          {
+                            "id": 10914,
+                            "user": "CasinoMain",
+                            "main": "Renault",
+                            "body": "delete this wholesome thread before the grix mains find it",
+                            "score": 54,
+                            "replies": [
+                              {
+                                "id": 10915,
+                                "user": "CollarLinkWitness",
+                                "main": "Grix",
+                                "body": "",
+                                "score": 62,
+                                "replies": [],
+                                "time": 0,
+                                "pinned": false,
+                                "createdAt": 1796181739500,
+                                "memeRecipe": {
+                                  "kind": "template",
+                                  "template": "wanted",
+                                  "title": "",
+                                  "footer": "",
+                                  "items": [
+                                    {
+                                      "art": "Renault",
+                                      "caption": "SUSPECT FOUND DOING ONE GOOD DEED"
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181738850
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181738200
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181737550
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181736900
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181596300
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181596100
+      },
+      {
+        "id": 10824,
+        "user": "Kallen2ndOpinion",
+        "main": "Kallen",
+        "body": "A simple ordinary commission would give them breathing room between world-ending plots.",
+        "score": 31,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181596400
+      },
+      {
+        "id": 10825,
+        "user": "TwentyPercentAndADream",
+        "main": "Banami",
+        "body": "put the wardrobe in the actual map. let me inspect it. i need closure",
+        "score": 92,
+        "replies": [
+          {
+            "id": 10916,
+            "user": "WestermarkLocal",
+            "main": "Banami",
+            "body": "interact with wardrobe: open / close / carry",
+            "score": 47,
+            "replies": [
+              {
+                "id": 10917,
+                "user": "TwentyPercentAndADream",
+                "main": "Banami",
+                "body": "achievement: compensation pending",
+                "score": 96,
+                "replies": [
+                  {
+                    "id": 10918,
+                    "user": "APBudgetOffice",
+                    "main": "Kallen",
+                    "body": "achievement reward: the wardrobe",
+                    "score": 71,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181741450
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181740800
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181740150
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181596500
+      },
+      {
+        "id": 10826,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "",
+        "score": 52,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Banami",
+              "caption": "UNPAID MOVING SERVICES"
+            }
+          ],
+          "footer": "",
+          "template": "wanted"
+        },
+        "createdAt": 1796181596600
+      }
+    ],
+    "votes": 178,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181596000,
+    "publishedAt": 1796181596000
+  },
+  {
+    "tab": "Artea after hours 5",
+    "sub": "NexusLore",
+    "author": "FuinWitness",
+    "title": "Canghe is a person to Ipheion, apparently, and I adore that",
+    "body": "The Crane voice line asks you to complain directly to Canghe if he steals food from your plate. Pair that with Inherited Wisdom, where Ipheion says he has to take responsibility for what he still believes. I'd enjoy a Kunlun side story about a teaching he has to reconsider outside the mountain. No secret god reveal required. Let Canghe be an independent companion rather than a convenient plot device.",
+    "flair": "Lore",
+    "comments": [
+      {
+        "id": 10827,
+        "user": "DoTDoesNotCrit",
+        "main": "Ipheion",
+        "body": "the ad greeting line is genuinely funny too. He isn't stupid. He just sees no reason to stop being courteous.",
+        "score": 79,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181599100
+      },
+      {
+        "id": 10829,
+        "user": "FourKarmaAndNoBitches",
+        "main": "Ipheion",
+        "body": "CANGHE HAS LEGAL PERSONHOOD IN MY HEART",
+        "score": 98,
+        "replies": [
+          {
+            "id": 10828,
+            "user": "BumwatchArtea",
+            "main": "Neutral",
+            "body": "your crane owes me a fucking sandwich",
+            "score": 73,
+            "replies": [
+              {
+                "id": 10923,
+                "user": "FuinWitness",
+                "main": "Ipheion",
+                "body": "file a complaint with the bird then",
+                "score": 68,
+                "replies": [
+                  {
+                    "id": 10924,
+                    "user": "BumwatchArtea",
+                    "main": "Neutral",
+                    "body": "he cannot fucking read",
+                    "score": 72,
+                    "replies": [
+                      {
+                        "id": 10925,
+                        "user": "NoEyesStillHits",
+                        "main": "Planos",
+                        "body": "neither can i and i have a whole academic career on this sub",
+                        "score": 89,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181746000
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181745350
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181744700
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181599300
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181599200
+      },
+      {
+        "id": 10830,
+        "user": "MrSanctuary",
+        "main": "Noue",
+        "body": "A conversation between Ipheion and Noue about inherited teachings would be interesting as an imagined pairing, considering their different backgrounds. I don't think the released lines establish they've met.",
+        "score": 37,
+        "replies": [
+          {
+            "id": 10919,
+            "user": "FuinWitness",
+            "main": "Ipheion",
+            "body": "I'd especially like a conversation where they disagree on what keeping faith means. Ipheion doesn't have to be a naive innocent just because he's pleasant.",
+            "score": 52,
+            "replies": [
+              {
+                "id": 10920,
+                "user": "NoueConfessional",
+                "main": "Noue",
+                "body": "And Noue doesn't need to become his teacher. They're both adults with their own traditions. Please let them learn something from each other.",
+                "score": 43,
+                "replies": [
+                  {
+                    "id": 10921,
+                    "user": "FourKarmaAndNoBitches",
+                    "main": "Ipheion",
+                    "body": "can the crane be in charge of moderating",
+                    "score": 64,
+                    "replies": [
+                      {
+                        "id": 10922,
+                        "user": "MrSanctuary",
+                        "main": "Noue",
+                        "body": "",
+                        "score": 28,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181744050,
+                        "memeRecipe": {
+                          "kind": "template",
+                          "template": "court",
+                          "title": "",
+                          "footer": "",
+                          "items": [
+                            {
+                              "art": "Noue",
+                              "caption": "THE WITNESS HAS STOLEN MY LUNCH"
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181743400
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181742750
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181742100
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181599400
+      },
+      {
+        "id": 10831,
+        "user": "NightshadeLoreNerd",
+        "main": "Delia",
+        "body": "Could show how ordinary people practice tradition away from its place of origin. I'd read the hell out of that.",
+        "score": 41,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181599500
+      }
+    ],
+    "votes": 141,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181599000,
+    "publishedAt": 1796181599000
+  },
+  {
+    "tab": "Artea after hours 6",
+    "sub": "NexusLore",
+    "author": "EbanRecipient",
+    "title": "the empty house line is doing more for Nsoromma than the powerscaling threads",
+    "body": "About the Woman Who Fed Him: he remembers sitting near her, returning to find the house empty, and disliking that. About the First Villagers also establishes that they started asking him to fix things after offering food and shelter. Does he associate affection with being useful? That's an interpretation, but I'd love a small quest about what he chooses to do when nobody is asking him for a miracle.",
+    "flair": "Lore",
+    "comments": [
+      {
+        "id": 10832,
+        "user": "SankofaStockholder",
+        "main": "Nsoromma",
+        "body": "The greeting where he says he likes the name the villagers gave him fits that. He sounds like he's forming attachments on his own terms.",
+        "score": 54,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181602100
+      },
+      {
+        "id": 10833,
+        "user": "GenesisInvestmentTrust",
+        "main": "Nsoromma",
+        "body": "okay fine this is more interesting than another tier list",
+        "score": 29,
+        "replies": [
+          {
+            "id": 10930,
+            "user": "SankofaStockholder",
+            "main": "Nsoromma",
+            "body": "I was expecting you to come in here with a damage screenshot again.",
+            "score": 21,
+            "replies": [
+              {
+                "id": 10931,
+                "user": "GenesisInvestmentTrust",
+                "main": "Nsoromma",
+                "body": "im capable of reading i just choose not to most days",
+                "score": 61,
+                "replies": [
+                  {
+                    "id": 10932,
+                    "user": "BumwatchArtea",
+                    "main": "Neutral",
+                    "body": "character development",
+                    "score": 75,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181750550
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181749900
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181749250
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181602200
+      },
+      {
+        "id": 10835,
+        "user": "NkwaMortgage",
+        "main": "Nsoromma",
+        "body": "a god who has to learn that people can leave without him being responsible. damn.",
+        "score": 62,
+        "replies": [
+          {
+            "id": 10834,
+            "user": "DataBankIntern",
+            "main": "Neutral",
+            "body": "Worth preserving the uncertainty about the woman's fate. Empty house alone doesn't tell us what happened.",
+            "score": 48,
+            "replies": [
+              {
+                "id": 10926,
+                "user": "NkwaMortgage",
+                "main": "Nsoromma",
+                "body": "agreed. the feeling of being left behind is enough. i don't want that woman to turn into a secret cosmic entity either",
+                "score": 52,
+                "replies": [
+                  {
+                    "id": 10927,
+                    "user": "GodEngineLeaker",
+                    "main": "Asteria",
+                    "body": "but what if the house was the first manifestation of Abode Santann",
+                    "score": -9,
+                    "replies": [
+                      {
+                        "id": 10928,
+                        "user": "EbanRecipient",
+                        "main": "Nsoromma",
+                        "body": "she fed him. it was a house. please eat a vegetable",
+                        "score": 108,
+                        "replies": [
+                          {
+                            "id": 10929,
+                            "user": "Timeline.exe",
+                            "main": "Asteria",
+                            "body": "i am sorry on behalf of the conspiracy department",
+                            "score": 49,
+                            "replies": [],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181748600
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181747950
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181747300
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181746650
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181602400
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181602300
+      },
+      {
+        "id": 10836,
+        "user": "EbanRecipient",
+        "main": "Nsoromma",
+        "body": "exactly. no need to invent a tragedy to make the memory meaningful",
+        "score": 36,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181602500
+      }
+    ],
+    "votes": 157,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181602000,
+    "publishedAt": 1796181602000
+  },
+  {
+    "tab": "Artea after hours 7",
+    "sub": "NexusTheorycrafting",
+    "author": "RienInputBuffer",
+    "title": "Iai is four separate payments. Stop treating Q as a one-button nuke.",
+    "body": "Rien's Iai costs 28 Energy at the start of each stage, so the full sequence requires 112 Energy in gross payments. You can earn Energy between stages. Nōtō gives 18 Energy and Charged Edge for two natural turns; Cross Slash '88 also gives 18. Frame Cut gives 12 on a resolved ordinary hit. Suggested conditional sequence: prepare Nōtō, open Iai when affordable, use the appropriate Kata/Skill inputs to rebuild Energy, then continue the queued stages. Save No Continue for a broken target if it can be arranged without losing the useful opportunity. This is a kit-derived rotation suggestion, not a measured optimal loop.",
+    "flair": "Rotation help",
+    "comments": [
+      {
+        "id": 10837,
+        "user": "IaiStepFour",
+        "main": "Rien",
+        "body": "the chain survives a wave transition too. i didn't realize that when first reading her kit",
+        "score": 58,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181605100
+      },
+      {
+        "id": 10838,
+        "user": "KataAccounting",
+        "main": "Rien",
+        "body": "4 Energy back after the final hit, 8 if all four stages complete within one natural-turn interval. Do not subtract that from the amount you need to start the last stage.",
+        "score": 41,
+        "replies": [
+          {
+            "id": 10933,
+            "user": "PleaseFixMyKata",
+            "main": "Rien",
+            "body": "wait. so if i'm at 24 before the fourth stage the refund doesn't help at all",
+            "score": 45,
+            "replies": [
+              {
+                "id": 10934,
+                "user": "KataAccounting",
+                "main": "Rien",
+                "body": "Correct. You pay 28 to start that stage. The refund happens later. Plan an energy-generating action before it if needed.",
+                "score": 54,
+                "replies": [
+                  {
+                    "id": 10935,
+                    "user": "PleaseFixMyKata",
+                    "main": "Rien",
+                    "body": "oh. OH. fuck",
+                    "score": 94,
+                    "replies": [
+                      {
+                        "id": 10936,
+                        "user": "RienInputBuffer",
+                        "main": "Rien",
+                        "body": "we got another one",
+                        "score": 48,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181753150
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181752500
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181751850
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181751200
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181605200
+      },
+      {
+        "id": 10840,
+        "user": "PleaseFixMyKata",
+        "main": "Rien",
+        "body": "so when i have 27 energy i'm not bugged i'm just poor",
+        "score": 96,
+        "replies": [
+          {
+            "id": 10839,
+            "user": "EnergyIsNotFree",
+            "main": "Rien",
+            "body": "welcome to vectra",
+            "score": 67,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181605400
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181605300
+      },
+      {
+        "id": 10841,
+        "user": "HalfOpenInterval",
+        "main": "Neutral",
+        "body": "P2 copies at 30% damage and doesn't earn Energy/SP or Toughness. Don't count its copied hits as extra inputs for resource generation.",
+        "score": 32,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181605500
+      },
+      {
+        "id": 10842,
+        "user": "RienComboSurvivor",
+        "main": "Rien",
+        "body": "Would be interested in whether waiting for break loses more than it gains on a short wave. No Continue gets a benefit but a dead wave is a dead wave.",
+        "score": 24,
+        "replies": [
+          {
+            "id": 10937,
+            "user": "EnergyIsNotFree",
+            "main": "Rien",
+            "body": "I also don't want to hold everything for No Continue and then enter the next wave with all the little targets dead already.",
+            "score": 32,
+            "replies": [
+              {
+                "id": 10938,
+                "user": "IaiStepFour",
+                "main": "Rien",
+                "body": "Right. The break bonus is a reason to look at the current board, not a mandatory condition to finish Iai.",
+                "score": 40,
+                "replies": [
+                  {
+                    "id": 10939,
+                    "user": "RienComboSurvivor",
+                    "main": "Rien",
+                    "body": "I'm going to try spending stage 4 earlier next time. The tooltip finally makes sense to me.",
+                    "score": 27,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181755100
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181754450
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181753800
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181605600
+      }
+    ],
+    "votes": 167,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181605000,
+    "publishedAt": 1796181605000
+  },
+  {
+    "tab": "Artea after hours 8",
+    "sub": "NexusTheorycrafting",
+    "author": "SolarFlareDefender",
+    "title": "Planos: when do you actually press Ult instead of hoarding Radiance?",
+    "body": "At 40–74 Radiance, Grounded Verdict spends 40 and deals 360% ATK AoE with +20% against Glint-marked enemies, keeping Glints. At 75+ the mode changes to Solar Flare, spending the entire gauge for 240% ATK AoE and a three-turn buff/form. Exactly 100 extends it to four turns and adds more detonation damage. My working approach: mark enemies with Thermal Rise or Glintfall; activate Solar Halo when allies can actually attack marked targets; use Vanishing Point when detonating is useful. For short fights consider taking the early Verdict instead of waiting for 100. For wave chains Solar-Lunge's kill behavior may justify waiting. Anyone have a preferred threshold by encounter?",
+    "flair": "Rotation discussion",
+    "comments": [
+      {
+        "id": 10843,
+        "user": "GlintAccountant",
+        "main": "Planos",
+        "body": "Halo is up to 3 arrows per Planos natural turn, once per allied offensive action. Six hits on a Basic aren't six Halo triggers.",
+        "score": 44,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181608100
+      },
+      {
+        "id": 10844,
+        "user": "NoEyesStillHits",
+        "main": "Planos",
+        "body": "i see 100 and my neurons activate. please do not take this away from me",
+        "score": 92,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181608200
+      },
+      {
+        "id": 10845,
+        "user": "BladeWithoutSight",
+        "main": "Planos",
+        "body": "For a lone boss, the first eligible Halo arrow between Planos turns also returns 4 Radiance. Still, Solar-Lunge can't chain kills on a single living boss.",
+        "score": 38,
+        "replies": [
+          {
+            "id": 10945,
+            "user": "BladeWithoutSight",
+            "main": "Planos",
+            "body": "Actually the same reasoning is why I'd distinguish a lone boss with no summons from a boss that spawns killable adds. Those are different encounters for Solar-Lunge.",
+            "score": 28,
+            "replies": [
+              {
+                "id": 10946,
+                "user": "SolarFlareDefender",
+                "main": "Planos",
+                "body": "good point. a fixed rotation for every boss is probably the wrong question.",
+                "score": 27,
+                "replies": [
+                  {
+                    "id": 10947,
+                    "user": "NoEyesStillHits",
+                    "main": "Planos",
+                    "body": "my rotation is to find more enemies",
+                    "score": 39,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181760300
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181759650
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181759000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181608300
+      },
+      {
+        "id": 10847,
+        "user": "ActuallyReadsKits",
+        "main": "Neutral",
+        "body": "Raw multiplier sanity check: against a marked enemy, Grounded Verdict's 360% x 1.2 = 432% before other modifiers if the stated increase is applied multiplicatively to its base. That's initial cast only, not a comparison with a full Solar Flare window.",
+        "score": 27,
+        "replies": [
+          {
+            "id": 10846,
+            "user": "SolarFlareDefender",
+            "main": "Planos",
+            "body": "this is the distinction i was looking for. burst now vs value later",
+            "score": 19,
+            "replies": [
+              {
+                "id": 10940,
+                "user": "GlintAccountant",
+                "main": "Planos",
+                "body": "For a theoretical 2000 ATK, 432% is 8640 raw base per marked target under that multiplier assumption. No defense, resist, crit or other damage bonuses accounted for.",
+                "score": 31,
+                "replies": [
+                  {
+                    "id": 10941,
+                    "user": "SolarFlareDefender",
+                    "main": "Planos",
+                    "body": "And the 240% transformation hit alone doesn't tell us the rest of Solar Flare's damage. That's why I'm reluctant to call one mode strictly better.",
+                    "score": 39,
+                    "replies": [
+                      {
+                        "id": 10942,
+                        "user": "NoEyesStillHits",
+                        "main": "Planos",
+                        "body": "all i heard was my goat does 8640 things",
+                        "score": 55,
+                        "replies": [
+                          {
+                            "id": 10943,
+                            "user": "ActuallyReadsKits",
+                            "main": "Neutral",
+                            "body": "please do not put that on a chart",
+                            "score": 48,
+                            "replies": [
+                              {
+                                "id": 10944,
+                                "user": "CasinoMain",
+                                "main": "Renault",
+                                "body": "",
+                                "score": 62,
+                                "replies": [],
+                                "time": 0,
+                                "pinned": false,
+                                "createdAt": 1796181758350,
+                                "memeRecipe": {
+                                  "kind": "template",
+                                  "template": "podium",
+                                  "title": "",
+                                  "footer": "",
+                                  "items": [
+                                    {
+                                      "art": "Renault",
+                                      "caption": "8640 THINGS PER SECOND"
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181757700
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181757050
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181756400
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181755750
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181608500
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181608400
+      },
+      {
+        "id": 10848,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "why does he have a gambling decision without the gambling",
+        "score": 37,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181608600
+      }
+    ],
+    "votes": 189,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181608000,
+    "publishedAt": 1796181608000
+  },
+  {
+    "tab": "Artea after hours 9",
+    "sub": "NexusTheorycrafting",
+    "author": "RetaliationLobby",
+    "title": "Astarte: stop consuming Trespass immediately before her Ultimate",
+    "body": "The Red Line marks all enemies. Qinglin Boundary boosts her Reprisal and adds Burn on an attacker. The Forest's Last Word consumes Trespass, while Mercy Was the Warning gets an extra lash on already-marked enemies and then refreshes Trespass without consuming it. If both attacks are ready, Ult before Skill 3 can preserve the marked-target benefits, assuming turn order and mark expiry allow it. For a marked target, the listed Ult and Skill 3 ATK coefficients are 320+100 and 210+120 respectively, before mitigation, Burn-dependent CRIT effects or other bonuses. Don't treat the combined 750% as final damage.",
+    "flair": "Kit details",
+    "comments": [
+      {
+        "id": 10849,
+        "user": "AstarT0DefenseForce",
+        "main": "Astarte",
+        "body": "Finally somebody acknowledges order matters. I used to just press whatever had the prettiest animation.",
+        "score": 61,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181611100
+      },
+      {
+        "id": 10850,
+        "user": "TrespassOnMyLawn",
+        "main": "Astarte",
+        "body": "Her Basic has the isolated marked target lash too. Once between natural turns and only if she hasn't used Reprisal. Don't count it on every Basic in a single interval.",
+        "score": 42,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181611200
+      },
+      {
+        "id": 10851,
+        "user": "HalfOpenInterval",
+        "main": "Neutral",
+        "body": "Enemy turns matter since the mark lasts 2 of theirs. Against fast enemies the clean sequence can fail.",
+        "score": 34,
+        "replies": [
+          {
+            "id": 10948,
+            "user": "RetaliationLobby",
+            "main": "Astarte",
+            "body": "That's the main practical failure case. If you need Skill 3 now to kill a dangerous enemy, don't hold it just to make your sequence look nice.",
+            "score": 46,
+            "replies": [
+              {
+                "id": 10949,
+                "user": "AstarT0DefenseForce",
+                "main": "Astarte",
+                "body": "so the general has to think ahead. who could have predicted this",
+                "score": 51,
+                "replies": [
+                  {
+                    "id": 10950,
+                    "user": "WhitefireApologist",
+                    "main": "Vega",
+                    "body": "couldn't be my general. he thinks furniture is a breakable resource",
+                    "score": 57,
+                    "replies": [
+                      {
+                        "id": 10951,
+                        "user": "PinkFlameNurse",
+                        "main": "Vindell",
+                        "body": "we're circling back to the chairs AGAIN?",
+                        "score": 71,
+                        "replies": [
+                          {
+                            "id": 10952,
+                            "user": "MalcodaMarketIndex",
+                            "main": "Malcoda",
+                            "body": "",
+                            "score": 35,
+                            "replies": [],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181763550,
+                            "memeRecipe": {
+                              "kind": "template",
+                              "template": "wanted",
+                              "title": "",
+                              "footer": "",
+                              "items": [
+                                {
+                                  "art": "Vega",
+                                  "caption": "OUTSTANDING FURNITURE INVOICE"
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181762900
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181762250
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181761600
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181760950
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181611300
+      },
+      {
+        "id": 10853,
+        "user": "WhitefireApologist",
+        "main": "Vega",
+        "body": "so her optimal rotation is paperwork then violence",
+        "score": 71,
+        "replies": [
+          {
+            "id": 10852,
+            "user": "AstarteFrontline",
+            "main": "Astarte",
+            "body": "always has been",
+            "score": 49,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181611500
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181611400
+      }
+    ],
+    "votes": 154,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181611000,
+    "publishedAt": 1796181611000
+  },
+  {
+    "tab": "Artea after hours 10",
+    "sub": "NexusTheorycrafting",
+    "author": "DEFMathEnjoyer",
+    "title": "Noue's stored shield damage is a separate reason to actually Basic",
+    "body": "Green Pastures gives a barrier of 24% DEF + 320. The listed stored damage is 20% of damage absorbed on allies or 35% on himself, capped at DEF, and the next landed chosen damaging Basic spends it. Example at 2000 DEF: if 500 damage is absorbed by a self shield, 175 is stored. A later landed Basic has a base 2000 + 175 = 2175 before damage modifiers. A blocked attack preserves the storage. I would use shield/taunt when incoming pressure warrants it, then cash out when a clean hit is available; don't neglect the party to chase a damage number.",
+    "flair": "Damage & rotation",
+    "comments": [
+      {
+        "id": 10854,
+        "user": "ParryStandard",
+        "main": "Noue",
+        "body": "The cap is the important bit. Stored damage isn't a license to stall forever and keep stacking it.",
+        "score": 42,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181614100
+      },
+      {
+        "id": 10855,
+        "user": "MrSanctuary",
+        "main": "Noue",
+        "body": "I like using Skill 2 for the taunt and damage reduction, but the reflection isn't the same thing as stored shield absorption.",
+        "score": 47,
+        "replies": [
+          {
+            "id": 10953,
+            "user": "DEFMathEnjoyer",
+            "main": "Noue",
+            "body": "Exactly. I'd like the combat breakdown to distinguish reflected damage and the release from stored absorption, so people can tell which part contributed.",
+            "score": 43,
+            "replies": [
+              {
+                "id": 10954,
+                "user": "CrackedShieldEnjoyer",
+                "main": "Aiax & Atena",
+                "body": "this is also why comparing a shield user on a passive training target can be weird. their kit needs enemies to actually do stuff.",
+                "score": 37,
+                "replies": [
+                  {
+                    "id": 10955,
+                    "user": "MrSanctuary",
+                    "main": "Noue",
+                    "body": "i love preservation gameplay until my enemy decides to target literally anyone else",
+                    "score": 56,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181765500
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181764850
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181764200
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181614200
+      },
+      {
+        "id": 10856,
+        "user": "CrackedShieldEnjoyer",
+        "main": "Aiax & Atena",
+        "body": "aiax mains when the priest starts hitting back",
+        "score": 43,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181614300
+      },
+      {
+        "id": 10858,
+        "user": "NoueConfessional",
+        "main": "Noue",
+        "body": "imagine confessing to a man who is actively accumulating your damage as evidence",
+        "score": 81,
+        "replies": [
+          {
+            "id": 10857,
+            "user": "DEFMathEnjoyer",
+            "main": "Noue",
+            "body": "theological debt collection",
+            "score": 49,
+            "replies": [
+              {
+                "id": 10956,
+                "user": "TheRealCarryIsRent",
+                "main": "Malcoda",
+                "body": "stop trying to enter my market",
+                "score": 46,
+                "replies": [
+                  {
+                    "id": 10957,
+                    "user": "NoueConfessional",
+                    "main": "Noue",
+                    "body": "you are going to have to declare that feast as income",
+                    "score": 68,
+                    "replies": [
+                      {
+                        "id": 10958,
+                        "user": "GoldenSpoonEnjoyer",
+                        "main": "Malcoda",
+                        "body": "i cannot believe we have tax discourse in the priest damage thread",
+                        "score": 42,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181767450
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181766800
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181766150
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181614500
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181614400
+      }
+    ],
+    "votes": 143,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181614000,
+    "publishedAt": 1796181614000
+  },
+  {
+    "tab": "Artea after hours 11",
+    "sub": "NexusTheorycrafting",
+    "author": "HimitsuDefenseForce",
+    "title": "Hanae and Nsoromma: Territory slots are my actual rotation problem",
+    "body": "Hanae's Matumbawe Miko lasts two Hanae natural turns, boosts effigy speed and allied Summon/Companion DMG, remembers first effigy actions and replays them at expiry. Only one allied Territory can be active. Her description explicitly provides the attached Zone instead when the Territory is blocked. Nsoromma's Sankofa creates Abode Santann as a Territory. I want to use them together without wasting Hanae's main window. Tentative plan: summon Himitsu/Tulia as needed, let them establish actions before Recall if I'm using it for a replay, and choose a deliberate Territory order instead of blindly casting both Ultimates. What sequencing do people prefer?",
+    "flair": "Team rotation",
+    "comments": [
+      {
+        "id": 10859,
+        "user": "PrayForTulia",
+        "main": "Hanae",
+        "body": "if i cast the recall before they've acted i summon both instead. different use case, not a failed replay",
+        "score": 52,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181617100
+      },
+      {
+        "id": 10860,
+        "user": "SixOfSixAgain",
+        "main": "Hanae",
+        "body": "3 Habari for the full-output Recall when there's an eligible remembered action. That's in the visible description.",
+        "score": 38,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181617200
+      },
+      {
+        "id": 10861,
+        "user": "SankofaStockholder",
+        "main": "Nsoromma",
+        "body": "I would let Hanae's Territory expire before starting Sankofa if the fight allows it. But waiting may cost actual damage and turns, so depends on the stage.",
+        "score": 33,
+        "replies": [
+          {
+            "id": 10959,
+            "user": "HimitsuDefenseForce",
+            "main": "Hanae",
+            "body": "My issue is if the boss is vulnerable NOW, waiting for the whole Hanae window may be worse. I need a priority rule rather than a fixed sequence.",
+            "score": 47,
+            "replies": [
+              {
+                "id": 10960,
+                "user": "EbanRecipient",
+                "main": "Nsoromma",
+                "body": "Sankofa consumes Threads if it's active and keeps its Coordinated Resonance in Abode Santann. So his own Zone can be prepared before the transformation; that doesn't resolve the separate Hanae Territory conflict.",
+                "score": 51,
+                "replies": [
+                  {
+                    "id": 10961,
+                    "user": "SankofaStockholder",
+                    "main": "Nsoromma",
+                    "body": "Yep. I would favor the burst opportunity when it's about to close and use Hanae's fallback if necessary. If the fight is slow enough, let her Territory finish first.",
+                    "score": 38,
+                    "replies": [
+                      {
+                        "id": 10962,
+                        "user": "NoMoreCaps",
+                        "main": "Hanae",
+                        "body": "my team needs a fucking shared google calendar",
+                        "score": 95,
+                        "replies": [
+                          {
+                            "id": 10963,
+                            "user": "SixOfSixAgain",
+                            "main": "Hanae",
+                            "body": "",
+                            "score": 42,
+                            "replies": [],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181770700,
+                            "memeRecipe": {
+                              "kind": "template",
+                              "template": "button",
+                              "title": "",
+                              "footer": "",
+                              "items": [
+                                {
+                                  "art": "Hanae",
+                                  "caption": "REPLAY THE EFFIGIES / LET THE GOD TRANSFORM"
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181770050
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181769400
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181768750
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181768100
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181617300
+      },
+      {
+        "id": 10862,
+        "user": "EbanRecipient",
+        "main": "Nsoromma",
+        "body": "the Zone fallback is at least a way to salvage the cast; it doesn't give the full Territory effects.",
+        "score": 27,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181617400
+      },
+      {
+        "id": 10863,
+        "user": "NoMoreCaps",
+        "main": "Hanae",
+        "body": "great another reason my team is a fucking calendar",
+        "score": 85,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181617500
+      }
+    ],
+    "votes": 175,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181617000,
+    "publishedAt": 1796181617000
+  },
+  {
+    "tab": "Artea after hours 12",
+    "sub": "NexusTheorycrafting",
+    "author": "AuditTheSun",
+    "title": "Asteria's Calibration window is worth planning around your carry's actual turn",
+    "body": "Seconds Borrowed from Tomorrow advances the selected ally 35%, gives 15% SPD for two of their natural turns, and grants 25% Ultimate DMG (40% during Convergence). Calibrated also gives DEF ignore, 12% on the Divination target or 6% elsewhere, through their next natural turn. Convergence adds a 15% CRIT DMG bonus on Skill 2. If you're setting up an Ultimate carry, try to line up the buff and actual target before their burst. An Ultimate cast after the bonus expires isn't magically buffed because it was part of a planned rotation.",
+    "flair": "Rotation help",
+    "comments": [
+      {
+        "id": 10864,
+        "user": "Timeline.exe",
+        "main": "Asteria",
+        "body": "35% action advance is a scheduling tool. Sometimes i want the support to act first instead of bringing the damage dealer forward prematurely.",
+        "score": 45,
+        "replies": [
+          {
+            "id": 10969,
+            "user": "AuditTheSun",
+            "main": "Asteria",
+            "body": "Especially if a different support still needs to place a debuff. An advance can make a theoretically better setup worse by changing the actual action order.",
+            "score": 40,
+            "replies": [
+              {
+                "id": 10970,
+                "user": "HUDGrievance",
+                "main": "Asteria",
+                "body": "this happened to me in planning out a team on paper. i scheduled the carry before the debuff and then acted surprised",
+                "score": 36,
+                "replies": [
+                  {
+                    "id": 10971,
+                    "user": "Timeline.exe",
+                    "main": "Asteria",
+                    "body": "the time travel character made you arrive early to your own damage window",
+                    "score": 65,
+                    "replies": [
+                      {
+                        "id": 10972,
+                        "user": "AsteriaCalendarClub",
+                        "main": "Asteria",
+                        "body": "SHE DID HER BEST",
+                        "score": 53,
+                        "replies": [],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181776550
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181775900
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181775250
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181774600
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181620100
+      },
+      {
+        "id": 10865,
+        "user": "HUDGrievance",
+        "main": "Asteria",
+        "body": "please show me a clean icon countdown so my tiny brain can handle the buffs",
+        "score": 61,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181620200
+      },
+      {
+        "id": 10866,
+        "user": "GodEngineLeaker",
+        "main": "Asteria",
+        "body": "Convergence also reduces Reversal cost from 30 to 15. Don't spend all your time calculating the carry's damage if your protected ally is about to get hammered.",
+        "score": 31,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181620300
+      },
+      {
+        "id": 10867,
+        "user": "APBudgetOffice",
+        "main": "Kallen",
+        "body": "good point. don't assume SPD and advance mean a free extra action within any arbitrary AV window.",
+        "score": 23,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181620400
+      },
+      {
+        "id": 10868,
+        "user": "AsteriaCalendarClub",
+        "main": "Asteria",
+        "body": "my toaster has an appointment book",
+        "score": 77,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181620500
+      }
+    ],
+    "votes": 132,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181620000,
+    "publishedAt": 1796181620000
+  },
+  {
+    "tab": "Artea after hours 13",
+    "sub": "NexusTheorycrafting",
+    "author": "FuinWitness",
+    "title": "Ipheion is literally borrowing from his health bar. Where is the repayment in your rotation?",
+    "body": "Kari: Canghe, Lend Me pays 10% Max HP nonlethally, records Owed and gives 3 Karma. Fūin no Ji applies a seal on hit one; if the target was sealed already, the final hit triggers a tick and keeps duration. Pin the Current refreshes the primary seal and spreads it to one adjacent unsealed enemy. The Ultimate benefits from Karma against sealed enemies and repays Owed, healing himself and the lowest-HP% ally, then resetting both counters. My suggested pattern is establish Fuin, use the loan when safe, spread or refresh as needed, then cash out on sealed targets. Order can change with HP, enemy turns and available Skill Points.",
+    "flair": "Kit details",
+    "comments": [
+      {
+        "id": 10869,
+        "user": "DoTDoesNotCrit",
+        "main": "Ipheion",
+        "body": "the Basic has extra bead hits and a 6% next-action delay against a sealed target. Use the seal for your low-resource turns too.",
+        "score": 46,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181623100
+      },
+      {
+        "id": 10870,
+        "user": "FourKarmaAndNoBitches",
+        "main": "Ipheion",
+        "body": "WE FINALLY GOT A GUIDE THAT ISNT ABOUT FUCKING CLOVERS",
+        "score": 108,
+        "replies": [
+          {
+            "id": 10978,
+            "user": "CasinoMain",
+            "main": "Renault",
+            "body": "you've been talking about us for THREE threads",
+            "score": 47,
+            "replies": [
+              {
+                "id": 10979,
+                "user": "FourKarmaAndNoBitches",
+                "main": "Ipheion",
+                "body": "yes and now i can talk about ME",
+                "score": 112,
+                "replies": [
+                  {
+                    "id": 10980,
+                    "user": "BumwatchArtea",
+                    "main": "Neutral",
+                    "body": "historic day for the entire lightning population of four",
+                    "score": 65,
+                    "replies": [],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181781750
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181781100
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181780450
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181623200
+      },
+      {
+        "id": 10871,
+        "user": "PinkFlameNurse",
+        "main": "Vindell",
+        "body": "I would like to try him with Vindell to see how the sustain feels when using his HP payment. No actual test yet.",
+        "score": 33,
+        "replies": [
+          {
+            "id": 10973,
+            "user": "FuinWitness",
+            "main": "Ipheion",
+            "body": "I'd like to know whether letting Owed accumulate actually makes the healing meaningful compared with spending the Ultimate earlier. Don't have an encounter log to answer it yet.",
+            "score": 39,
+            "replies": [
+              {
+                "id": 10974,
+                "user": "PinkFlameNurse",
+                "main": "Vindell",
+                "body": "And whether the rest of the team needs the heal at that exact moment. Timing the payoff only around Ipheion could be awkward.",
+                "score": 29,
+                "replies": [
+                  {
+                    "id": 10975,
+                    "user": "DoTDoesNotCrit",
+                    "main": "Ipheion",
+                    "body": "If your lowest HP ally is in danger, waiting purely for a bigger Owed number can be a bad trade. Depends on what the boss is about to do.",
+                    "score": 42,
+                    "replies": [
+                      {
+                        "id": 10976,
+                        "user": "FourKarmaAndNoBitches",
+                        "main": "Ipheion",
+                        "body": "we put the bird in charge of the central bank and this is what happened",
+                        "score": 76,
+                        "replies": [
+                          {
+                            "id": 10977,
+                            "user": "NkwaMortgage",
+                            "main": "Nsoromma",
+                            "body": "",
+                            "score": 31,
+                            "replies": [],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181779800,
+                            "memeRecipe": {
+                              "kind": "template",
+                              "template": "court",
+                              "title": "",
+                              "footer": "",
+                              "items": [
+                                {
+                                  "art": "Ipheion",
+                                  "caption": "THE CRANE HAS DENIED YOUR LOAN"
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181779150
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181778500
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181777850
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181777200
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181623300
+      },
+      {
+        "id": 10872,
+        "user": "HalfOpenInterval",
+        "main": "Neutral",
+        "body": "Avoid claiming that the nonlethal HP cost is enemy damage, or that a shield absorbs it, without checking runtime. Different mechanics.",
+        "score": 25,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181623400
+      },
+      {
+        "id": 10873,
+        "user": "FuinWitness",
+        "main": "Ipheion",
+        "body": "yes. my crane is not a credit card",
+        "score": 72,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181623500
+      }
+    ],
+    "votes": 196,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181623000,
+    "publishedAt": 1796181623000
+  },
+  {
+    "tab": "Artea after hours 14",
+    "sub": "NexusLore",
+    "author": "RienComboSurvivor",
+    "title": "Rien's dumpling line is my favorite kind of regional worldbuilding",
+    "body": "Something to Share: Street Food says the Eight-Bit Quarter stall changed to a softer wrapper. She prefers the old one but still buys them. I want an ordinary Vectra quest where we help the vendor source the old ingredient, with Rien debating whether the change actually matters. Maybe Ipheion visits and politely greets another advertisement. That pairing is fanon; his Outside World line does establish the tea advertisement incident.",
+    "flair": "Quest concept",
+    "comments": [
+      {
+        "id": 10874,
+        "user": "RienInputBuffer",
+        "main": "Rien",
+        "body": "a small local quest with no forced emotional climax would be so nice",
+        "score": 56,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181626100
+      },
+      {
+        "id": 10876,
+        "user": "FuinWitness",
+        "main": "Ipheion",
+        "body": "the advertisement is going to remember him as its most loyal customer",
+        "score": 88,
+        "replies": [
+          {
+            "id": 10875,
+            "user": "FourKarmaAndNoBitches",
+            "main": "Ipheion",
+            "body": "Canghe steals the dumpling. quest complete.",
+            "score": 64,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181626300
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181626200
+      },
+      {
+        "id": 10877,
+        "user": "EnergyIsNotFree",
+        "main": "Rien",
+        "body": "i would actually like optional small tasks that establish the city economy. not every tech setting needs another murderous robot",
+        "score": 41,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181626400
+      },
+      {
+        "id": 10878,
+        "user": "PleaseFixMyKata",
+        "main": "Rien",
+        "body": "can we learn how to make the dumplings instead of fighting 16 dudes behind the stall",
+        "score": 76,
+        "replies": [
+          {
+            "id": 10981,
+            "user": "RienComboSurvivor",
+            "main": "Rien",
+            "body": "Yes. Give me a task with an actual little cooking interaction and let the character complain about the wrapper texture.",
+            "score": 38,
+            "replies": [
+              {
+                "id": 10982,
+                "user": "HanaeWardrobe",
+                "main": "Hanae",
+                "body": "and give me an apron skin. i am not above bribing the dev with fanart suggestions",
+                "score": 53,
+                "replies": [
+                  {
+                    "id": 10983,
+                    "user": "RienInputBuffer",
+                    "main": "Rien",
+                    "body": "she would never wear an apron with a stupid slogan on it",
+                    "score": 18,
+                    "replies": [
+                      {
+                        "id": 10984,
+                        "user": "EnergyIsNotFree",
+                        "main": "Rien",
+                        "body": "now i want one that says NO CONTINUE",
+                        "score": 79,
+                        "replies": [
+                          {
+                            "id": 10985,
+                            "user": "PleaseFixMyKata",
+                            "main": "Rien",
+                            "body": "that's what the vendor says when the dumplings sell out",
+                            "score": 63,
+                            "replies": [],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181785000
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181784350
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181783700
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181783050
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181782400
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181626500
+      }
+    ],
+    "votes": 174,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181626000,
+    "publishedAt": 1796181626000
+  },
+  {
+    "tab": "Artea after hours 15",
+    "sub": "NexusTheorycrafting",
+    "author": "GremoryLabEthics",
+    "title": "Gremory's devices are not an infinite follow-up machine",
+    "body": "Hold for Measurement attaches the Manipulator if the target survives; if it dies, the old Manipulator stays. Overpressure can trigger Reflex Test on the attached target, within the same once-per-scheduled-turn allowance. Catastrophic Yield can also trigger that test if the attached target survives, and refreshes active devices to 3 turns. Blind Assay deploys the Reagent Rig and rolls a buff/debuff/shield, doing no damage itself. My conditional plan is attach to a durable target, deploy Rig if needed, use Overpressure when it can actually trigger a useful test, and time Ult before devices expire. Do not add a Reflex Test for every hit in the Ultimate.",
+    "flair": "Rotation discussion",
+    "comments": [
+      {
+        "id": 10879,
+        "user": "ReagentSafetyInspector",
+        "main": "Gremory",
+        "body": "eleven Ult hits. first eight equal, last three each 40% larger. That means 12.2 equal-hit units across the full animation, assuming the displayed total already includes the distribution. Don't multiply the listed TOTAL by 11.",
+        "score": 54,
+        "replies": [
+          {
+            "id": 10986,
+            "user": "EtchantEnjoyer",
+            "main": "Gremory",
+            "body": "8 + 3*1.4 = 12.2, yep. If T is the total coefficient, one of the first eight hits is T/12.2 and a final hit is 1.4T/12.2, before individual hit effects. That's all the distribution tells you.",
+            "score": 39,
+            "replies": [
+              {
+                "id": 10987,
+                "user": "RiggedSinceDayOne",
+                "main": "Gremory",
+                "body": "people taking the last hit and multiplying by eleven in the tier list thread are gonna hate this",
+                "score": -3,
+                "replies": [
+                  {
+                    "id": 10988,
+                    "user": "ReagentSafetyInspector",
+                    "main": "Gremory",
+                    "body": "are they actually doing that or are you inventing an enemy again",
+                    "score": 82,
+                    "replies": [
+                      {
+                        "id": 10989,
+                        "user": "RiggedSinceDayOne",
+                        "main": "Gremory",
+                        "body": "let me have my imaginary enemies",
+                        "score": 60,
+                        "replies": [
+                          {
+                            "id": 10990,
+                            "user": "CollarLinkWitness",
+                            "main": "Grix",
+                            "body": "your main has enough real enemies",
+                            "score": 93,
+                            "replies": [],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181788250
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181787600
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181786950
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181786300
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181785650
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181629100
+      },
+      {
+        "id": 10880,
+        "user": "RiggedSinceDayOne",
+        "main": "Gremory",
+        "body": "i am begging people to stop calling Rig a dead button when etchant exists",
+        "score": 61,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181629200
+      },
+      {
+        "id": 10881,
+        "user": "EtchantEnjoyer",
+        "main": "Gremory",
+        "body": "Catalyst, Etchant and Stabilizer give different kinds of value. Rig can be useful even if your damage test doesn't show the shield's value.",
+        "score": 40,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181629300
+      },
+      {
+        "id": 10883,
+        "user": "CollarLinkWitness",
+        "main": "Grix",
+        "body": "she gives you a questionnaire before the nuke",
+        "score": 76,
+        "replies": [
+          {
+            "id": 10882,
+            "user": "GremoryLabEthics",
+            "main": "Gremory",
+            "body": "for science",
+            "score": 21,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181629500
+          },
+          {
+            "id": 10991,
+            "user": "GremoryLabEthics",
+            "main": "Gremory",
+            "body": "all subjects are encouraged to provide feedback",
+            "score": 42,
+            "replies": [
+              {
+                "id": 10992,
+                "user": "CollarLinkWitness",
+                "main": "Grix",
+                "body": "she would read the negative review and call it an adverse reaction",
+                "score": 88,
+                "replies": [
+                  {
+                    "id": 10993,
+                    "user": "BleedAndBelieve",
+                    "main": "Grix",
+                    "body": "the arm brace thread was literally yesterday's argument. we have learned nothing",
+                    "score": 65,
+                    "replies": [
+                      {
+                        "id": 10994,
+                        "user": "ReagentSafetyInspector",
+                        "main": "Gremory",
+                        "body": "i would like to formally resign from this fandom",
+                        "score": 76,
+                        "replies": [
+                          {
+                            "id": 10995,
+                            "user": "GremoryLabEthics",
+                            "main": "Gremory",
+                            "body": "",
+                            "score": 36,
+                            "replies": [],
+                            "time": 0,
+                            "pinned": false,
+                            "createdAt": 1796181791500,
+                            "memeRecipe": {
+                              "kind": "template",
+                              "template": "wanted",
+                              "title": "",
+                              "footer": "",
+                              "items": [
+                                {
+                                  "art": "Gremory",
+                                  "caption": "EXIT INTERVIEW REQUIRED"
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "time": 0,
+                        "pinned": false,
+                        "createdAt": 1796181790850
+                      }
+                    ],
+                    "time": 0,
+                    "pinned": false,
+                    "createdAt": 1796181790200
+                  }
+                ],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796181789550
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796181788900
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181629400
+      },
+      {
+        "id": 10884,
+        "user": "ActuallyReadsKits",
+        "main": "Neutral",
+        "body": "If you use the Ult and Skill in the same scheduled turn, check whether the shared Reflex allowance was already spent. The text explicitly says same allowance.",
+        "score": 30,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796181629600
+      }
+    ],
+    "votes": 183,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community editorial simulation",
+    "createdAt": 1796181629000,
+    "publishedAt": 1796181629000
+  }
 ];
