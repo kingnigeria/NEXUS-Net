@@ -11,7 +11,7 @@ const assets={
     "Grix": "assets/avatars/grix-7ecbda95.webp",
     "Hanae": "assets/avatars/hanae-6776ccde.webp",
     "Ipheion": "assets/avatars/ipheion-1b974474.webp",
-    "Kallen": "assets/avatars/kallen-6fe28e95.webp",
+    "Kallen": "assets/avatars/kallen-owner-20261202.webp",
     "Malcoda": "assets/avatars/malcoda-bf88738b.webp",
     "Noue": "assets/avatars/noue-870e3f03.webp",
     "Planos": "assets/avatars/planos-496f8537.webp",
