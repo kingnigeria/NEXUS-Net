@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "description": "Local review checks for NEXUS-Net Knowledge Bridge",
   "scripts": {
-    "test": "node tests/database.mjs && npx --yes deno@2.9.6 test --allow-env tests/knowledge.test.ts tests/endpoints.test.ts tests/generation.test.ts",
+    "test": "node tests/reactions.mjs && node tests/database.mjs && npx --yes deno@2.9.6 test --allow-env tests/knowledge.test.ts tests/endpoints.test.ts tests/generation.test.ts",
     "check": "npx --yes deno@2.9.6 check supabase/functions/nexus-ambient/index.ts supabase/functions/nexus-ai-replies/index.ts supabase/functions/nexus-knowledge-ingest/index.ts supabase/functions/nexus-knowledge-admin/index.ts",
-    "test:browser": "node tests/dashboard.mjs"
+    "test:browser": "node tests/dashboard.mjs",
+    "test:reactions": "node tests/reactions.mjs"
   },
   "keywords": [],
   "type": "commonjs",
