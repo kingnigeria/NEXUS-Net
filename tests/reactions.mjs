@@ -8,7 +8,7 @@ const rows=vm.runInContext('reactionLibrary',ctx),resolve=ctx.resolveReaction;
 assert.equal(rows.length,220);
 assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
 for(const r of rows)assert.ok(existsSync(r.path),'missing '+r.path);
-const actual=readdirSync('assets/reactions').filter(p=>/\\.(webp|png|jpe?g)$/i.test(p)).sort(),expected=rows.map(r=>r.path.split('/').pop()).sort();
+const actual=readdirSync('assets/reactions').filter(p=>/\.(webp|png|jpe?g)$/i.test(p)).sort(),expected=Array.from(rows,r=>r.path.split('/').pop()).sort();
 assert.deepEqual(actual,expected,'stale or missing reaction files');
 assert.equal(rows.find(r=>r.id==='b01_vega_vega_3_cell_01').expressionId,'irritated_anger_vein');
 assert.equal(rows.find(r=>r.id==='b01_vega_vega_4_cell_01').expressionId,'confident_restrained_grin');
@@ -20,7 +20,7 @@ assert.equal(resolve('char_kallen',null,'neutral').expressionId,'kind_reassuring
 assert.equal(resolve('char_vega',null,'angry').family,'angry');
 assert.equal(resolve('char_vega',null,'unavailable').expressionId,'quiet_approval');
 assert.equal(resolve('char_unknown',null,'neutral'),null);
-const hints=JSON.parse(readFileSync('supabase/functions/_shared/reaction-media.ts','utf8').match(/export const reactionHints=(\\[[^\\n]*\\]);/)[1]);
+const hints=JSON.parse(readFileSync('supabase/functions/_shared/reaction-media.ts','utf8').match(/export const reactionHints=(\[[^\n]*\]);/)[1]);
 assert.deepEqual(hints.map(h=>h.id).sort(),Array.from(rows,r=>r.id).sort());
 for(const h of hints){const r=rows.find(r=>r.id===h.id);assert.equal(h.expression,r.expressionId);assert.equal(h.emotion,r.family);assert.equal(h.form,r.formId);}
 const a={media:Object.fromEntries(Array.from(rows,r=>[r.id,r.path])),avatars:{}};

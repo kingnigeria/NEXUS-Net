@@ -233,3 +233,7 @@ if(typeof reactionLibrary !== 'undefined')for(const reaction of reactionLibrary)
 
 // Current solo and duo cards; historical art keys remain available to archived posts.
 for(const card of reactionCards)assets.media[card.id]=card.path;
+
+// Owner-supplied high-resolution cutouts for new composites.
+assets.media["cut_aiax_full"]="assets/media/aiax-owner-full-20261202.webp";
+assets.media["cut_atena_full"]="assets/media/atena-owner-full-20261202.webp";
