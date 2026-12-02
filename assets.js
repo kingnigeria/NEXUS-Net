@@ -228,3 +228,5 @@ const assets={
     "carry_falloff_hud": "assets/media/carry-falloff-hud-concept.svg"
   }
 };
+// Stable expression IDs remain unchanged when website copies are replaced.
+if(typeof reactionLibrary !== 'undefined')for(const reaction of reactionLibrary){assets.media[reaction.id]=reaction.path;}
