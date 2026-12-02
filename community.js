@@ -33315,5 +33315,1220 @@ const threads = [
   "status": "Fictional community editorial simulation",
   "createdAt": 1796181079000,
   "publishedAt": 1796181079000
+},
+{
+  "tab": "Artea after hours 1",
+  "sub": "NexusLore",
+  "author": "ArchiveCartographer",
+  "title": "Noue has read Serre's research. She apparently hasn't met him. Please give me this quest.",
+  "body": "Data Bank: Noue, About Serre: Unfamiliar. He expects his collar to be the first thing she notices, and thinks she has good reason. I want a joint investigation in which neither trusts the other's institution. My pitch (NOT announced content): an incomplete map of the Eclipse ruins contradicts an old Dictum record. Serre needs access to the record; Noue has to decide whether to challenge the official account. Let them actually disagree about what counts as evidence.",
+  "flair": "Quest concept",
+  "comments": [
+    {
+      "id": 10803,
+      "user": "NoueConfessional",
+      "main": "Noue",
+      "body": "He acknowledges the problem before even meeting her. That is a nice detail. I don't want the eventual quest to reward him with instant forgiveness for being polite.",
+      "score": 62,
+      "replies": [
+        {
+          "id": 10801,
+          "user": "FoggyGlasses",
+          "main": "Serre",
+          "body": "she would spend the first ten minutes making sure the archive hadn't been conveniently edited",
+          "score": 47,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181587200
+        },
+        {
+          "id": 10802,
+          "user": "MrSanctuary",
+          "main": "Noue",
+          "body": "good. make him work for the trust",
+          "score": 34,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181587300
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181587100
+    },
+    {
+      "id": 10804,
+      "user": "NightshadeLoreNerd",
+      "main": "Delia",
+      "body": "Delia should be allowed to object to that expedition for reasons beyond being protective of Serre. Those records could affect other survivors.",
+      "score": 45,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181587400
+    },
+    {
+      "id": 10805,
+      "user": "EclipseTaxpayer",
+      "main": "Serre",
+      "body": "if they make me fetch three pieces of paper and fight a slime i'm going to lose my fucking mind",
+      "score": 104,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181587500
+    },
+    {
+      "id": 10806,
+      "user": "DataBankIntern",
+      "main": "Neutral",
+      "body": "Important distinction: the line establishes that he has read some of her work. It doesn't establish that he's already investigated Eclipse or knows what happened there.",
+      "score": 29,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181587600
+    },
+    {
+      "id": 10807,
+      "user": "ZoneApologist",
+      "main": "Serre",
+      "body": "",
+      "score": 38,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "memeRecipe": {
+        "kind": "template",
+        "title": "CARTOGRAPHER VS THE ARCHIVE",
+        "items": [
+          {
+            "art": "Serre",
+            "caption": "SOURCE?"
+          }
+        ],
+        "footer": "",
+        "template": "court"
+      },
+      "createdAt": 1796181587700
+    }
+  ],
+  "votes": 204,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181587000,
+  "publishedAt": 1796181587000
+},
+{
+  "tab": "Artea after hours 2",
+  "sub": "NexusLore",
+  "author": "NoEyesStillHits",
+  "title": "why does no one talk about Planos calling her Sweet Moyin",
+  "body": "His About Xie Moyin: Affectionate Suspicion line is incredible. He thinks her apparent devotion might involve taking something apart, and still enjoys her company. I want the two of them in a quest where the player slowly realizes both of them know more about a missing manuscript than they're saying. This is a theory/pitch, not a leak.",
+  "flair": "Lore",
+  "comments": [
+    {
+      "id": 10808,
+      "user": "DebtNation",
+      "main": "Xie Moyin",
+      "body": "everyone hears the affectionate part. i'm fascinated by the fact that he recognizes the act and keeps her company anyway",
+      "score": 76,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181590100
+    },
+    {
+      "id": 10811,
+      "user": "BladeWithoutSight",
+      "main": "Planos",
+      "body": "the guy who hates conditional freedom voluntarily befriends someone who talks about hunters gaining their prey's confidence. that contrast is so good",
+      "score": 57,
+      "replies": [
+        {
+          "id": 10809,
+          "user": "DebtCollector_200",
+          "main": "Xie Moyin",
+          "body": "you are cooking",
+          "score": 35,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181590300
+        },
+        {
+          "id": 10810,
+          "user": "ShipTaxCollector",
+          "main": "Malcoda",
+          "body": "i'm choosing to be insufferable about them until the next story drops",
+          "score": 88,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181590400
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181590200
+    },
+    {
+      "id": 10812,
+      "user": "FrenzyFingerPain",
+      "main": "Xie Moyin",
+      "body": "there is no reciprocal line for him in her current visible set. i'm starving here",
+      "score": 44,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181590500
+    },
+    {
+      "id": 10813,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "body": "the blind man sees through her better than the fandom",
+      "score": 127,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181590600
+    },
+    {
+      "id": 10814,
+      "user": "NoEyesStillHits",
+      "main": "Planos",
+      "body": "",
+      "score": 52,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "memeRecipe": {
+        "kind": "comparison",
+        "title": "ROAD TRIP PARTNERS",
+        "items": [
+          {
+            "art": "Planos",
+            "caption": "ENJOYING THE COMPANY"
+          },
+          {
+            "art": "Xie Moyin",
+            "caption": "DEFINITELY A NORMAL BOOK"
+          }
+        ],
+        "footer": "Fanon, not a canon scene."
+      },
+      "createdAt": 1796181590700
+    }
+  ],
+  "votes": 248,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181590000,
+  "publishedAt": 1796181590000
+},
+{
+  "tab": "Artea after hours 3",
+  "sub": "NexusLore",
+  "author": "AstarteFrontline",
+  "title": "Astarte's line about Lua is a whole political subplot waiting to happen",
+  "body": "About Princess Lua: she refuses to let a child's ambitions determine Qinglin's safety, while acknowledging Lua can negotiate. Imagine an optional diplomatic story where a requested passage through Qinglin forces Lua to offer genuine concessions instead of relying on status. No crowned-child destiny speech, please. I want to see the actual bargain.",
+  "flair": "Quest concept",
+  "comments": [
+    {
+      "id": 10815,
+      "user": "LuasLegalGuardian",
+      "main": "Lua",
+      "body": "Lua keeping a record of her siblings' contradictory claims to the throne tells me she would at least come prepared.",
+      "score": 45,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181593100
+    },
+    {
+      "id": 10818,
+      "user": "TrespassOnMyLawn",
+      "main": "Astarte",
+      "body": "Astarte likes treaties because they're cheaper than battles. She also makes a point of ensuring the other side knows how fucked they'd be for breaking one. This pairing is PERFECT.",
+      "score": 65,
+      "replies": [
+        {
+          "id": 10816,
+          "user": "LittleMissCannon",
+          "main": "Lua",
+          "body": "the princess offers one pastry and two cannons",
+          "score": 52,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181593300
+        },
+        {
+          "id": 10817,
+          "user": "RetaliationLobby",
+          "main": "Astarte",
+          "body": "the general declines your offer",
+          "score": 71,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181593400
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181593200
+    },
+    {
+      "id": 10819,
+      "user": "GoldLeafScholar",
+      "main": "Malcoda",
+      "body": "I'd want an actual local Qinglin interest represented in negotiations. Astarte's obligations should matter even when the royal family is entertaining.",
+      "score": 36,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181593500
+    },
+    {
+      "id": 10820,
+      "user": "BalthazarsUnion",
+      "main": "Lua",
+      "body": "let the employees read the damn contract before she signs it",
+      "score": 84,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181593600
+    }
+  ],
+  "votes": 163,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181593000,
+  "publishedAt": 1796181593000
+},
+{
+  "tab": "Artea after hours 4",
+  "sub": "NexusLore",
+  "author": "WestermarkLocal",
+  "title": "the unpaid wardrobe incident deserves a commission",
+  "body": "Renault's About Banami: An Expensive Conscience says they were already carrying a wardrobe before she admitted there was no payment. Banami's Being Helpful line actually admits Renault complained about this. Fan quest pitch: start with a paid delivery and have the scout volunteer the pair for a detour to help a stranded family. The dilemma should be about how they honor their commitments and who bears the cost, not whether Renault is secretly evil.",
+  "flair": "Quest concept",
+  "comments": [
+    {
+      "id": 10823,
+      "user": "CloverLeafCasino",
+      "main": "Renault",
+      "body": "my man's opening line literally says travel expenses are separate. she knew what she was getting into",
+      "score": 56,
+      "replies": [
+        {
+          "id": 10821,
+          "user": "BanamiTaxiService",
+          "main": "Banami",
+          "body": "he also admits sometimes people are right to call him selfish. you guys selectively read everything",
+          "score": 44,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181596200
+        },
+        {
+          "id": 10822,
+          "user": "QuarryTax",
+          "main": "Renault",
+          "body": "yes and she is learning to ask first. both of them can grow",
+          "score": 39,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181596300
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181596100
+    },
+    {
+      "id": 10824,
+      "user": "Kallen2ndOpinion",
+      "main": "Kallen",
+      "body": "A simple ordinary commission would give them breathing room between world-ending plots.",
+      "score": 31,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181596400
+    },
+    {
+      "id": 10825,
+      "user": "TwentyPercentAndADream",
+      "main": "Banami",
+      "body": "put the wardrobe in the actual map. let me inspect it. i need closure",
+      "score": 92,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181596500
+    },
+    {
+      "id": 10826,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "body": "",
+      "score": 52,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "memeRecipe": {
+        "kind": "template",
+        "title": "",
+        "items": [
+          {
+            "art": "Banami",
+            "caption": "UNPAID MOVING SERVICES"
+          }
+        ],
+        "footer": "",
+        "template": "wanted"
+      },
+      "createdAt": 1796181596600
+    }
+  ],
+  "votes": 178,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181596000,
+  "publishedAt": 1796181596000
+},
+{
+  "tab": "Artea after hours 5",
+  "sub": "NexusLore",
+  "author": "FuinWitness",
+  "title": "Canghe is a person to Ipheion, apparently, and I adore that",
+  "body": "The Crane voice line asks you to complain directly to Canghe if he steals food from your plate. Pair that with Inherited Wisdom, where Ipheion says he has to take responsibility for what he still believes. I'd enjoy a Kunlun side story about a teaching he has to reconsider outside the mountain. No secret god reveal required. Let Canghe be an independent companion rather than a convenient plot device.",
+  "flair": "Lore",
+  "comments": [
+    {
+      "id": 10827,
+      "user": "DoTDoesNotCrit",
+      "main": "Ipheion",
+      "body": "the ad greeting line is genuinely funny too. He isn't stupid. He just sees no reason to stop being courteous.",
+      "score": 79,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181599100
+    },
+    {
+      "id": 10829,
+      "user": "FourKarmaAndNoBitches",
+      "main": "Ipheion",
+      "body": "CANGHE HAS LEGAL PERSONHOOD IN MY HEART",
+      "score": 98,
+      "replies": [
+        {
+          "id": 10828,
+          "user": "BumwatchArtea",
+          "main": "Neutral",
+          "body": "your crane owes me a fucking sandwich",
+          "score": 73,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181599300
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181599200
+    },
+    {
+      "id": 10830,
+      "user": "MrSanctuary",
+      "main": "Noue",
+      "body": "A conversation between Ipheion and Noue about inherited teachings would be interesting as an imagined pairing, considering their different backgrounds. I don't think the released lines establish they've met.",
+      "score": 37,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181599400
+    },
+    {
+      "id": 10831,
+      "user": "NightshadeLoreNerd",
+      "main": "Delia",
+      "body": "Could show how ordinary people practice tradition away from its place of origin. I'd read the hell out of that.",
+      "score": 41,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181599500
+    }
+  ],
+  "votes": 141,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181599000,
+  "publishedAt": 1796181599000
+},
+{
+  "tab": "Artea after hours 6",
+  "sub": "NexusLore",
+  "author": "EbanRecipient",
+  "title": "the empty house line is doing more for Nsoromma than the powerscaling threads",
+  "body": "About the Woman Who Fed Him: he remembers sitting near her, returning to find the house empty, and disliking that. About the First Villagers also establishes that they started asking him to fix things after offering food and shelter. Does he associate affection with being useful? That's an interpretation, but I'd love a small quest about what he chooses to do when nobody is asking him for a miracle.",
+  "flair": "Lore",
+  "comments": [
+    {
+      "id": 10832,
+      "user": "SankofaStockholder",
+      "main": "Nsoromma",
+      "body": "The greeting where he says he likes the name the villagers gave him fits that. He sounds like he's forming attachments on his own terms.",
+      "score": 54,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181602100
+    },
+    {
+      "id": 10833,
+      "user": "GenesisInvestmentTrust",
+      "main": "Nsoromma",
+      "body": "okay fine this is more interesting than another tier list",
+      "score": 29,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181602200
+    },
+    {
+      "id": 10835,
+      "user": "NkwaMortgage",
+      "main": "Nsoromma",
+      "body": "a god who has to learn that people can leave without him being responsible. damn.",
+      "score": 62,
+      "replies": [
+        {
+          "id": 10834,
+          "user": "DataBankIntern",
+          "main": "Neutral",
+          "body": "Worth preserving the uncertainty about the woman's fate. Empty house alone doesn't tell us what happened.",
+          "score": 48,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181602400
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181602300
+    },
+    {
+      "id": 10836,
+      "user": "EbanRecipient",
+      "main": "Nsoromma",
+      "body": "exactly. no need to invent a tragedy to make the memory meaningful",
+      "score": 36,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181602500
+    }
+  ],
+  "votes": 157,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181602000,
+  "publishedAt": 1796181602000
+},
+{
+  "tab": "Artea after hours 7",
+  "sub": "NexusTheorycrafting",
+  "author": "RienInputBuffer",
+  "title": "Iai is four separate payments. Stop treating Q as a one-button nuke.",
+  "body": "Rien's Iai costs 28 Energy at the start of each stage, so the full sequence requires 112 Energy in gross payments. You can earn Energy between stages. Nōtō gives 18 Energy and Charged Edge for two natural turns; Cross Slash '88 also gives 18. Frame Cut gives 12 on a resolved ordinary hit. Suggested conditional sequence: prepare Nōtō, open Iai when affordable, use the appropriate Kata/Skill inputs to rebuild Energy, then continue the queued stages. Save No Continue for a broken target if it can be arranged without losing the useful opportunity. This is a kit-derived rotation suggestion, not a measured optimal loop.",
+  "flair": "Rotation help",
+  "comments": [
+    {
+      "id": 10837,
+      "user": "IaiStepFour",
+      "main": "Rien",
+      "body": "the chain survives a wave transition too. i didn't realize that when first reading her kit",
+      "score": 58,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181605100
+    },
+    {
+      "id": 10838,
+      "user": "KataAccounting",
+      "main": "Rien",
+      "body": "4 Energy back after the final hit, 8 if all four stages complete within one natural-turn interval. Do not subtract that from the amount you need to start the last stage.",
+      "score": 41,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181605200
+    },
+    {
+      "id": 10840,
+      "user": "PleaseFixMyKata",
+      "main": "Rien",
+      "body": "so when i have 27 energy i'm not bugged i'm just poor",
+      "score": 96,
+      "replies": [
+        {
+          "id": 10839,
+          "user": "EnergyIsNotFree",
+          "main": "Rien",
+          "body": "welcome to vectra",
+          "score": 67,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181605400
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181605300
+    },
+    {
+      "id": 10841,
+      "user": "HalfOpenInterval",
+      "main": "Neutral",
+      "body": "P2 copies at 30% damage and doesn't earn Energy/SP or Toughness. Don't count its copied hits as extra inputs for resource generation.",
+      "score": 32,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181605500
+    },
+    {
+      "id": 10842,
+      "user": "RienComboSurvivor",
+      "main": "Rien",
+      "body": "Would be interested in whether waiting for break loses more than it gains on a short wave. No Continue gets a benefit but a dead wave is a dead wave.",
+      "score": 24,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181605600
+    }
+  ],
+  "votes": 167,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181605000,
+  "publishedAt": 1796181605000
+},
+{
+  "tab": "Artea after hours 8",
+  "sub": "NexusTheorycrafting",
+  "author": "SolarFlareDefender",
+  "title": "Planos: when do you actually press Ult instead of hoarding Radiance?",
+  "body": "At 40–74 Radiance, Grounded Verdict spends 40 and deals 360% ATK AoE with +20% against Glint-marked enemies, keeping Glints. At 75+ the mode changes to Solar Flare, spending the entire gauge for 240% ATK AoE and a three-turn buff/form. Exactly 100 extends it to four turns and adds more detonation damage. My working approach: mark enemies with Thermal Rise or Glintfall; activate Solar Halo when allies can actually attack marked targets; use Vanishing Point when detonating is useful. For short fights consider taking the early Verdict instead of waiting for 100. For wave chains Solar-Lunge's kill behavior may justify waiting. Anyone have a preferred threshold by encounter?",
+  "flair": "Rotation discussion",
+  "comments": [
+    {
+      "id": 10843,
+      "user": "GlintAccountant",
+      "main": "Planos",
+      "body": "Halo is up to 3 arrows per Planos natural turn, once per allied offensive action. Six hits on a Basic aren't six Halo triggers.",
+      "score": 44,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181608100
+    },
+    {
+      "id": 10844,
+      "user": "NoEyesStillHits",
+      "main": "Planos",
+      "body": "i see 100 and my neurons activate. please do not take this away from me",
+      "score": 92,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181608200
+    },
+    {
+      "id": 10845,
+      "user": "BladeWithoutSight",
+      "main": "Planos",
+      "body": "For a lone boss, the first eligible Halo arrow between Planos turns also returns 4 Radiance. Still, Solar-Lunge can't chain kills on a single living boss.",
+      "score": 38,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181608300
+    },
+    {
+      "id": 10847,
+      "user": "ActuallyReadsKits",
+      "main": "Neutral",
+      "body": "Raw multiplier sanity check: against a marked enemy, Grounded Verdict's 360% x 1.2 = 432% before other modifiers if the stated increase is applied multiplicatively to its base. That's initial cast only, not a comparison with a full Solar Flare window.",
+      "score": 27,
+      "replies": [
+        {
+          "id": 10846,
+          "user": "SolarFlareDefender",
+          "main": "Planos",
+          "body": "this is the distinction i was looking for. burst now vs value later",
+          "score": 19,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181608500
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181608400
+    },
+    {
+      "id": 10848,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "body": "why does he have a gambling decision without the gambling",
+      "score": 37,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181608600
+    }
+  ],
+  "votes": 189,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181608000,
+  "publishedAt": 1796181608000
+},
+{
+  "tab": "Artea after hours 9",
+  "sub": "NexusTheorycrafting",
+  "author": "RetaliationLobby",
+  "title": "Astarte: stop consuming Trespass immediately before her Ultimate",
+  "body": "The Red Line marks all enemies. Qinglin Boundary boosts her Reprisal and adds Burn on an attacker. The Forest's Last Word consumes Trespass, while Mercy Was the Warning gets an extra lash on already-marked enemies and then refreshes Trespass without consuming it. If both attacks are ready, Ult before Skill 3 can preserve the marked-target benefits, assuming turn order and mark expiry allow it. For a marked target, the listed Ult and Skill 3 ATK coefficients are 320+100 and 210+120 respectively, before mitigation, Burn-dependent CRIT effects or other bonuses. Don't treat the combined 750% as final damage.",
+  "flair": "Kit details",
+  "comments": [
+    {
+      "id": 10849,
+      "user": "AstarT0DefenseForce",
+      "main": "Astarte",
+      "body": "Finally somebody acknowledges order matters. I used to just press whatever had the prettiest animation.",
+      "score": 61,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181611100
+    },
+    {
+      "id": 10850,
+      "user": "TrespassOnMyLawn",
+      "main": "Astarte",
+      "body": "Her Basic has the isolated marked target lash too. Once between natural turns and only if she hasn't used Reprisal. Don't count it on every Basic in a single interval.",
+      "score": 42,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181611200
+    },
+    {
+      "id": 10851,
+      "user": "HalfOpenInterval",
+      "main": "Neutral",
+      "body": "Enemy turns matter since the mark lasts 2 of theirs. Against fast enemies the clean sequence can fail.",
+      "score": 34,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181611300
+    },
+    {
+      "id": 10853,
+      "user": "WhitefireApologist",
+      "main": "Vega",
+      "body": "so her optimal rotation is paperwork then violence",
+      "score": 71,
+      "replies": [
+        {
+          "id": 10852,
+          "user": "AstarteFrontline",
+          "main": "Astarte",
+          "body": "always has been",
+          "score": 49,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181611500
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181611400
+    }
+  ],
+  "votes": 154,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181611000,
+  "publishedAt": 1796181611000
+},
+{
+  "tab": "Artea after hours 10",
+  "sub": "NexusTheorycrafting",
+  "author": "DEFMathEnjoyer",
+  "title": "Noue's stored shield damage is a separate reason to actually Basic",
+  "body": "Green Pastures gives a barrier of 24% DEF + 320. The listed stored damage is 20% of damage absorbed on allies or 35% on himself, capped at DEF, and the next landed chosen damaging Basic spends it. Example at 2000 DEF: if 500 damage is absorbed by a self shield, 175 is stored. A later landed Basic has a base 2000 + 175 = 2175 before damage modifiers. A blocked attack preserves the storage. I would use shield/taunt when incoming pressure warrants it, then cash out when a clean hit is available; don't neglect the party to chase a damage number.",
+  "flair": "Damage & rotation",
+  "comments": [
+    {
+      "id": 10854,
+      "user": "ParryStandard",
+      "main": "Noue",
+      "body": "The cap is the important bit. Stored damage isn't a license to stall forever and keep stacking it.",
+      "score": 42,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181614100
+    },
+    {
+      "id": 10855,
+      "user": "MrSanctuary",
+      "main": "Noue",
+      "body": "I like using Skill 2 for the taunt and damage reduction, but the reflection isn't the same thing as stored shield absorption.",
+      "score": 47,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181614200
+    },
+    {
+      "id": 10856,
+      "user": "CrackedShieldEnjoyer",
+      "main": "Aiax & Atena",
+      "body": "aiax mains when the priest starts hitting back",
+      "score": 43,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181614300
+    },
+    {
+      "id": 10858,
+      "user": "NoueConfessional",
+      "main": "Noue",
+      "body": "imagine confessing to a man who is actively accumulating your damage as evidence",
+      "score": 81,
+      "replies": [
+        {
+          "id": 10857,
+          "user": "DEFMathEnjoyer",
+          "main": "Noue",
+          "body": "theological debt collection",
+          "score": 49,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181614500
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181614400
+    }
+  ],
+  "votes": 143,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181614000,
+  "publishedAt": 1796181614000
+},
+{
+  "tab": "Artea after hours 11",
+  "sub": "NexusTheorycrafting",
+  "author": "HimitsuDefenseForce",
+  "title": "Hanae and Nsoromma: Territory slots are my actual rotation problem",
+  "body": "Hanae's Matumbawe Miko lasts two Hanae natural turns, boosts effigy speed and allied Summon/Companion DMG, remembers first effigy actions and replays them at expiry. Only one allied Territory can be active. Her description explicitly provides the attached Zone instead when the Territory is blocked. Nsoromma's Sankofa creates Abode Santann as a Territory. I want to use them together without wasting Hanae's main window. Tentative plan: summon Himitsu/Tulia as needed, let them establish actions before Recall if I'm using it for a replay, and choose a deliberate Territory order instead of blindly casting both Ultimates. What sequencing do people prefer?",
+  "flair": "Team rotation",
+  "comments": [
+    {
+      "id": 10859,
+      "user": "PrayForTulia",
+      "main": "Hanae",
+      "body": "if i cast the recall before they've acted i summon both instead. different use case, not a failed replay",
+      "score": 52,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181617100
+    },
+    {
+      "id": 10860,
+      "user": "SixOfSixAgain",
+      "main": "Hanae",
+      "body": "3 Habari for the full-output Recall when there's an eligible remembered action. That's in the visible description.",
+      "score": 38,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181617200
+    },
+    {
+      "id": 10861,
+      "user": "SankofaStockholder",
+      "main": "Nsoromma",
+      "body": "I would let Hanae's Territory expire before starting Sankofa if the fight allows it. But waiting may cost actual damage and turns, so depends on the stage.",
+      "score": 33,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181617300
+    },
+    {
+      "id": 10862,
+      "user": "EbanRecipient",
+      "main": "Nsoromma",
+      "body": "the Zone fallback is at least a way to salvage the cast; it doesn't give the full Territory effects.",
+      "score": 27,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181617400
+    },
+    {
+      "id": 10863,
+      "user": "NoMoreCaps",
+      "main": "Hanae",
+      "body": "great another reason my team is a fucking calendar",
+      "score": 85,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181617500
+    }
+  ],
+  "votes": 175,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181617000,
+  "publishedAt": 1796181617000
+},
+{
+  "tab": "Artea after hours 12",
+  "sub": "NexusTheorycrafting",
+  "author": "AuditTheSun",
+  "title": "Asteria's Calibration window is worth planning around your carry's actual turn",
+  "body": "Seconds Borrowed from Tomorrow advances the selected ally 35%, gives 15% SPD for two of their natural turns, and grants 25% Ultimate DMG (40% during Convergence). Calibrated also gives DEF ignore, 12% on the Divination target or 6% elsewhere, through their next natural turn. Convergence adds a 15% CRIT DMG bonus on Skill 2. If you're setting up an Ultimate carry, try to line up the buff and actual target before their burst. An Ultimate cast after the bonus expires isn't magically buffed because it was part of a planned rotation.",
+  "flair": "Rotation help",
+  "comments": [
+    {
+      "id": 10864,
+      "user": "Timeline.exe",
+      "main": "Asteria",
+      "body": "35% action advance is a scheduling tool. Sometimes i want the support to act first instead of bringing the damage dealer forward prematurely.",
+      "score": 45,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181620100
+    },
+    {
+      "id": 10865,
+      "user": "HUDGrievance",
+      "main": "Asteria",
+      "body": "please show me a clean icon countdown so my tiny brain can handle the buffs",
+      "score": 61,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181620200
+    },
+    {
+      "id": 10866,
+      "user": "GodEngineLeaker",
+      "main": "Asteria",
+      "body": "Convergence also reduces Reversal cost from 30 to 15. Don't spend all your time calculating the carry's damage if your protected ally is about to get hammered.",
+      "score": 31,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181620300
+    },
+    {
+      "id": 10867,
+      "user": "APBudgetOffice",
+      "main": "Kallen",
+      "body": "good point. don't assume SPD and advance mean a free extra action within any arbitrary AV window.",
+      "score": 23,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181620400
+    },
+    {
+      "id": 10868,
+      "user": "AsteriaCalendarClub",
+      "main": "Asteria",
+      "body": "my toaster has an appointment book",
+      "score": 77,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181620500
+    }
+  ],
+  "votes": 132,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181620000,
+  "publishedAt": 1796181620000
+},
+{
+  "tab": "Artea after hours 13",
+  "sub": "NexusTheorycrafting",
+  "author": "FuinWitness",
+  "title": "Ipheion is literally borrowing from his health bar. Where is the repayment in your rotation?",
+  "body": "Kari: Canghe, Lend Me pays 10% Max HP nonlethally, records Owed and gives 3 Karma. Fūin no Ji applies a seal on hit one; if the target was sealed already, the final hit triggers a tick and keeps duration. Pin the Current refreshes the primary seal and spreads it to one adjacent unsealed enemy. The Ultimate benefits from Karma against sealed enemies and repays Owed, healing himself and the lowest-HP% ally, then resetting both counters. My suggested pattern is establish Fuin, use the loan when safe, spread or refresh as needed, then cash out on sealed targets. Order can change with HP, enemy turns and available Skill Points.",
+  "flair": "Kit details",
+  "comments": [
+    {
+      "id": 10869,
+      "user": "DoTDoesNotCrit",
+      "main": "Ipheion",
+      "body": "the Basic has extra bead hits and a 6% next-action delay against a sealed target. Use the seal for your low-resource turns too.",
+      "score": 46,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181623100
+    },
+    {
+      "id": 10870,
+      "user": "FourKarmaAndNoBitches",
+      "main": "Ipheion",
+      "body": "WE FINALLY GOT A GUIDE THAT ISNT ABOUT FUCKING CLOVERS",
+      "score": 108,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181623200
+    },
+    {
+      "id": 10871,
+      "user": "PinkFlameNurse",
+      "main": "Vindell",
+      "body": "I would like to try him with Vindell to see how the sustain feels when using his HP payment. No actual test yet.",
+      "score": 33,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181623300
+    },
+    {
+      "id": 10872,
+      "user": "HalfOpenInterval",
+      "main": "Neutral",
+      "body": "Avoid claiming that the nonlethal HP cost is enemy damage, or that a shield absorbs it, without checking runtime. Different mechanics.",
+      "score": 25,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181623400
+    },
+    {
+      "id": 10873,
+      "user": "FuinWitness",
+      "main": "Ipheion",
+      "body": "yes. my crane is not a credit card",
+      "score": 72,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181623500
+    }
+  ],
+  "votes": 196,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181623000,
+  "publishedAt": 1796181623000
+},
+{
+  "tab": "Artea after hours 14",
+  "sub": "NexusLore",
+  "author": "RienComboSurvivor",
+  "title": "Rien's dumpling line is my favorite kind of regional worldbuilding",
+  "body": "Something to Share: Street Food says the Eight-Bit Quarter stall changed to a softer wrapper. She prefers the old one but still buys them. I want an ordinary Vectra quest where we help the vendor source the old ingredient, with Rien debating whether the change actually matters. Maybe Ipheion visits and politely greets another advertisement. That pairing is fanon; his Outside World line does establish the tea advertisement incident.",
+  "flair": "Quest concept",
+  "comments": [
+    {
+      "id": 10874,
+      "user": "RienInputBuffer",
+      "main": "Rien",
+      "body": "a small local quest with no forced emotional climax would be so nice",
+      "score": 56,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181626100
+    },
+    {
+      "id": 10876,
+      "user": "FuinWitness",
+      "main": "Ipheion",
+      "body": "the advertisement is going to remember him as its most loyal customer",
+      "score": 88,
+      "replies": [
+        {
+          "id": 10875,
+          "user": "FourKarmaAndNoBitches",
+          "main": "Ipheion",
+          "body": "Canghe steals the dumpling. quest complete.",
+          "score": 64,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181626300
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181626200
+    },
+    {
+      "id": 10877,
+      "user": "EnergyIsNotFree",
+      "main": "Rien",
+      "body": "i would actually like optional small tasks that establish the city economy. not every tech setting needs another murderous robot",
+      "score": 41,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181626400
+    },
+    {
+      "id": 10878,
+      "user": "PleaseFixMyKata",
+      "main": "Rien",
+      "body": "can we learn how to make the dumplings instead of fighting 16 dudes behind the stall",
+      "score": 76,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181626500
+    }
+  ],
+  "votes": 174,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181626000,
+  "publishedAt": 1796181626000
+},
+{
+  "tab": "Artea after hours 15",
+  "sub": "NexusTheorycrafting",
+  "author": "GremoryLabEthics",
+  "title": "Gremory's devices are not an infinite follow-up machine",
+  "body": "Hold for Measurement attaches the Manipulator if the target survives; if it dies, the old Manipulator stays. Overpressure can trigger Reflex Test on the attached target, within the same once-per-scheduled-turn allowance. Catastrophic Yield can also trigger that test if the attached target survives, and refreshes active devices to 3 turns. Blind Assay deploys the Reagent Rig and rolls a buff/debuff/shield, doing no damage itself. My conditional plan is attach to a durable target, deploy Rig if needed, use Overpressure when it can actually trigger a useful test, and time Ult before devices expire. Do not add a Reflex Test for every hit in the Ultimate.",
+  "flair": "Rotation discussion",
+  "comments": [
+    {
+      "id": 10879,
+      "user": "ReagentSafetyInspector",
+      "main": "Gremory",
+      "body": "eleven Ult hits. first eight equal, last three each 40% larger. That means 12.2 equal-hit units across the full animation, assuming the displayed total already includes the distribution. Don't multiply the listed TOTAL by 11.",
+      "score": 54,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181629100
+    },
+    {
+      "id": 10880,
+      "user": "RiggedSinceDayOne",
+      "main": "Gremory",
+      "body": "i am begging people to stop calling Rig a dead button when etchant exists",
+      "score": 61,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181629200
+    },
+    {
+      "id": 10881,
+      "user": "EtchantEnjoyer",
+      "main": "Gremory",
+      "body": "Catalyst, Etchant and Stabilizer give different kinds of value. Rig can be useful even if your damage test doesn't show the shield's value.",
+      "score": 40,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181629300
+    },
+    {
+      "id": 10883,
+      "user": "CollarLinkWitness",
+      "main": "Grix",
+      "body": "she gives you a questionnaire before the nuke",
+      "score": 76,
+      "replies": [
+        {
+          "id": 10882,
+          "user": "GremoryLabEthics",
+          "main": "Gremory",
+          "body": "for science",
+          "score": 21,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796181629500
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181629400
+    },
+    {
+      "id": 10884,
+      "user": "ActuallyReadsKits",
+      "main": "Neutral",
+      "body": "If you use the Ult and Skill in the same scheduled turn, check whether the shared Reflex allowance was already spent. The text explicitly says same allowance.",
+      "score": 30,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796181629600
+    }
+  ],
+  "votes": 183,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796181629000,
+  "publishedAt": 1796181629000
 }
 ];
