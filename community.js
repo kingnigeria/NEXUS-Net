@@ -36288,5 +36288,1067 @@ const threads = [
     "status": "Fictional community editorial simulation",
     "createdAt": 1796181629000,
     "publishedAt": 1796181629000
+  },
+  {
+    "tab": "December 2 development reactions 1",
+    "sub": "NexusAgenda",
+    "author": "MalcodaMarketIndex",
+    "title": "HOLD ON. A GOLD DRAW CAN BE TWO PIECES OF COAL NOW?",
+    "body": "December 2 Sortition development configuration: half of 5★ results are inventory items. Ashveil Heartcoal, Unwritten Ink and Routestone are the three listed 5★ supplies, two per item result. The other half of the gold results are travelers or Lodestars as appropriate. The economy is explicitly provisional. I have questions.",
+    "flair": "Discussion",
+    "memeRecipe": {
+      "kind": "comparison",
+      "title": "THE TIDEBORNE EXPECTATION",
+      "items": [
+        {
+          "art": "Malcoda",
+          "caption": "I AM COMING ABOARD"
+        },
+        {
+          "art": "Vega",
+          "caption": "TWO ASHVEIL HEARTCOAL"
+        }
+      ],
+      "footer": "Fictional reaction to the provisional 5★ item split."
+    },
+    "comments": [
+      {
+        "id": 11028,
+        "user": "CasinoMain",
+        "main": "Renault",
+        "body": "imagine the gold animation and the silhouette slowly reveals two fucking rocks",
+        "score": 152,
+        "replies": [
+          {
+            "id": 11024,
+            "user": "TheRealCarryIsRent",
+            "main": "Malcoda",
+            "body": "They are PREMIUM rocks.",
+            "score": 101,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209440400
+          },
+          {
+            "id": 11027,
+            "user": "WhitefireApologist",
+            "main": "Vega",
+            "body": "Ashveil export industry finally getting respect",
+            "score": 47,
+            "replies": [
+              {
+                "id": 11025,
+                "user": "PinkFlameNurse",
+                "main": "Vindell",
+                "body": "u/WhitefireApologist your furniture debt isn't going to pay itself",
+                "score": 63,
+                "replies": [],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796209440800
+              },
+              {
+                "id": 11026,
+                "user": "WhitefireApologist",
+                "main": "Vega",
+                "body": "leave the chairs out of this",
+                "score": 38,
+                "replies": [],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796209441000
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209440600
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209440200
+      },
+      {
+        "id": 11033,
+        "user": "QuarryTax",
+        "main": "Renault",
+        "body": "The thing I want clarified is that a gold item resets Passage Priority. The next gold is therefore not necessarily a traveler, even at the threshold.",
+        "score": 84,
+        "replies": [
+          {
+            "id": 11029,
+            "user": "ActuallyReadsKits",
+            "main": "Neutral",
+            "body": "Correct for the present development rules. The item branch returns before featured selection. An existing featured guarantee remains pending.",
+            "score": 68,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209441400
+          },
+          {
+            "id": 11032,
+            "user": "NormalAttackVictim",
+            "main": "Renault",
+            "body": "so you can be waiting for a guaranteed malcoda and get the coal first?",
+            "score": 42,
+            "replies": [
+              {
+                "id": 11030,
+                "user": "MalcodaMarketIndex",
+                "main": "Malcoda",
+                "body": "yes under this implementation. Please distinguish top rarity from a character guarantee.",
+                "score": 51,
+                "replies": [],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796209441800
+              },
+              {
+                "id": 11031,
+                "user": "CasinoMain",
+                "main": "Renault",
+                "body": "u/TheRealCarryIsRent i want a refund",
+                "score": 74,
+                "replies": [],
+                "time": 0,
+                "pinned": false,
+                "createdAt": 1796209442000
+              }
+            ],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209441600
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209441200
+      },
+      {
+        "id": 11034,
+        "user": "LowSpendArtea",
+        "main": "Neutral",
+        "body": "I don't mind getting upgrade materials in principle. I care about what I have to spend to secure a specific traveler. Show the actual item split and priority terms clearly.",
+        "score": 78,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209442200
+      },
+      {
+        "id": 11035,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "",
+        "score": 92,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "memeRecipe": {
+          "kind": "template",
+          "title": "",
+          "items": [
+            {
+              "art": "Malcoda",
+              "caption": "YOUR HONOR THE COAL WAS GOLD"
+            }
+          ],
+          "footer": "",
+          "template": "court"
+        },
+        "createdAt": 1796209442400
+      }
+    ],
+    "votes": 378,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community discussion · development preview, subject to change",
+    "createdAt": 1796209440000,
+    "publishedAt": 1796209440000
+  },
+  {
+    "tab": "December 2 development reactions 2",
+    "sub": "NexusTheorycrafting",
+    "author": "HalfOpenInterval",
+    "title": "The new Sortition rates need two denominators",
+    "body": "In the current development setup, Correspondence's ordinary 5★ roll is 2.5%. Half of those outcomes are items. For a featured register with other eligible travelers and no active guarantee, the ordinary featured chance is 2.5% × 50% × 75% = 0.9375% per draw before Right of Passage. Consignment starts at 3%, giving 1.125% under equivalent assumptions. These are conditional base probabilities, not consolidated rates or finalized economy. Priority resets on any 5★ result; the featured guarantee is a separate state.",
+    "flair": "Theorycrafting",
+    "comments": [
+      {
+        "id": 11036,
+        "user": "ActuallyReadsKits",
+        "main": "Neutral",
+        "body": "Also the 75% number applies after the item branch. Calling every 5★ pull a 75/25 is misleading.",
+        "score": 61,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209444200
+      },
+      {
+        "id": 11040,
+        "user": "CloverLeafCasino",
+        "main": "Renault",
+        "body": "first time i've ever read a gacha probability post without wanting to throw my phone",
+        "score": 42,
+        "replies": [
+          {
+            "id": 11037,
+            "user": "CasinoMain",
+            "main": "Renault",
+            "body": "you are in n/NexusTheorycrafting. show some respect to the mathematics",
+            "score": 35,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209444600
+          },
+          {
+            "id": 11038,
+            "user": "QuarryTax",
+            "main": "Renault",
+            "body": "your bio says the house always wins. you of all people should understand conditional probability",
+            "score": 92,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209444800
+          },
+          {
+            "id": 11039,
+            "user": "CasinoMain",
+            "main": "Renault",
+            "body": "personal attack",
+            "score": 68,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209445000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209444400
+      },
+      {
+        "id": 11042,
+        "user": "ResourceSeamIntern",
+        "main": "Kallen",
+        "body": "The non-gold branch is 60% items; 60% of those are 3★ and the rest 4★. So conditional on a non-gold roll, 36% 3★ items, 24% 4★ items and 40% 4★ traveler/Lodestar.",
+        "score": 53,
+        "replies": [
+          {
+            "id": 11041,
+            "user": "HalfOpenInterval",
+            "main": "Neutral",
+            "body": "Yes. Keep that conditional on not getting gold. Priority affects the unconditional distribution.",
+            "score": 31,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209445400
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209445200
+      },
+      {
+        "id": 11044,
+        "user": "LowSpendArtea",
+        "main": "Neutral",
+        "body": "I'd like an actual maximum number of draws to secure the featured unit. If items can repeatedly interrupt the priority, the gold cap isn't a hard featured-unit cap.",
+        "score": 79,
+        "replies": [
+          {
+            "id": 11043,
+            "user": "ActuallyReadsKits",
+            "main": "Neutral",
+            "body": "Right. Under the present random item split there's no finite deterministic character guarantee solely from that gold threshold.",
+            "score": 46,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209445800
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209445600
+      },
+      {
+        "id": 11045,
+        "user": "TheRealCarryIsRent",
+        "main": "Malcoda",
+        "body": "i am declining to read this until someone calculates my profit margin",
+        "score": 24,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209446000
+      }
+    ],
+    "votes": 195,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community discussion · development preview, subject to change",
+    "createdAt": 1796209444000,
+    "publishedAt": 1796209444000
+  },
+  {
+    "tab": "December 2 development reactions 3",
+    "sub": "NexusFandom",
+    "author": "UIUnpaidIntern",
+    "title": "Registered Travelers list finally retains its scroll position",
+    "body": "The latest main update preserves the scrolled unit list when Sortition rerenders after a click. Small change but selecting someone at the bottom of a long roster should stop feeling like a punishment. I haven't personally run the updated browser build yet.",
+    "flair": "UI discussion",
+    "comments": [
+      {
+        "id": 11046,
+        "user": "WeekendBetaTester",
+        "main": "Neutral",
+        "body": "Please carry that behavior over to long Data Bank lists wherever appropriate. I lose my place constantly.",
+        "score": 59,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209448200
+      },
+      {
+        "id": 11047,
+        "user": "HanaeWardrobe",
+        "main": "Hanae",
+        "body": "the actual endgame is scrolling back down to my main's outfit",
+        "score": 48,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209448400
+      },
+      {
+        "id": 11049,
+        "user": "RienInputBuffer",
+        "main": "Rien",
+        "body": "I prefer keeping position on selection but resetting when changing categories. Different navigation intents.",
+        "score": 44,
+        "replies": [
+          {
+            "id": 11048,
+            "user": "UIUnpaidIntern",
+            "main": "Neutral",
+            "body": "exactly. don't make me inherit the previous category's scroll halfway down an unrelated list.",
+            "score": 31,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209448800
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209448600
+      },
+      {
+        "id": 11052,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "u/UIUnpaidIntern has finally received their unpaid overtime reward",
+        "score": 67,
+        "replies": [
+          {
+            "id": 11050,
+            "user": "UIUnpaidIntern",
+            "main": "Neutral",
+            "body": "two coal apparently",
+            "score": 99,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209449200
+          },
+          {
+            "id": 11051,
+            "user": "MalcodaMarketIndex",
+            "main": "Malcoda",
+            "body": "premium coal.",
+            "score": 42,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209449400
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209449000
+      }
+    ],
+    "votes": 136,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community discussion · development preview, subject to change",
+    "createdAt": 1796209448000,
+    "publishedAt": 1796209448000
+  },
+  {
+    "tab": "December 2 development reactions 4",
+    "sub": "NexusLore",
+    "author": "ArchiveCartographer",
+    "title": "The new Natural History entries finally give us a vocabulary for appearance vs ancestry",
+    "body": "The player-facing Data Bank now distinguishes morphotype, inherited adaptations and personal attunement. Beastkin is a common descriptive name; Therian is a broader natural-history classification. Similar external features don't automatically establish close ancestry. That's a useful framework for discussing characters without assuming horns or animal ears tell us everything about their origins. Please keep undisclosed ancestry out of this thread.",
+    "flair": "Lore",
+    "comments": [
+      {
+        "id": 11053,
+        "user": "NightshadeLoreNerd",
+        "main": "Delia",
+        "body": "The Elven Peoples entry also separates longevity, inherited sensory features and individual supernatural abilities. I like that distinction.",
+        "score": 72,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209452200
+      },
+      {
+        "id": 11057,
+        "user": "DataBankIntern",
+        "main": "Neutral",
+        "body": "The new entries explicitly establish that wings and halos alone can't prove celestial descent. Important for the usual powerscaling diagrams.",
+        "score": 64,
+        "replies": [
+          {
+            "id": 11054,
+            "user": "GenesisInvestmentTrust",
+            "main": "Nsoromma",
+            "body": "wait so i can't classify everybody by the size of their effects anymore",
+            "score": 27,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209452600
+          },
+          {
+            "id": 11055,
+            "user": "ArchiveCartographer",
+            "main": "Serre",
+            "body": "you could never do that",
+            "score": 93,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209452800
+          },
+          {
+            "id": 11056,
+            "user": "BumwatchArtea",
+            "main": "Neutral",
+            "body": "n/NexusAgenda in shambles",
+            "score": 62,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209453000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209452400
+      },
+      {
+        "id": 11058,
+        "user": "AstarteFrontline",
+        "main": "Astarte",
+        "body": "Antlered and lupine populations are examples in the Beastkin entry. I'd love regional stories to show their local traditions without treating them as one uniform people.",
+        "score": 55,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209453200
+      },
+      {
+        "id": 11059,
+        "user": "CollarLinkWitness",
+        "main": "Grix",
+        "body": "so you're telling me the wolf man and the scout can both have lupine features without being related. there go half the family tree posts",
+        "score": 81,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209453400
+      },
+      {
+        "id": 11060,
+        "user": "ArteaTranslationTeam",
+        "main": "Neutral",
+        "body": "Morphotype is descriptive vocabulary, not a definitive ancestry chart. The entries preserve plenty of open questions.",
+        "score": 47,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209453600
+      }
+    ],
+    "votes": 243,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community discussion · development preview, subject to change",
+    "createdAt": 1796209452000,
+    "publishedAt": 1796209452000
+  },
+  {
+    "tab": "December 2 development reactions 5",
+    "sub": "NexusLore",
+    "author": "Timeline.exe",
+    "title": "the synthetic life Data Bank entry is an actual Asteria discussion starter",
+    "body": "Vectra's new public Synthetic Life entry distinguishes tools from artificial beings with independently maintained consciousness. It also says self-directed Will may establish personal attunement regardless of bodily origin. That gives us something concrete to discuss alongside Asteria's existing unknown calculations. I'm interested in her choices and agency. Her calculations still don't establish what Finality truly means.",
+    "flair": "Lore",
+    "comments": [
+      {
+        "id": 11061,
+        "user": "AsteriaCalendarClub",
+        "main": "Asteria",
+        "body": "I love the possibility of a story where a mundane decision matters to her even if it has nothing to do with her mysterious equations.",
+        "score": 69,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209456200
+      },
+      {
+        "id": 11065,
+        "user": "GodEngineLeaker",
+        "main": "Asteria",
+        "body": "the word Will is doing a LOT of work here. i need to reread the public entries.",
+        "score": 37,
+        "replies": [
+          {
+            "id": 11062,
+            "user": "ArchiveCartographer",
+            "main": "Serre",
+            "body": "Same. It opens a question about artificial life generally without answering every question about Asteria specifically.",
+            "score": 48,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209456600
+          },
+          {
+            "id": 11063,
+            "user": "Timeline.exe",
+            "main": "Asteria",
+            "body": "thank you for once not posting a fake timeline diagram",
+            "score": 53,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209456800
+          },
+          {
+            "id": 11064,
+            "user": "GodEngineLeaker",
+            "main": "Asteria",
+            "body": "the timeline diagram is currently in peer review",
+            "score": 62,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209457000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209456400
+      },
+      {
+        "id": 11066,
+        "user": "RienInputBuffer",
+        "main": "Rien",
+        "body": "The augmentation line matters too. Cybernetics doesn't erase someone's history or biological origin.",
+        "score": 42,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209457200
+      },
+      {
+        "id": 11068,
+        "user": "FuinWitness",
+        "main": "Ipheion",
+        "body": "u/Timeline.exe we have an actual lightning lore thread. nobody move",
+        "score": 89,
+        "replies": [
+          {
+            "id": 11067,
+            "user": "FourKarmaAndNoBitches",
+            "main": "Ipheion",
+            "body": "OUR FANDOM HAS A SECOND TOPIC",
+            "score": 112,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209457600
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209457400
+      }
+    ],
+    "votes": 204,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community discussion · development preview, subject to change",
+    "createdAt": 1796209456000,
+    "publishedAt": 1796209456000
+  },
+  {
+    "tab": "December 2 development reactions 6",
+    "sub": "NexusLore",
+    "author": "GoldLeafScholar",
+    "title": "Aquatic peoples: I'd love Canghai quests that use the new ecology information",
+    "body": "The new Aquatic Peoples entry mentions differing respiration, humidity and pressure needs, as well as Jiaoren communities and coastal traditions. Imagine a small fan-proposed quest about adapting a trade stop or a grotto passage for visitors with different environmental needs. Malcoda and Hanae could bring different priorities to that discussion. This is a quest idea, not announced content.",
+    "flair": "Quest concept",
+    "comments": [
+      {
+        "id": 11069,
+        "user": "HanaeWardrobe",
+        "main": "Hanae",
+        "body": "immediately imagining a little humidity chamber with cute decorations",
+        "score": 43,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209460200
+      },
+      {
+        "id": 11070,
+        "user": "JellyfishPropaganda",
+        "main": "Hanae",
+        "body": "Let Hanae explain the practical needs of a patient instead of making every aquatic encounter another mysterious sea creature spectacle.",
+        "score": 56,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209460400
+      },
+      {
+        "id": 11073,
+        "user": "TheRealCarryIsRent",
+        "main": "Malcoda",
+        "body": "finally someone acknowledges the infrastructure cost of a grotto visit",
+        "score": 47,
+        "replies": [
+          {
+            "id": 11071,
+            "user": "ShipTaxCollector",
+            "main": "Malcoda",
+            "body": "u/TheRealCarryIsRent's bio says send invoice inquiries elsewhere. where is elsewhere",
+            "score": 71,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209460800
+          },
+          {
+            "id": 11072,
+            "user": "TheRealCarryIsRent",
+            "main": "Malcoda",
+            "body": "that information is billable",
+            "score": 64,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209461000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209460600
+      },
+      {
+        "id": 11074,
+        "user": "WestermarkLocal",
+        "main": "Banami",
+        "body": "Could also be a nice exploration tutorial about why different settlement architecture exists.",
+        "score": 32,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209461200
+      },
+      {
+        "id": 11075,
+        "user": "SixOfSixAgain",
+        "main": "Hanae",
+        "body": "i would spend actual time on a quest like this. preferably hanae doesn't tell the whole city my medical history",
+        "score": 58,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209461400
+      }
+    ],
+    "votes": 158,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community discussion · development preview, subject to change",
+    "createdAt": 1796209460000,
+    "publishedAt": 1796209460000
+  },
+  {
+    "tab": "December 2 development reactions 7",
+    "sub": "NexusLore",
+    "author": "NoueConfessional",
+    "title": "Sol's view of celestial ancestry could make some uncomfortable regional stories",
+    "body": "The updated player-facing atlas describes a tradition of reverence toward celestial descent. The Natural History entry distinguishes celestial offices and titles from actual ancestry. I'm curious how ordinary residents and institutions interpret status differently. A fan-proposed story about a person's reputation and the way an institution treats them could explore that without prematurely revealing anyone's family history.",
+    "flair": "Lore",
+    "comments": [
+      {
+        "id": 11076,
+        "user": "AtenaApologist",
+        "main": "Aiax & Atena",
+        "body": "Give Atena an investigation where competence matters and the people she deals with still won't make her job easy. I want to see how she handles that.",
+        "score": 68,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209464200
+      },
+      {
+        "id": 11079,
+        "user": "AiaxGymMembership",
+        "main": "Aiax & Atena",
+        "body": "and let Aiax do actual investigative work too. i am tired of people acting like his shoulders are the entire character",
+        "score": 54,
+        "replies": [
+          {
+            "id": 11077,
+            "user": "AtenaEnthusiast",
+            "main": "Aiax & Atena",
+            "body": "your display name is Shoulder Department",
+            "score": 88,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209464600
+          },
+          {
+            "id": 11078,
+            "user": "AiaxGymMembership",
+            "main": "Aiax & Atena",
+            "body": "I CONTAIN MULTITUDES",
+            "score": 74,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209464800
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209464400
+      },
+      {
+        "id": 11080,
+        "user": "MrSanctuary",
+        "main": "Noue",
+        "body": "Would be interesting to see Noue handle traditions he's uncomfortable questioning. No need to turn every conversation into an exposition dump.",
+        "score": 45,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209465000
+      },
+      {
+        "id": 11081,
+        "user": "ArteaTranslationTeam",
+        "main": "Neutral",
+        "body": "Worth sticking to what the visible atlas says. The new natural history vocabulary is not confirmation of anyone's specific ancestry.",
+        "score": 61,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209465200
+      }
+    ],
+    "votes": 179,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community discussion · development preview, subject to change",
+    "createdAt": 1796209464000,
+    "publishedAt": 1796209464000
+  },
+  {
+    "tab": "December 2 development reactions 8",
+    "sub": "NexusFandom",
+    "author": "WestermarkLocal",
+    "title": "Character-specific messages are the exact small quest system I wanted",
+    "body": "The new Nexus Link Messages / Chronicle work is a review-stage authored pilot. The active character is the sender and dialogue choices are authored. There are character-specific threads and optional location check-ins; this is not live generative NPC chat. I like that a conversation can give us a reason to actually walk somewhere in Artea. I want ordinary interactions alongside major realm sagas.",
+    "flair": "Development discussion",
+    "memeRecipe": {
+      "kind": "reaction",
+      "title": "NEXUS LINK NOTIFICATIONS",
+      "items": [
+        {
+          "art": "Banami",
+          "caption": "CAN YOU HELP ME WITH SOMETHING?"
+        },
+        {
+          "art": "Renault",
+          "caption": "IS IT PAID THIS TIME"
+        }
+      ],
+      "footer": "Imagined messages, not actual authored dialogue."
+    },
+    "comments": [
+      {
+        "id": 11085,
+        "user": "BanamiTaxiService",
+        "main": "Banami",
+        "body": "we finally have somewhere for the unpaid wardrobe lawsuit to take place",
+        "score": 92,
+        "replies": [
+          {
+            "id": 11082,
+            "user": "QuarryTax",
+            "main": "Renault",
+            "body": "send the invoice as renault",
+            "score": 76,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209468400
+          },
+          {
+            "id": 11083,
+            "user": "CasinoMain",
+            "main": "Renault",
+            "body": "the recipient has blocked you",
+            "score": 81,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209468600
+          },
+          {
+            "id": 11084,
+            "user": "Kallen2ndOpinion",
+            "main": "Kallen",
+            "body": "some of us would like a normal conversation between siblings please",
+            "score": 64,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209468800
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209468200
+      },
+      {
+        "id": 11086,
+        "user": "ArchiveCartographer",
+        "main": "Serre",
+        "body": "A Serre conversation that leads into a real expedition would be lovely. Please give it space to be about the people rather than just unlock a reward.",
+        "score": 57,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209469000
+      },
+      {
+        "id": 11087,
+        "user": "RienInputBuffer",
+        "main": "Rien",
+        "body": "I'm glad the speaker is the actual selected character. Generic self-insert replies would be weird in this cast.",
+        "score": 46,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209469200
+      },
+      {
+        "id": 11088,
+        "user": "DataBankIntern",
+        "main": "Neutral",
+        "body": "Review pilot, not release. The proposed rewards and exact stories can still change.",
+        "score": 28,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209469400
+      },
+      {
+        "id": 11089,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "if the next message is from u/MalcodaMarketIndex asking for coal i am deleting the phone",
+        "score": 103,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209469600
+      }
+    ],
+    "votes": 264,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community discussion · development preview, subject to change",
+    "createdAt": 1796209468000,
+    "publishedAt": 1796209468000
+  },
+  {
+    "tab": "December 2 development reactions 9",
+    "sub": "NexusFandom",
+    "author": "FandomArchivist",
+    "title": "patch day thread: lore people and sortition people are having two completely different mornings",
+    "body": "One half of the community is discussing the nature of inherited traits. The other half is calculating the chance of getting premium coal instead of Malcoda. Meanwhile the message pilot gives us something to anticipate that isn't another damage number. What part of the new development work are you actually interested in?",
+    "flair": "Discussion",
+    "memeRecipe": {
+      "kind": "roster",
+      "title": "THE PATCH DAY COMMUNITY",
+      "items": [
+        {
+          "art": "Serre",
+          "caption": "READING NATURAL HISTORY"
+        },
+        {
+          "art": "Malcoda",
+          "caption": "SORTITION ECONOMICS"
+        },
+        {
+          "art": "Banami",
+          "caption": "CHECKING THE INBOX"
+        },
+        {
+          "art": "Ipheion",
+          "caption": "TRYING TO ADD A BIRD AS A CONTACT"
+        }
+      ],
+      "footer": "Imagined fan reactions."
+    },
+    "comments": [
+      {
+        "id": 11090,
+        "user": "BumwatchArtea",
+        "main": "Neutral",
+        "body": "all i'm asking for is the ability to send a fictional character a strongly worded message about the economy",
+        "score": 82,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209472200
+      },
+      {
+        "id": 11091,
+        "user": "NightshadeLoreNerd",
+        "main": "Delia",
+        "body": "Natural History. I'm happy the world can support interesting questions that aren't necessarily answered immediately.",
+        "score": 55,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209472400
+      },
+      {
+        "id": 11095,
+        "user": "NormalAttackVictim",
+        "main": "Renault",
+        "body": "the priority rules. before i get invested in a specific unit i want those to be clear",
+        "score": 63,
+        "replies": [
+          {
+            "id": 11092,
+            "user": "BleedAndBelieve",
+            "main": "Grix",
+            "body": "Agreed. People should be able to read the allocation terms and understand their worst-case situation.",
+            "score": 38,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209472800
+          },
+          {
+            "id": 11093,
+            "user": "QuarryTax",
+            "main": "Renault",
+            "body": "look at us agreeing again. u/CollarLinkWitness is going to start calling this collusion",
+            "score": 57,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209473000
+          },
+          {
+            "id": 11094,
+            "user": "CollarLinkWitness",
+            "main": "Grix",
+            "body": "i was enjoying my fucking breakfast",
+            "score": 92,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209473200
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209472600
+      },
+      {
+        "id": 11096,
+        "user": "HanaeWardrobe",
+        "main": "Hanae",
+        "body": "messages and little regional interactions. i'd also love to see more characters in their everyday environments.",
+        "score": 47,
+        "replies": [],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209473400
+      },
+      {
+        "id": 11099,
+        "user": "FuinWitness",
+        "main": "Ipheion",
+        "body": "canghe contact in the phone when",
+        "score": 76,
+        "replies": [
+          {
+            "id": 11097,
+            "user": "FourKarmaAndNoBitches",
+            "main": "Ipheion",
+            "body": "THE BIRD CANNOT FUCKING TYPE",
+            "score": 101,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209473800
+          },
+          {
+            "id": 11098,
+            "user": "NoEyesStillHits",
+            "main": "Planos",
+            "body": "neither can i apparently",
+            "score": 84,
+            "replies": [],
+            "time": 0,
+            "pinned": false,
+            "createdAt": 1796209474000
+          }
+        ],
+        "time": 0,
+        "pinned": false,
+        "createdAt": 1796209473600
+      }
+    ],
+    "votes": 310,
+    "age": 0,
+    "archived": false,
+    "status": "Fictional community discussion · development preview, subject to change",
+    "createdAt": 1796209472000,
+    "publishedAt": 1796209472000
   }
 ];
