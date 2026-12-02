@@ -39762,5 +39762,543 @@ const threads = [
       }
     ]
   }
+},
+{
+  "tab": "i will NOT be normal about a summer Aiax skin",
+  "sub": "NexusAfterHours",
+  "author": "AiaxGymMembership",
+  "main": "Aiax & Atena",
+  "title": "i will NOT be normal about a summer Aiax skin",
+  "body": "if he ever gets a beach outfit my financial plan is fucked. i am preemptively blaming the devs.",
+  "flair": "Thirstposting",
+  "topic": "Thirstposting",
+  "comments": [
+    {
+      "id": 11236,
+      "user": "AshveilHeart",
+      "main": "Vega",
+      "body": "bitch get in line i've been waiting for Vega since forever",
+      "score": 82,
+      "replies": [
+        {
+          "id": 11234,
+          "user": "AiaxGymMembership",
+          "main": "Aiax & Atena",
+          "body": "your man lives in a volcano and you're asking for beachwear. BE SERIOUS",
+          "score": 61,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796248561100
+        },
+        {
+          "id": 11235,
+          "user": "AshveilHeart",
+          "main": "Vega",
+          "body": "HE CAN BE HOT IN TWO FUCKING LOCATIONS",
+          "score": 111,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796248561200
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248561300
+    },
+    {
+      "id": 11237,
+      "user": "GrixDefenseLeague",
+      "main": "Grix",
+      "body": "Grix deserves a damn summer outfit too. tired of the gym lobby monopolizing the budget",
+      "score": 46,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248561400
+    },
+    {
+      "id": 11238,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "body": "three grown fandoms fighting over imaginary swimwear. god bless this stupid game",
+      "score": 95,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248561500,
+      "memeRecipe": {
+        "kind": "template",
+        "template": "court",
+        "items": [
+          {
+            "art": "Malcoda",
+            "caption": "INSOLVENCY HEARING"
+          }
+        ]
+      }
+    }
+  ],
+  "votes": 281,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796248561000,
+  "publishedAt": 1796248561000,
+  "memeRecipe": {
+    "kind": "template",
+    "template": "wanted",
+    "items": [
+      {
+        "art": "Aiax",
+        "caption": "WANTED FOR FINANCIAL NEGLIGENCE"
+      }
+    ]
+  }
+},
+{
+  "tab": "the men's department is loud as fuck today. WHERE ARE MY DELIA GIRLS",
+  "sub": "NexusAfterHours",
+  "author": "CanopyCFO",
+  "main": "Delia",
+  "title": "the men's department is loud as fuck today. WHERE ARE MY DELIA GIRLS",
+  "body": "I demand equal representation in the disastrous costume spending discourse.",
+  "flair": "Thirstposting",
+  "topic": "Thirstposting",
+  "comments": [
+    {
+      "id": 11241,
+      "user": "HanaeWardrobe",
+      "main": "Hanae",
+      "body": "Hanae in an elegant evening outfit would ruin my entire month",
+      "score": 71,
+      "replies": [
+        {
+          "id": 11239,
+          "user": "CanopyCFO",
+          "main": "Delia",
+          "body": "the jellyfish lobby has entered my fucking office again",
+          "score": 69,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796248562100
+        },
+        {
+          "id": 11240,
+          "user": "HanaeWardrobe",
+          "main": "Hanae",
+          "body": "yes and we brought a better dress",
+          "score": 102,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796248562200
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248562300
+    },
+    {
+      "id": 11242,
+      "user": "AtenaApologist",
+      "main": "Aiax & Atena",
+      "body": "ATENA IN A SUIT. THAT'S THE FUCKING POST.",
+      "score": 95,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248562400
+    },
+    {
+      "id": 11243,
+      "user": "EtchantEnjoyer",
+      "main": "Gremory",
+      "body": "Gremory can wear anything and somehow make the rest of us look like unpaid interns",
+      "score": 40,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248562500
+    },
+    {
+      "id": 11244,
+      "user": "SerreWardrobe",
+      "main": "Serre",
+      "body": "glasses and a sharply tailored coat. i have one weakness and this goddamn game knows it",
+      "score": 47,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248562600
+    }
+  ],
+  "votes": 216,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796248562000,
+  "publishedAt": 1796248562000,
+  "memeRecipe": {
+    "kind": "template",
+    "template": "podium",
+    "items": [
+      {
+        "art": "Delia",
+        "caption": "THE WOMEN'S DIVISION"
+      }
+    ]
+  }
+},
+{
+  "tab": "Moyin's wardrobe has more authority than this entire shitshow of a subreddit",
+  "sub": "NexusAfterHours",
+  "author": "DebtCollector_200",
+  "main": "Xie Moyin",
+  "title": "Moyin's wardrobe has more authority than this entire shitshow of a subreddit",
+  "body": "The silhouette. The attitude. The absolute audacity. Everyone else go home.",
+  "flair": "Thirstposting",
+  "topic": "Thirstposting",
+  "comments": [
+    {
+      "id": 11245,
+      "user": "GremoryLabEthics",
+      "main": "Gremory",
+      "body": "your fashion agenda is a fucking pyramid scheme",
+      "score": 52,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248563100
+    },
+    {
+      "id": 11246,
+      "user": "DebtCollector_200",
+      "main": "Xie Moyin",
+      "body": "and you're still buying in",
+      "score": 78,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248563200
+    },
+    {
+      "id": 11248,
+      "user": "AstarteFrontline",
+      "main": "Astarte",
+      "body": "Astarte's armor clears. This is a hill I will die on figuratively and with excellent taste.",
+      "score": 46,
+      "replies": [
+        {
+          "id": 11247,
+          "user": "AshveilHeart",
+          "main": "Vega",
+          "body": "the armor discourse has become a regional diplomatic incident AGAIN",
+          "score": 88,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796248563300
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248563400
+    },
+    {
+      "id": 11249,
+      "user": "RienComboSurvivor",
+      "main": "Rien",
+      "body": "Rien in a suit would end this conversation. next fucking question",
+      "score": 64,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248563500
+    }
+  ],
+  "votes": 166,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796248563000,
+  "publishedAt": 1796248563000,
+  "memeRecipe": {
+    "kind": "template",
+    "template": "court",
+    "items": [
+      {
+        "art": "Xie Moyin",
+        "caption": "THE FASHION DEBT IS DUE"
+      }
+    ]
+  }
+},
+{
+  "tab": "being attracted to fictional men with expensive wardrobes is a fucking scam",
+  "sub": "NexusAfterHours",
+  "author": "GoldenSpoonEnjoyer",
+  "main": "Malcoda",
+  "title": "being attracted to fictional men with expensive wardrobes is a fucking scam",
+  "body": "Malcoda's designer knew EXACTLY what they were doing. My judgment has left the building.",
+  "flair": "Thirstposting",
+  "topic": "Thirstposting",
+  "comments": [
+    {
+      "id": 11251,
+      "user": "TheRealCarryIsRent",
+      "main": "Malcoda",
+      "body": "you are the ideal customer and that's the funniest goddamn part",
+      "score": 92,
+      "replies": [
+        {
+          "id": 11250,
+          "user": "GoldenSpoonEnjoyer",
+          "main": "Malcoda",
+          "body": "shut the fuck up and let me enjoy my terrible financial decisions",
+          "score": 71,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796248564100
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248564200
+    },
+    {
+      "id": 11252,
+      "user": "FourKarmaAndNoBitches",
+      "main": "Ipheion",
+      "body": "IPHEION HAS THE GLASSES. THE ELEGANCE. THE WHOLE FUCKING PACKAGE. WHERE IS THE HYPE",
+      "score": 101,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248564300
+    },
+    {
+      "id": 11254,
+      "user": "NoEyesStillHits",
+      "main": "Planos",
+      "body": "planos is prettier. i said what i said",
+      "score": 44,
+      "replies": [
+        {
+          "id": 11253,
+          "user": "FourKarmaAndNoBitches",
+          "main": "Ipheion",
+          "body": "oh for fuck's sake the blindfold lobby is here",
+          "score": 57,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796248564400
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248564500
+    },
+    {
+      "id": 11255,
+      "user": "MrSanctuary",
+      "main": "Noue",
+      "body": "the Noue delegation would like to remind you all that taste is apparently a scarce resource",
+      "score": 43,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248564600
+    }
+  ],
+  "votes": 247,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796248564000,
+  "publishedAt": 1796248564000
+},
+{
+  "tab": "what's your most bullshit romantic headcanon that you refuse to abandon",
+  "sub": "NexusAfterHours",
+  "author": "ShipTaxCollector",
+  "main": "Malcoda",
+  "title": "what's your most bullshit romantic headcanon that you refuse to abandon",
+  "body": "Mine is that Malcoda plans a date with the precision of a hostile takeover. I refuse to elaborate.",
+  "flair": "Headcanon",
+  "topic": "Speculation",
+  "comments": [
+    {
+      "id": 11257,
+      "user": "PinkFlameNurse",
+      "main": "Vindell",
+      "body": "Vega attempts to apologize to Vindell and spends forty minutes preparing a speech. i KNOW this man overthinks",
+      "score": 57,
+      "replies": [
+        {
+          "id": 11256,
+          "user": "AshveilHeart",
+          "main": "Vega",
+          "body": "and the actual apology is three words. fucking devastating",
+          "score": 82,
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796248565100
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248565200
+    },
+    {
+      "id": 11258,
+      "user": "NoueConfessional",
+      "main": "Noue",
+      "body": "Noue writing a letter ten times because every version feels too formal. That's the entire appeal.",
+      "score": 46,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248565300
+    },
+    {
+      "id": 11259,
+      "user": "MrSanctuary",
+      "main": "Noue",
+      "body": "you have turned one priest into a stationery department. incredible shit",
+      "score": 63,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248565400
+    },
+    {
+      "id": 11260,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "body": "this is a dating sim in your heads and a turn based rpg everywhere else",
+      "score": 89,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248565500
+    }
+  ],
+  "votes": 193,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796248565000,
+  "publishedAt": 1796248565000
+},
+{
+  "tab": "the outfit tier list is a fucking disaster and i love it",
+  "sub": "NexusAfterHours",
+  "author": "CasinoMain",
+  "main": "Renault",
+  "title": "the outfit tier list is a fucking disaster and i love it",
+  "body": "renault deserves a ridiculous casino jacket. no further questions.",
+  "flair": "Headcanon",
+  "topic": "Speculation",
+  "comments": [
+    {
+      "id": 11261,
+      "user": "GrixDefenseLeague",
+      "main": "Grix",
+      "body": "that man would lose the jacket in a bet before the event ended",
+      "score": 90,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248566100
+    },
+    {
+      "id": 11262,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "body": "free skin trial bitch",
+      "score": 112,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248566200
+    },
+    {
+      "id": 11263,
+      "user": "TwentyPercentAndADream",
+      "main": "Banami",
+      "body": "Banami needs a cozy travel outfit. why are all the costume debates about formalwear",
+      "score": 43,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248566300
+    },
+    {
+      "id": 11264,
+      "user": "Kallen2ndOpinion",
+      "main": "Kallen",
+      "body": "Kallen deserves a holiday and an outfit that doesn't suggest he's about to work another shift",
+      "score": 60,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248566400
+    },
+    {
+      "id": 11265,
+      "user": "AsteriaCalendarClub",
+      "main": "Asteria",
+      "body": "Asteria in a little winter coat over her base chassis. please.",
+      "score": 66,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248566500
+    },
+    {
+      "id": 11266,
+      "user": "SankofaAnimationClub",
+      "main": "Nsoromma",
+      "body": "I want a beautiful festival outfit for Nsoromma, those colors would look amazing in lantern light",
+      "score": 40,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248566600
+    },
+    {
+      "id": 11267,
+      "user": "BalthazarsUnion",
+      "main": "Lua",
+      "body": "Lua gets a princess costume and Balthazar gets overtime. same fucking story every time",
+      "score": 75,
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796248566700
+    }
+  ],
+  "votes": 189,
+  "age": 0,
+  "archived": false,
+  "status": "Fictional community editorial simulation",
+  "createdAt": 1796248566000,
+  "publishedAt": 1796248566000,
+  "memeRecipe": {
+    "kind": "template",
+    "template": "clown",
+    "items": [
+      {
+        "art": "Renault",
+        "caption": "CASINO FORMALWEAR COMMITTEE"
+      }
+    ]
+  }
 }
 ];
