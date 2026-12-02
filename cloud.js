@@ -89,7 +89,7 @@ function create({client,storage,clock=()=>Date.now(),ask=msg=>confirm(msg)}){
    }
    if(account&&row&&!cache.dirty){
     const {data,error}=await client.from('nexus_editorial_packs').select('id,pack').eq('user_id',user.id).order('created_at',{ascending:true}).limit(1000);if(error)throw error;
-    let added=0;for(const r of data||[]){const p=r.pack,a=account.state;if(p?.format!=='nexus-net-responses-v1'||p.accountId!==a.accountId||!Array.isArray(p.responses))continue;if(p.responses.some(x=>!a.applied.includes(String(x.id))))added+=account.importResponses(p)}
+    let added=0;for(const r of data||[]){const p=r.pack,a=account.state;if(!['nexus-net-responses-v1','nexus-net-responses-v2'].includes(p?.format)||p.accountId!==a.accountId||!Array.isArray(p.responses))continue;if(p.responses.some(x=>!a.applied.includes(String(x.id))))added+=account.importResponses(p)}
     if(added){await write();if(refresh)refresh(added)}
    }
    say(conflict?'Cloud conflict; local copy retained.':cache.dirty?'Local changes pending.':'Synced '+new Date(clock()).toLocaleTimeString());if(!conflict&&!cache.dirty)void maybeAI();return !conflict
