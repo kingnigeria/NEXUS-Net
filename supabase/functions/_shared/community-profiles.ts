@@ -1373,4 +1373,13 @@ export const fictionalProfiles = [
     "fictional": true
   }
 ];
-export function profilesFor(handles: unknown[],limit=42){const wanted=new Set(handles.filter(x=>typeof x==='string'));return fictionalProfiles.filter(p=>wanted.has(p.username)).slice(0,limit);}
+const byHandle=new Map(fictionalProfiles.map(p=>[p.username.toLowerCase(),p]));
+export function profilesFor(handles: unknown[],limit=42){
+ const seen=new Set<string>(),out=[];
+ for(const h of handles){if(typeof h!=="string")continue;const p=byHandle.get(h.toLowerCase());if(p&&!seen.has(p.username)){seen.add(p.username);out.push(p);if(out.length>=limit)break}}
+ return out;
+}
+export function mentionedHandles(value:unknown){
+ const s=typeof value==="string"?value.slice(0,24000):"";
+ return [...s.matchAll(/(?:^|[\s([{'"“‘,:;!?])u\/([A-Za-z0-9_.-]+)/gi)].map(m=>byHandle.has(m[1].toLowerCase())?m[1]:m[1].replace(/[.-]+$/,""));
+}
