@@ -40300,5 +40300,5733 @@ const threads = [
       }
     ]
   }
+},
+{
+  "tab": "Finale 12/08 · Meta board",
+  "sub": "NexusTheorycrafting",
+  "topic": "Reports",
+  "author": "AV_Janitor",
+  "main": "Neutral",
+  "votes": 12387,
+  "flair": "Calculations",
+  "title": "[FINAL TURN-BASED META] V0, V6, Standard. Every unit and every role. The last tier list of this era.",
+  "body": "Dec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.\nStandard uses 5★ V0S1 and 4★ V6S1. Select a mode, role or historical comparison below. Later Dec 8 changes to Moyin, Rien, Nsoromma and Kallen are not independently benchmarked.",
+  "comments": [
+    {
+      "id": 11268,
+      "user": "AutoModerator",
+      "main": "MOD",
+      "score": 94,
+      "body": "PIN: Do not report people for putting your favorite in T1. We are already drowning in reports.",
+      "replies": [],
+      "time": 0,
+      "pinned": true,
+      "createdAt": 1796770801000
+    },
+    {
+      "id": 11269,
+      "user": "DebtNation",
+      "main": "Xie Moyin",
+      "score": 7218,
+      "body": "V0 T0. V6 T0. STANDARD T0. I have nothing further to contribute.",
+      "replies": [
+        {
+          "id": 11270,
+          "user": "RiggedSinceDayOne",
+          "main": "Gremory",
+          "score": 1973,
+          "body": "you contributed nothing to the entire beta except obnoxious screenshots",
+          "replies": [
+            {
+              "id": 11271,
+              "user": "DebtNation",
+              "main": "Xie Moyin",
+              "score": 2849,
+              "body": "15.72 million at v0. read the number out loud",
+              "replies": [
+                {
+                  "id": 11272,
+                  "user": "ReagentSafetyInspector",
+                  "main": "Gremory",
+                  "score": 488,
+                  "body": "your main needs a fucking mouse warranty",
+                  "replies": [
+                    {
+                      "id": 11273,
+                      "user": "FrenzyFingerPain",
+                      "main": "Xie Moyin",
+                      "score": 1502,
+                      "body": "as a moyin main i can confirm",
+                      "replies": [],
+                      "time": 0,
+                      "pinned": false,
+                      "createdAt": 1796770806000
+                    }
+                  ],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796770805000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770804000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770803000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770802000
+    },
+    {
+      "id": 11274,
+      "user": "LittleMissCannon",
+      "main": "Lua",
+      "score": 4900,
+      "body": "11.03 MILLION. SUB DPS T0. ROYAL FAMILY BACK ON THE THRONE.",
+      "replies": [
+        {
+          "id": 11275,
+          "user": "ColdShoulderElf",
+          "main": "Delia",
+          "score": 688,
+          "body": "please move your artillery away from my effigies",
+          "replies": [
+            {
+              "id": 11276,
+              "user": "BalthazarsUnion",
+              "main": "Lua",
+              "score": 1370,
+              "body": "we are allies. there are literally two of us in the same team",
+              "replies": [
+                {
+                  "id": 11277,
+                  "user": "ColdShoulderElf",
+                  "main": "Delia",
+                  "score": 222,
+                  "body": "i am capable of being jealous of a teammate",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796770810000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770809000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770808000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770807000,
+      "image": "cut_rx_lua3"
+    },
+    {
+      "id": 11278,
+      "user": "NoEyesStillHits",
+      "main": "Planos",
+      "score": 3861,
+      "body": "9.09M V0. I HAVE THE RECEIPTS. The people calling Planos a glorified taxi in November are going to learn how search works.",
+      "replies": [
+        {
+          "id": 11279,
+          "user": "SolarFlareDefender",
+          "main": "Planos",
+          "score": 1411,
+          "body": "and this is the immortal fixture. imagine finite waves.",
+          "replies": [
+            {
+              "id": 11280,
+              "user": "ActuallyReadsKits",
+              "main": "Neutral",
+              "score": 590,
+              "body": "Please don't use the old uncapped chain as a current performance claim.",
+              "replies": [
+                {
+                  "id": 11281,
+                  "user": "NoEyesStillHits",
+                  "main": "Planos",
+                  "score": 408,
+                  "body": "you can't stop me enjoying my day",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796770814000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770813000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770812000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770811000,
+      "image": "cut_rx_planos1"
+    },
+    {
+      "id": 11282,
+      "user": "SixOfSixAgain",
+      "main": "Hanae",
+      "score": 2780,
+      "body": "Hanae T1 sub AND sustain, T0.5 support V6. I used to sit in these threads with my head in my hands. genuinely happy.",
+      "replies": [
+        {
+          "id": 11283,
+          "user": "PrayForTulia",
+          "main": "Hanae",
+          "score": 899,
+          "body": "4.85m v0 personal. actual shields and healing. we can finally talk about something besides the bank",
+          "replies": [
+            {
+              "id": 11284,
+              "user": "BumwatchArtea",
+              "main": "Neutral",
+              "score": -218,
+              "body": "T2 main dps fish still",
+              "replies": [
+                {
+                  "id": 11285,
+                  "user": "SixOfSixAgain",
+                  "main": "Hanae",
+                  "score": 1900,
+                  "body": "YOUR FLAIR IS A HOBBY OF HATING PEOPLE WHO ACTUALLY PLAY THE GAME",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796770818000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770817000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770816000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770815000
+    },
+    {
+      "id": 11286,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "score": -345,
+      "body": "Renault T1 v6 main is bullshit, this was made by a Grix account",
+      "replies": [
+        {
+          "id": 11287,
+          "user": "CollarLinkWitness",
+          "main": "Grix",
+          "score": 1880,
+          "body": "YOU WERE BELOW ME BEFORE AND YOU ARE STILL BELOW ME. GRIX STAYS WINNING.",
+          "replies": [
+            {
+              "id": 11288,
+              "user": "CasinoMain",
+              "main": "Renault",
+              "score": -92,
+              "body": "put the clover in the bag and fucking move on",
+              "replies": [
+                {
+                  "id": 11289,
+                  "user": "BleedAndBelieve",
+                  "main": "Grix",
+                  "score": 808,
+                  "body": "he's arguing with a chart in his own casino",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796770822000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770821000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770820000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770819000
+    },
+    {
+      "id": 11290,
+      "user": "MrSanctuary",
+      "main": "Noue",
+      "score": 1288,
+      "body": "Noue T1 sustain with 75% survival in the focal team needs investigation. Not a verdict.",
+      "replies": [
+        {
+          "id": 11291,
+          "user": "APBudgetOffice",
+          "main": "Kallen",
+          "score": 623,
+          "body": "Kallen T0 sustain. Now show us actual mitigation and action costs. The evidence is not equal for everyone.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770824000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770823000
+    },
+    {
+      "id": 11292,
+      "user": "TheRealCarryIsRent",
+      "main": "Malcoda",
+      "score": 2440,
+      "body": "33.21M V6 team. 0.48M personal. None of the customers remember who financed the run. I love my job.",
+      "replies": [
+        {
+          "id": 11293,
+          "user": "ZoneApologist",
+          "main": "Serre",
+          "score": 1583,
+          "body": "36.09M V6 team in Serre's fixture. I would like both of us on payroll.",
+          "replies": [
+            {
+              "id": 11294,
+              "user": "MalcodaMarketIndex",
+              "main": "Malcoda",
+              "score": 621,
+              "body": "same principle, different accounting departments",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770827000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770826000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770825000
+    },
+    {
+      "id": 11295,
+      "user": "Timeline.exe",
+      "main": "Asteria",
+      "score": 1057,
+      "body": "T0 support at standard investment. Finally the calendar has a use.",
+      "replies": [
+        {
+          "id": 11296,
+          "user": "FuinWitness",
+          "main": "Ipheion",
+          "score": 623,
+          "body": "Lightning nation alliance still standing",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770829000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770828000
+    },
+    {
+      "id": 11297,
+      "user": "AperturaEnjoyer",
+      "main": "Aiax & Atena",
+      "score": 1504,
+      "body": "T1.5 standard main? Fine. I'm not going to pretend two people count as two five-star copies.",
+      "replies": [
+        {
+          "id": 11298,
+          "user": "BanamiTaxiService",
+          "main": "Banami",
+          "score": 1111,
+          "body": "the bus remains open to all customers",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770831000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770830000
+    },
+    {
+      "id": 11299,
+      "user": "SankofaStockholder",
+      "main": "Nsoromma",
+      "score": 1044,
+      "body": "T1 AT V0. 4.55M. SHOW BUMWATCH THE TABLE.",
+      "replies": [
+        {
+          "id": 11300,
+          "user": "BumwatchArtea",
+          "main": "Neutral",
+          "score": -603,
+          "body": "wake me up when he has 25m",
+          "replies": [
+            {
+              "id": 11301,
+              "user": "NkwaMortgage",
+              "main": "Nsoromma",
+              "score": 1002,
+              "body": "you moved the goalpost to an entirely different planet",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770834000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770833000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770832000
+    },
+    {
+      "id": 11302,
+      "user": "HalfOpenInterval",
+      "main": "Neutral",
+      "score": 1322,
+      "body": "Raw personal totals are conditional observations. Save the archive reference before it gets cropped out of every screenshot.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770835000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796770800000,
+  "publishedAt": 1796770800000,
+  "finalMeta": [
+    [
+      "Aiax & Atena",
+      5,
+      [
+        1.5,
+        1.5,
+        1,
+        1.5
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      4.508361,
+      6.4559,
+      15.605346,
+      17.477138
+    ],
+    [
+      "Astarte",
+      5,
+      [
+        1,
+        0.5,
+        3,
+        3
+      ],
+      [
+        0.5,
+        0.5,
+        3,
+        3
+      ],
+      5.803993,
+      8.163129,
+      12.820742,
+      15.19308
+    ],
+    [
+      "Asteria",
+      4,
+      [
+        2,
+        1.5,
+        0.5,
+        2
+      ],
+      [
+        1.5,
+        1.5,
+        0,
+        1.5
+      ],
+      0.371488,
+      0.459506,
+      19.90655,
+      21.195256
+    ],
+    [
+      "Banami",
+      4,
+      [
+        3,
+        1.5,
+        0.5,
+        2
+      ],
+      [
+        3,
+        1,
+        0,
+        2
+      ],
+      0.350843,
+      0.435918,
+      7.018986,
+      7.096504
+    ],
+    [
+      "Delia",
+      5,
+      [
+        1.5,
+        0.5,
+        1.5,
+        3
+      ],
+      [
+        1,
+        0.5,
+        1.5,
+        3
+      ],
+      6.493251,
+      8.616806,
+      24.94297,
+      27.389565
+    ],
+    [
+      "Gremory",
+      4,
+      [
+        0.5,
+        0,
+        1,
+        3
+      ],
+      [
+        0.5,
+        0,
+        1,
+        3
+      ],
+      5.872207,
+      7.640698,
+      18.917661,
+      21.870741
+    ],
+    [
+      "Grix",
+      4,
+      [
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        0.5,
+        1,
+        3,
+        3
+      ],
+      3.644504,
+      5.14446,
+      13.183096,
+      13.940025
+    ],
+    [
+      "Hanae",
+      4,
+      [
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        0.5,
+        1
+      ],
+      4.853423,
+      5.266352,
+      26.315143,
+      26.11744
+    ],
+    [
+      "Ipheion",
+      4,
+      [
+        2,
+        1,
+        1,
+        3
+      ],
+      [
+        1.5,
+        0.5,
+        1,
+        3
+      ],
+      1.823932,
+      2.601231,
+      7.084762,
+      7.659521
+    ],
+    [
+      "Kallen",
+      5,
+      [
+        3,
+        3,
+        1,
+        0
+      ],
+      [
+        3,
+        3,
+        1,
+        0
+      ],
+      0.133556,
+      0.204316,
+      10.032955,
+      10.091558
+    ],
+    [
+      "Lua",
+      4,
+      [
+        0.5,
+        0.5,
+        1,
+        3
+      ],
+      [
+        0.5,
+        0,
+        1,
+        3
+      ],
+      8.802982,
+      11.033022,
+      21.891259,
+      24.169524
+    ],
+    [
+      "Malcoda",
+      5,
+      [
+        3,
+        3,
+        0,
+        2
+      ],
+      [
+        3,
+        3,
+        0,
+        1.5
+      ],
+      0.337391,
+      0.477105,
+      28.445959,
+      33.214276
+    ],
+    [
+      "Noue",
+      4,
+      [
+        2,
+        1.5,
+        2,
+        1
+      ],
+      [
+        1.5,
+        1,
+        2,
+        1
+      ],
+      1.816385,
+      2.223716,
+      10.327381,
+      10.734712
+    ],
+    [
+      "Nsoromma",
+      5,
+      [
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0.5,
+        1,
+        1,
+        2
+      ],
+      4.547536,
+      7.033431,
+      16.827756,
+      19.627529
+    ],
+    [
+      "Planos",
+      5,
+      [
+        0.5,
+        1,
+        2,
+        3
+      ],
+      [
+        0.5,
+        1,
+        2,
+        3
+      ],
+      9.09005,
+      10.638659,
+      17.871494,
+      19.569966
+    ],
+    [
+      "Renault",
+      4,
+      [
+        1.5,
+        1.5,
+        3,
+        3
+      ],
+      [
+        1,
+        1.5,
+        3,
+        3
+      ],
+      2.409668,
+      3.01722,
+      18.689238,
+      19.29679
+    ],
+    [
+      "Rien",
+      4,
+      [
+        1.5,
+        2,
+        2,
+        3
+      ],
+      [
+        1,
+        1.5,
+        2,
+        3
+      ],
+      1.869521,
+      2.559224,
+      8.906051,
+      9.541526
+    ],
+    [
+      "Serre",
+      5,
+      [
+        2,
+        1,
+        0.5,
+        3
+      ],
+      [
+        1,
+        0.5,
+        0.5,
+        3
+      ],
+      3.273322,
+      7.108729,
+      30.388458,
+      36.093488
+    ],
+    [
+      "Vega",
+      5,
+      [
+        1,
+        1.5,
+        3,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        3
+      ],
+      6.80325,
+      14.331991,
+      20.011376,
+      28.744663
+    ],
+    [
+      "Vindell",
+      4,
+      [
+        2,
+        1.5,
+        2,
+        1
+      ],
+      [
+        2,
+        1.5,
+        1.5,
+        0.5
+      ],
+      1.236799,
+      1.465002,
+      14.365808,
+      17.983235
+    ],
+    [
+      "Xie Moyin",
+      5,
+      [
+        0,
+        1.5,
+        3,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        3
+      ],
+      15.717313,
+      25.383061,
+      22.758541,
+      32.311229
+    ]
+  ],
+  "finalMetaPrior": [
+    [
+      "Aiax & Atena",
+      [
+        2,
+        1.5,
+        1.5,
+        1.5
+      ],
+      [
+        1.5,
+        1,
+        1,
+        1
+      ]
+    ],
+    [
+      "Astarte",
+      [
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        0.5,
+        0.5,
+        3,
+        3
+      ]
+    ],
+    [
+      "Asteria",
+      [
+        2,
+        1,
+        0.5,
+        2
+      ],
+      [
+        1.5,
+        1,
+        0,
+        1.5
+      ]
+    ],
+    [
+      "Banami",
+      [
+        3,
+        1.5,
+        0.5,
+        2
+      ],
+      [
+        3,
+        1.5,
+        0,
+        2
+      ]
+    ],
+    [
+      "Delia",
+      [
+        2,
+        1,
+        1.5,
+        3
+      ],
+      [
+        1.5,
+        1,
+        1.5,
+        3
+      ]
+    ],
+    [
+      "Gremory",
+      [
+        0.5,
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        3
+      ]
+    ],
+    [
+      "Grix",
+      [
+        0.5,
+        1,
+        3,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        3
+      ]
+    ],
+    [
+      "Hanae",
+      [
+        3,
+        1.5,
+        1,
+        1.5
+      ],
+      [
+        3,
+        1,
+        0.5,
+        1
+      ]
+    ],
+    [
+      "Ipheion",
+      [
+        2,
+        1,
+        1,
+        3
+      ],
+      [
+        1.5,
+        0.5,
+        1,
+        3
+      ]
+    ],
+    [
+      "Kallen",
+      [
+        3,
+        3,
+        1,
+        0
+      ],
+      [
+        3,
+        3,
+        1,
+        0
+      ]
+    ],
+    [
+      "Lua",
+      [
+        1,
+        0.5,
+        1,
+        3
+      ],
+      [
+        0.5,
+        0,
+        1,
+        3
+      ]
+    ],
+    [
+      "Malcoda",
+      [
+        3,
+        3,
+        0,
+        2
+      ],
+      [
+        3,
+        3,
+        0,
+        1.5
+      ]
+    ],
+    [
+      "Noue",
+      [
+        2,
+        1.5,
+        2,
+        1
+      ],
+      [
+        1.5,
+        1,
+        2,
+        1
+      ]
+    ],
+    [
+      "Nsoromma",
+      [
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0.5,
+        1,
+        1,
+        2
+      ]
+    ],
+    [
+      "Planos",
+      [
+        1,
+        1.5,
+        2,
+        3
+      ],
+      [
+        0.5,
+        1.5,
+        2,
+        3
+      ]
+    ],
+    [
+      "Renault",
+      [
+        1,
+        1.5,
+        3,
+        3
+      ],
+      [
+        0.5,
+        1.5,
+        3,
+        3
+      ]
+    ],
+    [
+      "Rien",
+      [
+        1.5,
+        2,
+        2,
+        3
+      ],
+      [
+        1,
+        1.5,
+        2,
+        3
+      ]
+    ],
+    [
+      "Serre",
+      [
+        2,
+        1,
+        0.5,
+        3
+      ],
+      [
+        1.5,
+        0.5,
+        0.5,
+        3
+      ]
+    ],
+    [
+      "Vega",
+      [
+        1,
+        1.5,
+        3,
+        3
+      ],
+      [
+        0.5,
+        1,
+        3,
+        3
+      ]
+    ],
+    [
+      "Vindell",
+      [
+        2,
+        1.5,
+        2,
+        1
+      ],
+      [
+        2,
+        1.5,
+        1.5,
+        0.5
+      ]
+    ],
+    [
+      "Xie Moyin",
+      [
+        0,
+        1.5,
+        3,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        3
+      ]
+    ]
+  ],
+  "media": "eq_forgotten"
+},
+{
+  "tab": "Finale 12/08 · Rarity war",
+  "sub": "NexusAgenda",
+  "topic": "Agenda",
+  "author": "RiggedSinceDayOne",
+  "main": "Gremory",
+  "votes": 7622,
+  "flair": "Agenda",
+  "title": "FIVE-STARS LOST THEIR MONOPOLY AND NOW EVERYBODY'S PRETENDING RARITY DOESN'T MATTER",
+  "body": "Standard comparison puts four-stars at V6 and five-stars at V0; this is a convention, not an acquisition-cost model. Gremory/Lua top sub-DPS; Asteria/Banami/Malcoda top support.",
+  "comments": [
+    {
+      "id": 11303,
+      "user": "RiggedSinceDayOne",
+      "main": "Gremory",
+      "score": 4401,
+      "body": "GOLD BORDER NATION IN SHAMBLES. MY GIRL GOT A DEGREE AND A JOB.",
+      "replies": [
+        {
+          "id": 11304,
+          "user": "DebtNation",
+          "main": "Xie Moyin",
+          "score": 1725,
+          "body": "your main lost half a tier at v6 while mine didn't move. keep celebrating",
+          "replies": [
+            {
+              "id": 11305,
+              "user": "RiggedSinceDayOne",
+              "main": "Gremory",
+              "score": 2098,
+              "body": "it's a role comparison you absolute coupon",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770863000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770862000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770861000
+    },
+    {
+      "id": 11306,
+      "user": "DataBankIntern",
+      "main": "Neutral",
+      "score": -748,
+      "body": "Five-stars should always beat four-stars in every role. Otherwise the economy makes no sense.",
+      "replies": [
+        {
+          "id": 11307,
+          "user": "APBudgetOffice",
+          "main": "Kallen",
+          "score": 2310,
+          "body": "please explain why a healer should beat a damage dealer at damage",
+          "replies": [
+            {
+              "id": 11308,
+              "user": "DataBankIntern",
+              "main": "Neutral",
+              "score": -238,
+              "body": "Because people invested more.",
+              "replies": [
+                {
+                  "id": 11309,
+                  "user": "TheRealCarryIsRent",
+                  "main": "Malcoda",
+                  "score": 1094,
+                  "body": "investment buys a unit, not a warranty against your own team building",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796770867000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770866000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770865000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770864000
+    },
+    {
+      "id": 11310,
+      "user": "CloverLeafCasino",
+      "main": "Renault",
+      "score": 878,
+      "body": "people are acting like v6 four stars are guaranteed after a single ten pull",
+      "replies": [
+        {
+          "id": 11311,
+          "user": "TwoSeedConfidence",
+          "main": "Neutral",
+          "score": 1116,
+          "body": "Acquisition cost needs its own analysis.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770869000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770868000
+    },
+    {
+      "id": 11312,
+      "user": "LittleMissCannon",
+      "main": "Lua",
+      "score": 906,
+      "body": "I pulled for the household. Everything else is a bonus.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770870000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796770860000,
+  "publishedAt": 1796770860000,
+  "media": "cut_rx_gremory2"
+},
+{
+  "tab": "Finale 12/08 · Vow growth",
+  "sub": "NexusTheorycrafting",
+  "topic": "Theorycrafting",
+  "author": "TwoSeedConfidence",
+  "main": "Neutral",
+  "votes": 1961,
+  "flair": "Calculations",
+  "title": "Who actually benefits from six Vows? Personal growth and team value differ",
+  "body": "Vega +110.7% personal; Serre +117.2%; Moyin +61.5%; Hanae +8.5%. Within-focal pairs only. Kallen's small personal denominator is misleading. Hanae team 26.32→26.12M. No universal cost-effectiveness ranking.",
+  "comments": [
+    {
+      "id": 11313,
+      "user": "FortySevenPercent",
+      "main": "Vega",
+      "score": 1052,
+      "body": "Vega stocks. I bought the whole caldera.",
+      "replies": [
+        {
+          "id": 11314,
+          "user": "PinkFlameNurse",
+          "main": "Vindell",
+          "score": 390,
+          "body": "you bought a health bar with a hole in it",
+          "replies": [
+            {
+              "id": 11315,
+              "user": "FortySevenPercent",
+              "main": "Vega",
+              "score": 521,
+              "body": "that is the asset",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770923000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770922000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770921000
+    },
+    {
+      "id": 11316,
+      "user": "ZoneApologist",
+      "main": "Serre",
+      "score": 942,
+      "body": "Serre doubled personal damage and people still ask what Vows are for.",
+      "replies": [
+        {
+          "id": 11317,
+          "user": "FoggyGlasses",
+          "main": "Serre",
+          "score": 218,
+          "body": "finally my damage relics have an argument",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770925000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770924000
+    },
+    {
+      "id": 11318,
+      "user": "SixOfSixAgain",
+      "main": "Hanae",
+      "score": 614,
+      "body": "I am relieved the base kit is doing work. Vows still need value elsewhere.",
+      "replies": [
+        {
+          "id": 11319,
+          "user": "PrayForTulia",
+          "main": "Hanae",
+          "score": 275,
+          "body": "measure shield uptime before yelling about the last two copies",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770927000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770926000
+    },
+    {
+      "id": 11320,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "score": -31,
+      "body": "I measure return on investment in four-leaf clovers. Numbers are fake.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770928000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796770920000,
+  "publishedAt": 1796770920000,
+  "media": "cut_rx_vega2"
+},
+{
+  "tab": "Finale 12/08 · Xie Moyin",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "FrenzyFingerPain",
+  "main": "Xie Moyin",
+  "votes": 3620,
+  "flair": "Discussion",
+  "title": "Moyin: fastest way to win NEXUS is apparently to destroy your mouse",
+  "body": "Xie Moyin: focal V0S1 15.72M personal / 22.76M team; V6S1 25.38M personal / 32.31M team. Standard roles (main/sub/support/sustain): T0 / T1.5 / T3 / T3.\nLater Frenzy timing holds during Execution Techniques and restores 0.5s. This is kit evidence, not a measured increase.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11321,
+      "user": "DebtCollector_200",
+      "main": "Xie Moyin",
+      "score": 1922,
+      "body": "T0 without copies. This is what a carry looks like.",
+      "replies": [
+        {
+          "id": 11322,
+          "user": "FrenzyFingerPain",
+          "main": "Xie Moyin",
+          "score": 860,
+          "body": "yes but can we play the fucking character for more than twenty minutes without hand fatigue",
+          "replies": [
+            {
+              "id": 11323,
+              "user": "DebtCollector_200",
+              "main": "Xie Moyin",
+              "score": 333,
+              "body": "fair. I turned my old mouse into a percussion instrument",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770983000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770982000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770981000
+    },
+    {
+      "id": 11324,
+      "user": "RienComboSurvivor",
+      "main": "Rien",
+      "score": 1003,
+      "body": "our Iai union would like to join the conversation",
+      "replies": [
+        {
+          "id": 11325,
+          "user": "DebtNation",
+          "main": "Xie Moyin",
+          "score": 591,
+          "body": "welcome. We have a shared budget of one wrist.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770985000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770984000
+    },
+    {
+      "id": 11326,
+      "user": "CrownOfAshes",
+      "main": "Vega",
+      "score": -178,
+      "body": "Vega clears at V6, your unit is a basic attack exploit.",
+      "replies": [
+        {
+          "id": 11327,
+          "user": "DebtNation",
+          "main": "Xie Moyin",
+          "score": 1520,
+          "body": "post the exploit report. i will be here all day",
+          "replies": [
+            {
+              "id": 11328,
+              "user": "TwoSeedConfidence",
+              "main": "Neutral",
+              "score": 396,
+              "body": "Legitimate repeat mechanics are not evidence of a bug.",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796770988000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796770987000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770986000
+    },
+    {
+      "id": 11329,
+      "user": "ActuallyReadsKits",
+      "main": "Neutral",
+      "score": 584,
+      "body": "Don't confuse wall-clock time with AV. Input accessibility is a real issue.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796770989000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796770980000,
+  "publishedAt": 1796770980000
+},
+{
+  "tab": "Finale 12/08 · Vega",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "CrownOfAshes",
+  "main": "Vega",
+  "votes": 5204,
+  "flair": "Discussion",
+  "title": "14.33M VEGA. EVERYBODY WHO CALLED HIM A MID ASS COMMANDER GET IN HERE",
+  "body": "Vega: focal V0S1 6.80M personal / 20.01M team; V6S1 14.33M personal / 28.74M team. Standard roles (main/sub/support/sustain): T1 / T1.5 / T3 / T3.\nHigh-investment HP-sacrifice carry. Three-target pressure and threshold management matter.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11330,
+      "user": "WhitefireApologist",
+      "main": "Vega",
+      "score": 2680,
+      "body": "MY COMMANDER IS EMPLOYED. HE HAS HEALTH INSURANCE. HE DOES NOT USE IT.",
+      "replies": [
+        {
+          "id": 11331,
+          "user": "PinkFlameNurse",
+          "main": "Vindell",
+          "score": 1742,
+          "body": "and when you get hit at 8% hp who do you call",
+          "replies": [
+            {
+              "id": 11332,
+              "user": "WhitefireApologist",
+              "main": "Vega",
+              "score": 1208,
+              "body": "the man who shields me instead of ruining my passive",
+              "replies": [
+                {
+                  "id": 11333,
+                  "user": "NoueConfessional",
+                  "main": "Noue",
+                  "score": 601,
+                  "body": "you have come to the right institution",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796771044000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771043000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771042000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771041000
+    },
+    {
+      "id": 11334,
+      "user": "FortySevenPercent",
+      "main": "Vega",
+      "score": 833,
+      "body": "The low-HP loop feels like its own thing now.",
+      "replies": [
+        {
+          "id": 11335,
+          "user": "MrSanctuary",
+          "main": "Noue",
+          "score": 340,
+          "body": "Show the risk under pressure. Your damage window means nothing if it expires with you.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771046000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771045000
+    },
+    {
+      "id": 11336,
+      "user": "DebtNation",
+      "main": "Xie Moyin",
+      "score": -311,
+      "body": "V6 for what Moyin almost did at V0",
+      "replies": [
+        {
+          "id": 11337,
+          "user": "CrownOfAshes",
+          "main": "Vega",
+          "score": 1211,
+          "body": "we're trying to celebrate for four fucking seconds",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771048000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771047000
+    },
+    {
+      "id": 11338,
+      "user": "RetaliationLobby",
+      "main": "Astarte",
+      "score": 522,
+      "body": "Ashveil mains can coexist. Pair him with Astarte when the enemies actually attack.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771049000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771040000,
+  "publishedAt": 1796771040000,
+  "media": "cut_rx_vega2"
+},
+{
+  "tab": "Finale 12/08 · Planos",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "NoEyesStillHits",
+  "main": "Planos",
+  "votes": 6880,
+  "flair": "Discussion",
+  "title": "PLANOS FRAUDWATCH CLOSED. THE BLIND MAN SAW THE META BEFORE ALL OF YOU",
+  "body": "Planos: focal V0S1 9.09M personal / 17.87M team; V6S1 10.64M personal / 19.57M team. Standard roles (main/sub/support/sustain): T0.5 / T1 / T2 / T3.\nLone-boss Radiance access and finite kill chains deserve separate assessment. Historical 16-wave stories are not current results.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11339,
+      "user": "NoEyesStillHits",
+      "main": "Planos",
+      "score": 4120,
+      "body": "I DID NOT FORGET THE PEOPLE WHO CALLED HIM AN EMPLOYEE.",
+      "replies": [
+        {
+          "id": 11340,
+          "user": "ColdShoulderElf",
+          "main": "Delia",
+          "score": 1310,
+          "body": "my main also got better. we can have a joint celebration",
+          "replies": [
+            {
+              "id": 11341,
+              "user": "NoEyesStillHits",
+              "main": "Planos",
+              "score": 700,
+              "body": "i have four months of archived grievances to process",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771103000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771102000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771101000
+    },
+    {
+      "id": 11342,
+      "user": "SolarFlareDefender",
+      "main": "Planos",
+      "score": 1733,
+      "body": "Lone-boss Radiance access matters even more to me than the number.",
+      "replies": [
+        {
+          "id": 11343,
+          "user": "ActuallyReadsKits",
+          "main": "Neutral",
+          "score": 615,
+          "body": "Test finite waves separately. Don't conflate conditions.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771105000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771104000
+    },
+    {
+      "id": 11344,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "score": -303,
+      "body": "T0.5 not T0. congratulations on second place",
+      "replies": [
+        {
+          "id": 11345,
+          "user": "NoEyesStillHits",
+          "main": "Planos",
+          "score": 2122,
+          "body": "your ass has been farming this sub since the tutorial. what rank are you",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771107000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771106000
+    },
+    {
+      "id": 11346,
+      "user": "CloverLeafCasino",
+      "main": "Renault",
+      "score": 507,
+      "body": "can my kill-dependent kit get the same kind of boss coverage pls",
+      "replies": [
+        {
+          "id": 11347,
+          "user": "SolarFlareDefender",
+          "main": "Planos",
+          "score": 478,
+          "body": "actually yes. that would be good for the archetype",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771109000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771108000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771100000,
+  "publishedAt": 1796771100000,
+  "media": "cut_rx_planos1"
+},
+{
+  "tab": "Finale 12/08 · Lua",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "LittleMissCannon",
+  "main": "Lua",
+  "votes": 6802,
+  "flair": "Discussion",
+  "title": "THE ELATION HOUSEHOLD DIVORCE: ROYAL ARTILLERY VS LAB ACCIDENT",
+  "body": "Lua: focal V0S1 8.80M personal / 21.89M team; V6S1 11.03M personal / 24.17M team. Standard roles (main/sub/support/sustain): T0.5 / T0 / T1 / T3.\nLua and Gremory are both standard T0 sub-DPS. Raw damage from distinct focal parties cannot establish a stronger slot replacement.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11348,
+      "user": "LittleMissCannon",
+      "main": "Lua",
+      "score": 3311,
+      "body": "MY QUEEN DID NOT NEED A DOCTORATE TO FIRE A CANNON.",
+      "replies": [
+        {
+          "id": 11349,
+          "user": "ReagentSafetyInspector",
+          "main": "Gremory",
+          "score": 2160,
+          "body": "SHE NEEDED MY GIRL TO GENERATE OVATION YOU UNGRATEFUL ROYALIST",
+          "replies": [
+            {
+              "id": 11350,
+              "user": "BalthazarsUnion",
+              "main": "Lua",
+              "score": 957,
+              "body": "our paychecks come from the palace. the lab is a supplier.",
+              "replies": [
+                {
+                  "id": 11351,
+                  "user": "EtchantEnjoyer",
+                  "main": "Gremory",
+                  "score": 1470,
+                  "body": "then return the equipment and pay the invoice",
+                  "replies": [
+                    {
+                      "id": 11352,
+                      "user": "TheRealCarryIsRent",
+                      "main": "Malcoda",
+                      "score": 629,
+                      "body": "would either party like arbitration",
+                      "replies": [
+                        {
+                          "id": 11353,
+                          "user": "RiggedSinceDayOne",
+                          "main": "Gremory",
+                          "score": -41,
+                          "body": "not from you",
+                          "replies": [],
+                          "time": 0,
+                          "pinned": false,
+                          "createdAt": 1796771166000
+                        }
+                      ],
+                      "time": 0,
+                      "pinned": false,
+                      "createdAt": 1796771165000
+                    }
+                  ],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796771164000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771163000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771162000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771161000
+    },
+    {
+      "id": 11354,
+      "user": "ActuallyReadsKits",
+      "main": "Neutral",
+      "score": 1388,
+      "body": "T0 and T0 sub DPS. Why are you declaring a winner using different teams?",
+      "replies": [
+        {
+          "id": 11355,
+          "user": "LittleMissCannon",
+          "main": "Lua",
+          "score": -144,
+          "body": "because i have the bigger number",
+          "replies": [
+            {
+              "id": 11356,
+              "user": "HalfOpenInterval",
+              "main": "Neutral",
+              "score": 1064,
+              "body": "At least she admitted it.",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771169000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771168000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771167000
+    },
+    {
+      "id": 11357,
+      "user": "GremoryLabEthics",
+      "main": "Gremory",
+      "score": 771,
+      "body": "I like running both. I don't need a divorce decree every time a number pops up.",
+      "replies": [
+        {
+          "id": 11358,
+          "user": "LuaRoyalGuard",
+          "main": "Neutral",
+          "score": 580,
+          "body": "same. the finale was the improvement i wanted.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771171000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771170000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771160000,
+  "publishedAt": 1796771160000,
+  "media": "cut_rx_lua3"
+},
+{
+  "tab": "Finale 12/08 · Gremory",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "ReagentSafetyInspector",
+  "main": "Gremory",
+  "votes": 3107,
+  "flair": "Discussion",
+  "title": "The laboratory is holding a press conference about the half-tier demotion",
+  "body": "Gremory: focal V0S1 5.87M personal / 18.92M team; V6S1 7.64M personal / 21.87M team. Standard roles (main/sub/support/sustain): T0.5 / T0 / T1 / T3.\nV6 main T0→T0.5 versus the old 0.2.3 table; sub-DPS remains T0. Bounded Showstopper and legitimate companion synergy remain.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11359,
+      "user": "RiggedSinceDayOne",
+      "main": "Gremory",
+      "score": 1760,
+      "body": "this is institutional discrimination against my degree",
+      "replies": [
+        {
+          "id": 11360,
+          "user": "EtchantEnjoyer",
+          "main": "Gremory",
+          "score": 1011,
+          "body": "we have been ranked t0 in the role we actually do",
+          "replies": [
+            {
+              "id": 11361,
+              "user": "RiggedSinceDayOne",
+              "main": "Gremory",
+              "score": 623,
+              "body": "i refuse to be rational until tomorrow",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771223000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771222000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771221000
+    },
+    {
+      "id": 11362,
+      "user": "DebtNation",
+      "main": "Xie Moyin",
+      "score": 733,
+      "body": "25.38m",
+      "replies": [
+        {
+          "id": 11363,
+          "user": "ReagentSafetyInspector",
+          "main": "Gremory",
+          "score": 882,
+          "body": "you are a fucking broken calculator",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771225000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771224000
+    },
+    {
+      "id": 11364,
+      "user": "GremoryLabEthics",
+      "main": "Gremory",
+      "score": 513,
+      "body": "I'd rather have unique device interactions and a strong sub role than an overtuned multiplier everyone resents.",
+      "replies": [
+        {
+          "id": 11365,
+          "user": "ActuallyReadsKits",
+          "main": "Neutral",
+          "score": 336,
+          "body": "Agreed. Legitimate follow-ups are valuable.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771227000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771226000
+    },
+    {
+      "id": 11366,
+      "user": "LittleMissCannon",
+      "main": "Lua",
+      "score": 299,
+      "body": "the royal family sends its condolences",
+      "replies": [
+        {
+          "id": 11367,
+          "user": "RiggedSinceDayOne",
+          "main": "Gremory",
+          "score": -209,
+          "body": "return my ovation",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771229000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771228000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771220000,
+  "publishedAt": 1796771220000,
+  "media": "cut_rx_gremory2"
+},
+{
+  "tab": "Finale 12/08 · Hanae",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "SixOfSixAgain",
+  "main": "Hanae",
+  "votes": 5900,
+  "flair": "Discussion",
+  "title": "I waited the entire beta for this fucking fish to become a functional unit",
+  "body": "Hanae: focal V0S1 4.85M personal / 26.32M team; V6S1 5.27M personal / 26.12M team. Standard roles (main/sub/support/sustain): T2 / T1 / T0.5 / T1.\nEight Habari capacity, free ordinary Effigy actions and improved Shared Secret access. Territory conflicts still need sequencing. Standard T2 main/T1 sub/T0.5 support/T1 sustain.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11368,
+      "user": "SixOfSixAgain",
+      "main": "Hanae",
+      "score": 3760,
+      "body": "I remember six of six. I remember refund tests. I remember Shared Secret hiding from the fucking engine. We made it.",
+      "replies": [
+        {
+          "id": 11369,
+          "user": "HimitsuDefenseForce",
+          "main": "Hanae",
+          "score": 1375,
+          "body": "the fish have finally been emancipated from the central bank",
+          "replies": [
+            {
+              "id": 11370,
+              "user": "PrayForTulia",
+              "main": "Hanae",
+              "score": 942,
+              "body": "can we stop calling shields a tax when they keep people alive",
+              "replies": [
+                {
+                  "id": 11371,
+                  "user": "JellyfishPropaganda",
+                  "main": "Hanae",
+                  "score": 600,
+                  "body": "we can afford both now!",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796771284000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771283000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771282000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771281000
+    },
+    {
+      "id": 11372,
+      "user": "NoMoreCaps",
+      "main": "Hanae",
+      "score": 1322,
+      "body": "4.85 at V0 is the part I like. I don't need six copies to have a unit.",
+      "replies": [
+        {
+          "id": 11373,
+          "user": "ZoneApologist",
+          "main": "Serre",
+          "score": 518,
+          "body": "team output didn't improve with V6 in this fixture. I'd still want marginal support comparisons",
+          "replies": [
+            {
+              "id": 11374,
+              "user": "NoMoreCaps",
+              "main": "Hanae",
+              "score": 390,
+              "body": "fair. let me enjoy the first number though",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771287000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771286000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771285000
+    },
+    {
+      "id": 11375,
+      "user": "SankofaStockholder",
+      "main": "Nsoromma",
+      "score": 682,
+      "body": "Hanae/Genesis territory collision is still why I can't slap both into a party.",
+      "replies": [
+        {
+          "id": 11376,
+          "user": "HimitsuDefenseForce",
+          "main": "Hanae",
+          "score": 521,
+          "body": "sequence territories. Her attached Zone is the fallback.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771289000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771288000
+    },
+    {
+      "id": 11377,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "score": 512,
+      "body": "Nature stocks have recovered. Fish banking has been good to me.",
+      "replies": [
+        {
+          "id": 11378,
+          "user": "CollarLinkWitness",
+          "main": "Grix",
+          "score": -80,
+          "body": "the casino is not allowed in the fish church",
+          "replies": [
+            {
+              "id": 11379,
+              "user": "CasinoMain",
+              "main": "Renault",
+              "score": 790,
+              "body": "you literally wear a collar",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771292000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771291000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771290000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771280000,
+  "publishedAt": 1796771280000,
+  "media": "cut_rx_hanae2"
+},
+{
+  "tab": "Finale 12/08 · Delia",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "ColdShoulderElf",
+  "main": "Delia",
+  "votes": 3095,
+  "flair": "Discussion",
+  "title": "6.49M at V0. Delia is finally a summoner people recommend without an apology",
+  "body": "Delia: focal V0S1 6.49M personal / 24.94M team; V6S1 8.62M personal / 27.39M team. Standard roles (main/sub/support/sustain): T1.5 / T0.5 / T1.5 / T3.\nEarlier Cultivate access, Energy recovery and Glacial Bloom. Second Effigy at A6; short fights still penalize startup.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11380,
+      "user": "NightshadeSavingsAccount",
+      "main": "Delia",
+      "score": 1750,
+      "body": "no more spending six vows just to have both employees. never taking that for granted",
+      "replies": [
+        {
+          "id": 11381,
+          "user": "CanopyCFO",
+          "main": "Delia",
+          "score": 693,
+          "body": "The V6 payoff is distinct now. Need more wave shapes.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771342000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771341000
+    },
+    {
+      "id": 11382,
+      "user": "ColdShoulderElf",
+      "main": "Delia",
+      "score": 1015,
+      "body": "I remember 0.71M in the 250 AV test. Different fixture, yes, but having no time to summon was real.",
+      "replies": [
+        {
+          "id": 11383,
+          "user": "LittleMissCannon",
+          "main": "Lua",
+          "score": 340,
+          "body": "welcome to the autonomous workforce",
+          "replies": [
+            {
+              "id": 11384,
+              "user": "ColdShoulderElf",
+              "main": "Delia",
+              "score": 438,
+              "body": "please stop charging me for orientation",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771345000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771344000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771343000
+    },
+    {
+      "id": 11385,
+      "user": "WinterMemorial",
+      "main": "Delia",
+      "score": 522,
+      "body": "Would you use Hanae as sustain if you already have Lua?",
+      "replies": [
+        {
+          "id": 11386,
+          "user": "MrSanctuary",
+          "main": "Noue",
+          "score": 343,
+          "body": "Try it under actual pressure and record survival. Swap sustain if needed.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771347000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771346000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771340000,
+  "publishedAt": 1796771340000,
+  "media": "cut_rx_delia2"
+},
+{
+  "tab": "Finale 12/08 · Astarte",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "RetaliationLobby",
+  "main": "Astarte",
+  "votes": 3120,
+  "flair": "Discussion",
+  "title": "Astarte T0.5 sub at V0. Turns out enemies attacking is a real mechanic",
+  "body": "Astarte: focal V0S1 5.80M personal / 12.82M team; V6S1 8.16M personal / 15.19M team. Standard roles (main/sub/support/sustain): T1 / T0.5 / T3 / T3.\nReprisal relies on eligible enemy aggression. Do not rate a reactive kit with an idle dummy alone.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11387,
+      "user": "TrespassOnMyLawn",
+      "main": "Astarte",
+      "score": 1631,
+      "body": "T0.5 SUB. THE BOUNDARY IS FINALLY ON THE MAP.",
+      "replies": [
+        {
+          "id": 11388,
+          "user": "WhitefireApologist",
+          "main": "Vega",
+          "score": 604,
+          "body": "Ashveil alliance. both of us got respectable placements",
+          "replies": [
+            {
+              "id": 11389,
+              "user": "RetaliationLobby",
+              "main": "Astarte",
+              "score": 482,
+              "body": "and i didn't have to sacrifice half my health to do it",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771403000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771402000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771401000
+    },
+    {
+      "id": 11390,
+      "user": "RefusalToCope",
+      "main": "Vindell",
+      "score": 616,
+      "body": "Reactive kits need the right protected target and action timing. I'm with you.",
+      "replies": [
+        {
+          "id": 11391,
+          "user": "ActuallyReadsKits",
+          "main": "Neutral",
+          "score": 334,
+          "body": "Separate attacker counts, attribution and trigger eligibility.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771405000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771404000
+    },
+    {
+      "id": 11392,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "score": -42,
+      "body": "what if the boss doesn't attack",
+      "replies": [
+        {
+          "id": 11393,
+          "user": "TrespassOnMyLawn",
+          "main": "Astarte",
+          "score": 710,
+          "body": "what if your clover doesn't roll. go away",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771407000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771406000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771400000,
+  "publishedAt": 1796771400000,
+  "media": "cut_rx_astarte2"
+},
+{
+  "tab": "Finale 12/08 · Grix",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "CollarLinkWitness",
+  "main": "Grix",
+  "votes": 4420,
+  "flair": "Discussion",
+  "title": "Grix T0.5 vs Renault T1 standard. The collar community demands an apology",
+  "body": "Grix: focal V0S1 3.64M personal / 13.18M team; V6S1 5.14M personal / 13.94M team. Standard roles (main/sub/support/sustain): T0.5 / T1 / T3 / T3.\nThree-target tests do not establish a single-target hierarchy. Grix's Bleed timing and Gremory's break pressure warrant a paired trial.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11394,
+      "user": "CollarLinkWitness",
+      "main": "Grix",
+      "score": 2890,
+      "body": "GET THE FUCKING CLOVER OUT OF THE TIER LIST. WE WON.",
+      "replies": [
+        {
+          "id": 11395,
+          "user": "CasinoMain",
+          "main": "Renault",
+          "score": 1042,
+          "body": "you fell from t0. i don't think this is the victory speech you think it is",
+          "replies": [
+            {
+              "id": 11396,
+              "user": "CollarLinkWitness",
+              "main": "Grix",
+              "score": 1608,
+              "body": "still above you. still.",
+              "replies": [
+                {
+                  "id": 11397,
+                  "user": "CloverLeafCasino",
+                  "main": "Renault",
+                  "score": 430,
+                  "body": "one day we will get a boss-only list and you will have to take the collar off to read it",
+                  "replies": [
+                    {
+                      "id": 11398,
+                      "user": "BleedAndBelieve",
+                      "main": "Grix",
+                      "score": 629,
+                      "body": "all this from a man paying for damage in probability",
+                      "replies": [],
+                      "time": 0,
+                      "pinned": false,
+                      "createdAt": 1796771465000
+                    }
+                  ],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796771464000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771463000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771462000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771461000
+    },
+    {
+      "id": 11399,
+      "user": "GrixDefenseLeague",
+      "main": "Grix",
+      "score": 681,
+      "body": "Grix can benefit from Gremory helping with physical break and toughness.",
+      "replies": [
+        {
+          "id": 11400,
+          "user": "GremoryLabEthics",
+          "main": "Gremory",
+          "score": 478,
+          "body": "Need the target bleeding at the right time for his own triggers.",
+          "replies": [
+            {
+              "id": 11401,
+              "user": "ActuallyReadsKits",
+              "main": "Neutral",
+              "score": 341,
+              "body": "Yes. Test uptime and action resources.",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771468000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771467000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771466000
+    },
+    {
+      "id": 11402,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "score": 251,
+      "body": "two men fighting over who's most employable",
+      "replies": [
+        {
+          "id": 11403,
+          "user": "CasinoMain",
+          "main": "Renault",
+          "score": 437,
+          "body": "why don't you apply for a job",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771470000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771469000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771460000,
+  "publishedAt": 1796771460000,
+  "media": "cut_rx_grix2"
+},
+{
+  "tab": "Finale 12/08 · Renault",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "CloverLeafCasino",
+  "main": "Renault",
+  "votes": 618,
+  "flair": "Discussion",
+  "title": "Can someone explain consistent Renault payoff without pretending every QTE is perfect?",
+  "body": "Renault: focal V0S1 2.41M personal / 18.69M team; V6S1 3.02M personal / 19.30M team. Standard roles (main/sub/support/sustain): T1 / T1.5 / T3 / T3.\nNature/DoT specialist; log successes and failures. Compare Basic amplification with Nature shred under matched conditions.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11404,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "score": 311,
+      "body": "I alternate between being a genius and completely fucking bankrupt.",
+      "replies": [
+        {
+          "id": 11405,
+          "user": "QuarryTax",
+          "main": "Renault",
+          "score": 277,
+          "body": "I want to record failures too. Average returns are more useful than one lucky run.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771522000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771521000
+    },
+    {
+      "id": 11406,
+      "user": "CloverLeafCasino",
+      "main": "Renault",
+      "score": 164,
+      "body": "Dedicated Basic amplifier or Nature shred?",
+      "replies": [
+        {
+          "id": 11407,
+          "user": "ZoneApologist",
+          "main": "Serre",
+          "score": 104,
+          "body": "Try both in the same encounter. Keep action count comparable.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771524000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771523000
+    },
+    {
+      "id": 11408,
+      "user": "JellyfishPropaganda",
+      "main": "Hanae",
+      "score": 168,
+      "body": "Hanae may be a reasonable support/sustain route. Watch amplification alignment.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771525000
+    },
+    {
+      "id": 11409,
+      "user": "CollarLinkWitness",
+      "main": "Grix",
+      "score": -63,
+      "body": "reroll into grix",
+      "replies": [
+        {
+          "id": 11410,
+          "user": "CasinoMain",
+          "main": "Renault",
+          "score": 498,
+          "body": "there is a special place in the Abaddon Trench for you",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771527000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771526000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771520000,
+  "publishedAt": 1796771520000,
+  "media": "cut_rx_renault3"
+},
+{
+  "tab": "Finale 12/08 · Rien",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "RienComboSurvivor",
+  "main": "Rien",
+  "votes": 2048,
+  "flair": "Discussion",
+  "title": "Rien T1 standard. I'd like to finish a combo without being compared to Moyin forever",
+  "body": "Rien: focal V0S1 1.87M personal / 8.91M team; V6S1 2.56M personal / 9.54M team. Standard roles (main/sub/support/sustain): T1 / T1.5 / T2 / T3.\n28 Energy stages, 128 maximum in 0.2.3; later changes followed. Input sensitivity matters, and historical V0 regression is not a current proof.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11411,
+      "user": "EnergyIsNotFree",
+      "main": "Rien",
+      "score": 1022,
+      "body": "there was a time when 32 energy was our entire personality",
+      "replies": [
+        {
+          "id": 11412,
+          "user": "RienComboSurvivor",
+          "main": "Rien",
+          "score": 821,
+          "body": "now my personality is finishing the fucking fourth stage",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771582000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771581000
+    },
+    {
+      "id": 11413,
+      "user": "FrenzyFingerPain",
+      "main": "Xie Moyin",
+      "score": 636,
+      "body": "real-time input union wishes you a restful wrist",
+      "replies": [
+        {
+          "id": 11414,
+          "user": "DebtCollector_200",
+          "main": "Xie Moyin",
+          "score": 313,
+          "body": "we have enough room for both",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771584000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771583000
+    },
+    {
+      "id": 11415,
+      "user": "PleaseFixMyKata",
+      "main": "Rien",
+      "score": 465,
+      "body": "I'd like to practice timing on a moving enemy without resetting the whole scene.",
+      "replies": [
+        {
+          "id": 11416,
+          "user": "TwoSeedConfidence",
+          "main": "Neutral",
+          "score": 187,
+          "body": "Log decisions and timings. One bad run can be the policy.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771586000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771585000
+    },
+    {
+      "id": 11417,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "score": -98,
+      "body": "Rien still owes the bank money",
+      "replies": [
+        {
+          "id": 11418,
+          "user": "IaiDebtCollector",
+          "main": "Neutral",
+          "score": 445,
+          "body": "the bank isn't real. your obsession is.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771588000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771587000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771580000,
+  "publishedAt": 1796771580000,
+  "media": "cut_rx_rien1"
+},
+{
+  "tab": "Finale 12/08 · Nsoromma",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "SankofaStockholder",
+  "main": "Nsoromma",
+  "votes": 4708,
+  "flair": "Discussion",
+  "title": "GENESIS IS NOT A BENCH WARMER. THE NSOZERO ERA IS OVER.",
+  "body": "Nsoromma: focal V0S1 4.55M personal / 16.83M team; V6S1 7.03M personal / 19.63M team. Standard roles (main/sub/support/sustain): T1 / T1 / T1 / T2.\nGauge Nkwa, not Energy. Later Ember aimed-target Toughness preview not independently benchmarked. Territory sequencing and transformation access remain important.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11419,
+      "user": "SankofaStockholder",
+      "main": "Nsoromma",
+      "score": 3030,
+      "body": "FOUR POINT FIVE FIVE MILLION. APOLOGY FORM BELOW.",
+      "replies": [
+        {
+          "id": 11420,
+          "user": "BumwatchArtea",
+          "main": "Neutral",
+          "score": -812,
+          "body": "4.55 is the number of years i waited for his first transformation",
+          "replies": [
+            {
+              "id": 11421,
+              "user": "NkwaMortgage",
+              "main": "Nsoromma",
+              "score": 1831,
+              "body": "YOU DID NOT PLAY THE GAME. YOU PLAYED THE SEARCH BAR.",
+              "replies": [
+                {
+                  "id": 11422,
+                  "user": "BumwatchArtea",
+                  "main": "Neutral",
+                  "score": 290,
+                  "body": "and i cleared faster",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796771644000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771643000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771642000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771641000
+    },
+    {
+      "id": 11423,
+      "user": "EbanRecipient",
+      "main": "Nsoromma",
+      "score": 927,
+      "body": "Please stop telling new players to equip Energy regen for a gauge kit.",
+      "replies": [
+        {
+          "id": 11424,
+          "user": "ActuallyReadsKits",
+          "main": "Neutral",
+          "score": 721,
+          "body": "Gauge generation and transformation timing have their own rules.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771646000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771645000
+    },
+    {
+      "id": 11425,
+      "user": "LittleMissCannon",
+      "main": "Lua",
+      "score": 771,
+      "body": "Can the primordial and royal fanbases finally be normal?",
+      "replies": [
+        {
+          "id": 11426,
+          "user": "SankofaStockholder",
+          "main": "Nsoromma",
+          "score": 340,
+          "body": "if a certain person leaves",
+          "replies": [
+            {
+              "id": 11427,
+              "user": "BumwatchArtea",
+              "main": "Neutral",
+              "score": 197,
+              "body": "no",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771649000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771648000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771647000
+    },
+    {
+      "id": 11428,
+      "user": "HimitsuDefenseForce",
+      "main": "Hanae",
+      "score": 442,
+      "body": "Still plan Territory usage around Hanae. The conflict hasn't disappeared.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771650000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771640000,
+  "publishedAt": 1796771640000,
+  "media": "cut_rx_nsoadult3"
+},
+{
+  "tab": "Finale 12/08 · Noue",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "MrSanctuary",
+  "main": "Noue",
+  "votes": 2451,
+  "flair": "Discussion",
+  "title": "Noue DEF hypercarry: my best showcase is not my everyday rotation",
+  "body": "Noue: focal V0S1 1.82M personal / 10.33M team; V6S1 2.22M personal / 10.73M team. Standard roles (main/sub/support/sustain): T1.5 / T1 / T2 / T1.\n75% party survival in both focal fixtures. Earlier 23.88/23.79M personal build comparison was a separate prepared fixture. Optional CRIT Vessel/DEF Tether has shielding tradeoffs.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11429,
+      "user": "NoueConfessional",
+      "main": "Noue",
+      "score": 1344,
+      "body": "I can do damage and preach the gospel of keeping your damn shield up.",
+      "replies": [
+        {
+          "id": 11430,
+          "user": "MrSanctuary",
+          "main": "Noue",
+          "score": 615,
+          "body": "And you can run sustain gear when needed.",
+          "replies": [
+            {
+              "id": 11431,
+              "user": "NoueConfessional",
+              "main": "Noue",
+              "score": 421,
+              "body": "yes father",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771703000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771702000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771701000
+    },
+    {
+      "id": 11432,
+      "user": "AiaxGymMembership",
+      "main": "Aiax & Atena",
+      "score": 645,
+      "body": "DEF offense club. joint guide please",
+      "replies": [
+        {
+          "id": 11433,
+          "user": "ActuallyReadsKits",
+          "main": "Neutral",
+          "score": 289,
+          "body": "Their conversions differ. Test the stat ratios.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771705000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771704000
+    },
+    {
+      "id": 11434,
+      "user": "PinkFlameNurse",
+      "main": "Vindell",
+      "score": 304,
+      "body": "75% survival is not an impressive sustain showcase. What happened to the fourth character?",
+      "replies": [
+        {
+          "id": 11435,
+          "user": "HalfOpenInterval",
+          "main": "Neutral",
+          "score": 452,
+          "body": "Unknown from the aggregate alone. Need the damage events and protection target.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771707000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771706000
+    },
+    {
+      "id": 11436,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "score": -198,
+      "body": "priest failed to prevent death. religion debunked.",
+      "replies": [
+        {
+          "id": 11437,
+          "user": "NoueConfessional",
+          "main": "Noue",
+          "score": 988,
+          "body": "you have been excommunicated from the spreadsheet",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771709000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771708000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771700000,
+  "publishedAt": 1796771700000,
+  "media": "cut_rx_noue2"
+},
+{
+  "tab": "Finale 12/08 · Vindell",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "PinkFlameNurse",
+  "main": "Vindell",
+  "votes": 1861,
+  "flair": "Discussion",
+  "title": "Vindell T0.5 sustain at V6. Protecting a team is a measurable job",
+  "body": "Vindell: focal V0S1 1.24M personal / 14.37M team; V6S1 1.47M personal / 17.98M team. Standard roles (main/sub/support/sustain): T2 / T1.5 / T1.5 / T0.5.\nReactive protection and healing offer offensive sustain. Compare effective mitigation and survival under matched pressure.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11438,
+      "user": "RefusalToCope",
+      "main": "Vindell",
+      "score": 930,
+      "body": "I like my hybrid. Please stop evaluating him like a dedicated carry.",
+      "replies": [
+        {
+          "id": 11439,
+          "user": "WhitefireApologist",
+          "main": "Vega",
+          "score": 412,
+          "body": "he is very good at sabotaging my hp threshold",
+          "replies": [
+            {
+              "id": 11440,
+              "user": "PinkFlameNurse",
+              "main": "Vindell",
+              "score": 584,
+              "body": "when your commander learns to dodge we can talk",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771763000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771762000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771761000
+    },
+    {
+      "id": 11441,
+      "user": "MrSanctuary",
+      "main": "Noue",
+      "score": 344,
+      "body": "Shield-first and healing options are both worth maintaining. Encounter decides.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771764000
+    },
+    {
+      "id": 11442,
+      "user": "AstarteGuard",
+      "main": "Neutral",
+      "score": 198,
+      "body": "Reactive attacks look satisfying when the protected ally actually gets hit.",
+      "replies": [
+        {
+          "id": 11443,
+          "user": "RefusalToCope",
+          "main": "Vindell",
+          "score": 222,
+          "body": "yes. more active attackers for a serious comparison please",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771766000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771765000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771760000,
+  "publishedAt": 1796771760000,
+  "media": "cut_rx_vindell3"
+},
+{
+  "tab": "Finale 12/08 · Kallen",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "APBudgetOffice",
+  "main": "Kallen",
+  "votes": 2180,
+  "flair": "Discussion",
+  "title": "Kallen T0 sustain, 0.13M personal. I am so tired of damage screenshots",
+  "body": "Kallen: focal V0S1 0.13M personal / 10.03M team; V6S1 0.20M personal / 10.09M team. Standard roles (main/sub/support/sustain): T3 / T3 / T1 / T0.\nBreak and resource utility should be assessed through team contribution. Later main changes need separate validation.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11444,
+      "user": "APBudgetOffice",
+      "main": "Kallen",
+      "score": 1110,
+      "body": "your dps didn't singlehandedly fund that run. do you understand action economy",
+      "replies": [
+        {
+          "id": 11445,
+          "user": "DebtNation",
+          "main": "Xie Moyin",
+          "score": 522,
+          "body": "i appreciate your loans",
+          "replies": [
+            {
+              "id": 11446,
+              "user": "APBudgetOffice",
+              "main": "Kallen",
+              "score": 476,
+              "body": "then stop defaulting on them",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771823000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771822000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771821000
+    },
+    {
+      "id": 11447,
+      "user": "SymbioticTaxation",
+      "main": "Kallen",
+      "score": 649,
+      "body": "I still want a Break Kallen setup. Not at the cost of healer identity.",
+      "replies": [
+        {
+          "id": 11448,
+          "user": "MrSanctuary",
+          "main": "Noue",
+          "score": 307,
+          "body": "alternate gear should have opportunity cost.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771825000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771824000
+    },
+    {
+      "id": 11449,
+      "user": "DataBankIntern",
+      "main": "Neutral",
+      "score": -382,
+      "body": "T3 main at five-star rarity is unacceptable.",
+      "replies": [
+        {
+          "id": 11450,
+          "user": "APBudgetOffice",
+          "main": "Kallen",
+          "score": 1201,
+          "body": "T3 at the job i didn't apply for. T0 at the one i did.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771827000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771826000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771820000,
+  "publishedAt": 1796771820000,
+  "media": "cut_rx_kallen2"
+},
+{
+  "tab": "Finale 12/08 · Asteria",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "Timeline.exe",
+  "main": "Asteria",
+  "votes": 1683,
+  "flair": "Discussion",
+  "title": "Asteria V6 T0 support and I don't give a damn about 0.46M personal",
+  "body": "Asteria: focal V0S1 0.37M personal / 19.91M team; V6S1 0.46M personal / 21.20M team. Standard roles (main/sub/support/sustain): T1.5 / T1.5 / T0 / T1.5.\nAction manipulation and Ultimate support need deliberate timing. Base form is current playable; future form concepts are unreleased.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11451,
+      "user": "Timeline.exe",
+      "main": "Asteria",
+      "score": 897,
+      "body": "I have a calendar and the right to tell your carry when to take a turn.",
+      "replies": [
+        {
+          "id": 11452,
+          "user": "FuinWitness",
+          "main": "Ipheion",
+          "score": 415,
+          "body": "Lightning nation requests the afternoon slot.",
+          "replies": [
+            {
+              "id": 11453,
+              "user": "Timeline.exe",
+              "main": "Asteria",
+              "score": 351,
+              "body": "approved",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771883000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771882000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771881000
+    },
+    {
+      "id": 11454,
+      "user": "GodEngineLeaker",
+      "main": "Asteria",
+      "score": 411,
+      "body": "Can we get an offensive calibration setup? The support identity is excellent.",
+      "replies": [
+        {
+          "id": 11455,
+          "user": "SerreSpreadsheet",
+          "main": "Serre",
+          "score": 266,
+          "body": "Self-buffs and gear may create that route. Compare opportunity cost.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771885000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771884000
+    },
+    {
+      "id": 11456,
+      "user": "ArchiveCartographer",
+      "main": "Serre",
+      "score": 250,
+      "body": "Her future form isn't another playable in the current build.",
+      "replies": [
+        {
+          "id": 11457,
+          "user": "RiftMailboxAnon",
+          "main": "Neutral",
+          "score": -69,
+          "body": "i heard something different",
+          "replies": [
+            {
+              "id": 11458,
+              "user": "ActuallyReadsKits",
+              "main": "Neutral",
+              "score": 405,
+              "body": "from your own imagination",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771888000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771887000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771886000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771880000,
+  "publishedAt": 1796771880000,
+  "media": "cut_rx_asteria2"
+},
+{
+  "tab": "Finale 12/08 · Banami",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "BanamiTaxiService",
+  "main": "Banami",
+  "votes": 2810,
+  "flair": "Discussion",
+  "title": "BANAMI T0 SUPPORT STANDARD. THE PUBLIC TRANSPORTATION AUTHORITY HAS WON",
+  "body": "Banami: focal V0S1 0.35M personal / 7.02M team; V6S1 0.44M personal / 7.10M team. Standard roles (main/sub/support/sustain): T3 / T1 / T0 / T2.\nNatural-turn focal data does not measure swap amplification. Historical funnel and mixed tests are separate.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11459,
+      "user": "TwentyPercentAndADream",
+      "main": "Banami",
+      "score": 1530,
+      "body": "WE INVENTED THE BUS. WE OWN THE BUS. WE ARE ON THE TIER LIST.",
+      "replies": [
+        {
+          "id": 11460,
+          "user": "AperturaEnjoyer",
+          "main": "Aiax & Atena",
+          "score": 783,
+          "body": "please send a bus to my carry",
+          "replies": [
+            {
+              "id": 11461,
+              "user": "BanamiTaxiService",
+              "main": "Banami",
+              "score": 620,
+              "body": "pay for your tickets this time",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796771943000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771942000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771941000
+    },
+    {
+      "id": 11462,
+      "user": "MalcodaMarketIndex",
+      "main": "Malcoda",
+      "score": 502,
+      "body": "Hold the remaining party fixed when comparing natural and swap policies.",
+      "replies": [
+        {
+          "id": 11463,
+          "user": "APBudgetOffice",
+          "main": "Kallen",
+          "score": 421,
+          "body": "track actual AP. No double counting transfer rewards.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771945000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771944000
+    },
+    {
+      "id": 11464,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "score": -201,
+      "body": "T0 for being a taxi",
+      "replies": [
+        {
+          "id": 11465,
+          "user": "TwentyPercentAndADream",
+          "main": "Banami",
+          "score": 1266,
+          "body": "YOUR MAIN IS BEING ON REDDIT. GET THE FUCK OFF MY BUS",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796771947000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796771946000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796771940000,
+  "publishedAt": 1796771940000,
+  "media": "cut_rx_banami3"
+},
+{
+  "tab": "Finale 12/08 · Aiax & Atena",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "AperturaEnjoyer",
+  "main": "Aiax & Atena",
+  "votes": 3881,
+  "flair": "Discussion",
+  "title": "Two stances, one slot, and about five different ways to build a team",
+  "body": "Aiax & Atena: focal V0S1 4.51M personal / 15.61M team; V6S1 6.46M personal / 17.48M team. Standard roles (main/sub/support/sustain): T1.5 / T1.5 / T1 / T1.5.\nInternal stance-swap equipment eligibility supports alternate DEF carry and mixed protection. Historical 28 AP funnel was a specific fixture.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11466,
+      "user": "AiaxGymMembership",
+      "main": "Aiax & Atena",
+      "score": 1904,
+      "body": "Two people, one slot, four viable roles. actual flexibility.",
+      "replies": [
+        {
+          "id": 11467,
+          "user": "AtenaApologist",
+          "main": "Aiax & Atena",
+          "score": 1062,
+          "body": "please actually use Atena instead of making Aiax a permanent chauffeur",
+          "replies": [
+            {
+              "id": 11468,
+              "user": "AperturaEnjoyer",
+              "main": "Aiax & Atena",
+              "score": 860,
+              "body": "I switch when my party needs the other stance. People only post damage clips.",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772003000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772002000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772001000
+    },
+    {
+      "id": 11469,
+      "user": "CrackedShieldEnjoyer",
+      "main": "Aiax & Atena",
+      "score": 714,
+      "body": "Aiax can do more than eat the first hit. Attribute protection.",
+      "replies": [
+        {
+          "id": 11470,
+          "user": "MrSanctuary",
+          "main": "Noue",
+          "score": 350,
+          "body": "DEF carry solidarity.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772005000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772004000
+    },
+    {
+      "id": 11471,
+      "user": "BanamiTaxiService",
+      "main": "Banami",
+      "score": 540,
+      "body": "Some of you treat the other three slots like AP ATMs.",
+      "replies": [
+        {
+          "id": 11472,
+          "user": "APBudgetOffice",
+          "main": "Kallen",
+          "score": 488,
+          "body": "I have receipts.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772007000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772006000
+    },
+    {
+      "id": 11473,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "score": -211,
+      "body": "two units for one slot and still not t0",
+      "replies": [
+        {
+          "id": 11474,
+          "user": "AperturaEnjoyer",
+          "main": "Aiax & Atena",
+          "score": 1280,
+          "body": "your one unit costs the entire economy and isn't t0 either",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772009000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772008000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772000000,
+  "publishedAt": 1796772000000,
+  "media": "cut_rx_atena3"
+},
+{
+  "tab": "Finale 12/08 · Serre",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "ZoneApologist",
+  "main": "Serre",
+  "votes": 2679,
+  "flair": "Discussion",
+  "title": "Serre 36.09M V6 TEAM. Retire the 'just a debuffer' shit.",
+  "body": "Serre: focal V0S1 3.27M personal / 30.39M team; V6S1 7.11M personal / 36.09M team. Standard roles (main/sub/support/sustain): T2 / T1 / T0.5 / T3.\nDoT/DEF reduction and V6 personal damage. Team totals cannot establish a support winner without matched replacement.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11475,
+      "user": "ZoneApologist",
+      "main": "Serre",
+      "score": 1431,
+      "body": "when you crop me out of the damage showcase i am still in the calculation",
+      "replies": [
+        {
+          "id": 11476,
+          "user": "DebtNation",
+          "main": "Xie Moyin",
+          "score": 815,
+          "body": "fine. thank you for your service",
+          "replies": [
+            {
+              "id": 11477,
+              "user": "ZoneApologist",
+              "main": "Serre",
+              "score": 641,
+              "body": "nicest thing you've ever said",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772063000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772062000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772061000
+    },
+    {
+      "id": 11478,
+      "user": "TheRealCarryIsRent",
+      "main": "Malcoda",
+      "score": 732,
+      "body": "My team total was 33.21. Our clients are different.",
+      "replies": [
+        {
+          "id": 11479,
+          "user": "MalcodaMarketIndex",
+          "main": "Malcoda",
+          "score": 470,
+          "body": "Matched replacements before calling one support superior.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772065000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772064000
+    },
+    {
+      "id": 11480,
+      "user": "FoggyGlasses",
+      "main": "Serre",
+      "score": 506,
+      "body": "I want to play damage Serre sometimes. V6 is encouraging.",
+      "replies": [
+        {
+          "id": 11481,
+          "user": "ActuallyReadsKits",
+          "main": "Neutral",
+          "score": 289,
+          "body": "Good niche. Preserve debuff uptime.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772067000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772066000
+    },
+    {
+      "id": 11482,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "score": -94,
+      "body": "support mains glazing a team number",
+      "replies": [
+        {
+          "id": 11483,
+          "user": "ZoneApologist",
+          "main": "Serre",
+          "score": 1042,
+          "body": "did you read the title with your eyes closed",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772069000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772068000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772060000,
+  "publishedAt": 1796772060000,
+  "media": "cut_rx_serre2"
+},
+{
+  "tab": "Finale 12/08 · Ipheion",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "FuinWitness",
+  "main": "Ipheion",
+  "votes": 1432,
+  "flair": "Discussion",
+  "title": "Ipheion T0.5 sub standard. I am enjoying this one quiet victory",
+  "body": "Ipheion: focal V0S1 1.82M personal / 7.08M team; V6S1 2.60M personal / 7.66M team. Standard roles (main/sub/support/sustain): T1.5 / T0.5 / T1 / T3.\nLightning/DoT niche. Party amplification and eligible extra tick; compare with matching archetypes.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11484,
+      "user": "FourKarmaAndNoBitches",
+      "main": "Ipheion",
+      "score": 802,
+      "body": "we have achieved half a tier of respect. unavailable for comment for 48 hours",
+      "replies": [
+        {
+          "id": 11485,
+          "user": "Timeline.exe",
+          "main": "Asteria",
+          "score": 508,
+          "body": "I booked your celebration on the calendar",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772122000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772121000
+    },
+    {
+      "id": 11486,
+      "user": "CangheWitness",
+      "main": "Neutral",
+      "score": 312,
+      "body": "How do I plan the health payment and Karma window? Kit is more interesting than the memes.",
+      "replies": [
+        {
+          "id": 11487,
+          "user": "FuinWitness",
+          "main": "Ipheion",
+          "score": 277,
+          "body": "Start with actual seal and repayment triggers. Rotation journal over raw numbers.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772124000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772123000
+    },
+    {
+      "id": 11488,
+      "user": "ZoneApologist",
+      "main": "Serre",
+      "score": 326,
+      "body": "DoT alliance. Record extra ticks without counting recursively.",
+      "replies": [
+        {
+          "id": 11489,
+          "user": "ActuallyReadsKits",
+          "main": "Neutral",
+          "score": 204,
+          "body": "Exactly.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772126000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772125000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772120000,
+  "publishedAt": 1796772120000,
+  "media": "cut_rx_ipheion4"
+},
+{
+  "tab": "Finale 12/08 · Malcoda",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "TheRealCarryIsRent",
+  "main": "Malcoda",
+  "votes": 3630,
+  "flair": "Discussion",
+  "title": "MY MAIN DEALT 0.34M AND YOU ALL STILL NEED HIM. PAY THE INVOICE.",
+  "body": "Malcoda: focal V0S1 0.34M personal / 28.45M team; V6S1 0.48M personal / 33.21M team. Standard roles (main/sub/support/sustain): T3 / T3 / T0 / T2.\nUniversal amplification, T0 support at both investments. Raw team totals depend on customers.\nDec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower.",
+  "comments": [
+    {
+      "id": 11490,
+      "user": "TheRealCarryIsRent",
+      "main": "Malcoda",
+      "score": 2112,
+      "body": "you have 25m damage. i have a stake in your 25m damage. we are not the same.",
+      "replies": [
+        {
+          "id": 11491,
+          "user": "DebtCollector_200",
+          "main": "Xie Moyin",
+          "score": 924,
+          "body": "can i refinance my debt",
+          "replies": [
+            {
+              "id": 11492,
+              "user": "TheRealCarryIsRent",
+              "main": "Malcoda",
+              "score": 774,
+              "body": "no",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772183000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772182000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772181000
+    },
+    {
+      "id": 11493,
+      "user": "GoldenSpoonEnjoyer",
+      "main": "Malcoda",
+      "score": 611,
+      "body": "Feast management is fun. Glad he remains relevant without damage copies.",
+      "replies": [
+        {
+          "id": 11494,
+          "user": "APBudgetOffice",
+          "main": "Kallen",
+          "score": 304,
+          "body": "budget the actual actions for him",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772185000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772184000
+    },
+    {
+      "id": 11495,
+      "user": "SerreSpreadsheet",
+      "main": "Serre",
+      "score": 498,
+      "body": "Support comparison needs matched partners. Both Serre and Malcoda have a case.",
+      "replies": [
+        {
+          "id": 11496,
+          "user": "MalcodaMarketIndex",
+          "main": "Malcoda",
+          "score": 353,
+          "body": "we can cooperate until the next invoice",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772187000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772186000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772180000,
+  "publishedAt": 1796772180000
+},
+{
+  "tab": "Finale 12/08 · Methodology",
+  "sub": "NexusTheorycrafting",
+  "topic": "Reports",
+  "author": "HalfOpenInterval",
+  "main": "Neutral",
+  "votes": 2657,
+  "flair": "Calculations",
+  "title": "84/84 completed is validation, not a controlled worldwide leaderboard",
+  "body": "Dec 6 acceptance archive f401a342: 84/84 completed trials. Dec 8 main b2ba999. S1 pairs at seed 77, three active infinite-HP enemies, 450 AV, cold Ultimate start; distinct specialist teams. No new benchmark run. Editorial role assessment; support/sustain comparative confidence is lower. The 42 S1 focal observations are not interchangeable; S5 is not independently ranked.",
+  "comments": [
+    {
+      "id": 11497,
+      "user": "TwoSeedConfidence",
+      "main": "Neutral",
+      "score": 1328,
+      "body": "Compare focal pairs within each fixture.",
+      "replies": [
+        {
+          "id": 11498,
+          "user": "AV_Janitor",
+          "main": "Neutral",
+          "score": 686,
+          "body": "Acceptance has 84 cases. This review extracts 42 S1 focal cases.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772242000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772241000
+    },
+    {
+      "id": 11499,
+      "user": "CollarLinkWitness",
+      "main": "Grix",
+      "score": 519,
+      "body": "so grix could be stronger than the list in a boss-only environment",
+      "replies": [
+        {
+          "id": 11500,
+          "user": "HalfOpenInterval",
+          "main": "Neutral",
+          "score": 529,
+          "body": "yes. same for other encounter-sensitive kits.",
+          "replies": [
+            {
+              "id": 11501,
+              "user": "CasinoMain",
+              "main": "Renault",
+              "score": 518,
+              "body": "i am screenshotting this part specifically",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772245000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772244000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772243000
+    },
+    {
+      "id": 11502,
+      "user": "DataBankIntern",
+      "main": "Neutral",
+      "score": -241,
+      "body": "why bother with a tier list if it isn't universal",
+      "replies": [
+        {
+          "id": 11503,
+          "user": "SerreSpreadsheet",
+          "main": "Serre",
+          "score": 876,
+          "body": "qualified synthesis is useful without every conceivable test",
+          "replies": [
+            {
+              "id": 11504,
+              "user": "BumwatchArtea",
+              "main": "Neutral",
+              "score": 311,
+              "body": "I only need the number that fits my agenda.",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772248000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772247000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772246000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772240000,
+  "publishedAt": 1796772240000
+},
+{
+  "tab": "Finale 12/08 · Westermark",
+  "sub": "NexusFandom",
+  "topic": "Gameplay",
+  "author": "WestermarkLocal",
+  "main": "Banami",
+  "votes": 2870,
+  "flair": "Discussion",
+  "title": "Westermark finally has an example quest. I left Training Ground for once.",
+  "body": "Road Terms q_westermark_road_terms: 10B integration tracked reload/retry, failed-sector/interior recovery, a single 80 Stillglass payment and companion walk. Quest work is distinct from combat acceptance. Share impressions without inventing future chapters.",
+  "comments": [
+    {
+      "id": 11505,
+      "user": "WestermarkLocal",
+      "main": "Banami",
+      "score": 1410,
+      "body": "actual quest flow. i can stop using the training ground as my main city",
+      "replies": [
+        {
+          "id": 11506,
+          "user": "UIUnpaidIntern",
+          "main": "Neutral",
+          "score": 616,
+          "body": "What happens if I reload during transition? Losing progress is worse than rough polish.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772302000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772301000
+    },
+    {
+      "id": 11507,
+      "user": "ArchiveCartographer",
+      "main": "Serre",
+      "score": 811,
+      "body": "Westermark feels like a proper frontier starting point.",
+      "replies": [
+        {
+          "id": 11508,
+          "user": "BanamiTaxiService",
+          "main": "Banami",
+          "score": 420,
+          "body": "I will walk the road. civic duty.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772304000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772303000
+    },
+    {
+      "id": 11509,
+      "user": "NoueConfessional",
+      "main": "Noue",
+      "score": 331,
+      "body": "I still laugh at the staircase thread. Maybe just go inside things.",
+      "replies": [
+        {
+          "id": 11510,
+          "user": "WestermarkLocal",
+          "main": "Banami",
+          "score": 280,
+          "body": "please. stop making the chapel a rumor.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772306000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772305000
+    },
+    {
+      "id": 11511,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "score": -37,
+      "body": "can i use the 80 Stillglass to buy Genesis a damage number",
+      "replies": [
+        {
+          "id": 11512,
+          "user": "SankofaStockholder",
+          "main": "Nsoromma",
+          "score": 522,
+          "body": "the number is already here. you're late.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772308000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772307000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772300000,
+  "publishedAt": 1796772300000
+},
+{
+  "tab": "Finale 12/08 · Presentation",
+  "sub": "NexusMains",
+  "topic": "Gameplay",
+  "author": "VFXBudgetVictim",
+  "main": "Neutral",
+  "votes": 1699,
+  "flair": "Discussion",
+  "title": "The actual end of beta is overworld and camera polish. Report bugs with context",
+  "body": "Final combat acceptance follows substantial lifecycle, overworld and presentation work. Asteria movement, enemy handling, effects, streaming and recovery have had prior fixes. Do not assume every historical bug is resolved.",
+  "comments": [
+    {
+      "id": 11513,
+      "user": "UIUnpaidIntern",
+      "main": "Neutral",
+      "score": 770,
+      "body": "I want to tell boss from elite and still see the fight.",
+      "replies": [
+        {
+          "id": 11514,
+          "user": "VFXBudgetVictim",
+          "main": "Neutral",
+          "score": 330,
+          "body": "More particles aren't readability.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772362000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772361000
+    },
+    {
+      "id": 11515,
+      "user": "BalthazarsUnion",
+      "main": "Lua",
+      "score": 484,
+      "body": "Lua camera returning after finale was a big deal. Remember getting stuck?",
+      "replies": [
+        {
+          "id": 11516,
+          "user": "ActuallyReadsKits",
+          "main": "Neutral",
+          "score": 293,
+          "body": "Natural activation and settled damage are useful acceptance.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772364000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772363000
+    },
+    {
+      "id": 11517,
+      "user": "Timeline.exe",
+      "main": "Asteria",
+      "score": 338,
+      "body": "Asteria has so many movement states. Can transitions feel less abrupt?",
+      "replies": [
+        {
+          "id": 11518,
+          "user": "VFXBudgetVictim",
+          "main": "Neutral",
+          "score": 235,
+          "body": "Review that without changing damage.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772366000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772365000
+    },
+    {
+      "id": 11519,
+      "user": "WestermarkLocal",
+      "main": "Banami",
+      "score": 244,
+      "body": "quest reload and breakables tests first.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772367000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772360000,
+  "publishedAt": 1796772360000
+},
+{
+  "tab": "Finale 12/08 · Lore",
+  "sub": "NexusLore",
+  "topic": "Lore",
+  "author": "ArchiveCartographer",
+  "main": "Serre",
+  "votes": 1700,
+  "flair": "Discussion",
+  "title": "Terminus, Excision and the world that survived: what can we actually infer?",
+  "body": "Excision organization; Severance Principle. Artea survived earlier cycles and regional grafts in established lore. An example quest does not confirm every future arc.",
+  "comments": [
+    {
+      "id": 11520,
+      "user": "ExcisionStocks",
+      "main": "Neutral",
+      "score": 662,
+      "body": "Salvation through separation is a frighteningly coherent premise even if I disagree.",
+      "replies": [
+        {
+          "id": 11521,
+          "user": "ArchiveCartographer",
+          "main": "Serre",
+          "score": 384,
+          "body": "Ideology isn't evidence they caused every disaster.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772422000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772421000
+    },
+    {
+      "id": 11522,
+      "user": "FoggyGlasses",
+      "main": "Serre",
+      "score": 451,
+      "body": "I want an Eclipse/Nightshade chapter. Distinct factions even on one map.",
+      "replies": [
+        {
+          "id": 11523,
+          "user": "ColdShoulderElf",
+          "main": "Delia",
+          "score": 313,
+          "body": "finally someone remembers",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772424000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772423000
+    },
+    {
+      "id": 11524,
+      "user": "GodEngineLeaker",
+      "main": "Asteria",
+      "score": 298,
+      "body": "Asteria's equations make me think the end is written.",
+      "replies": [
+        {
+          "id": 11525,
+          "user": "ArchiveCartographer",
+          "main": "Serre",
+          "score": 274,
+          "body": "Interpretation. Not settled canon.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772426000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772425000
+    },
+    {
+      "id": 11526,
+      "user": "RiftMailboxAnon",
+      "main": "Neutral",
+      "score": -80,
+      "body": "heard the spider is a secret final boss",
+      "replies": [
+        {
+          "id": 11527,
+          "user": "ArteaTranslationTeam",
+          "main": "Neutral",
+          "score": 483,
+          "body": "No verified kit or release schedule. Stop turning a concept into a chapter.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772428000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772427000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772420000,
+  "publishedAt": 1796772420000
+},
+{
+  "tab": "Finale 12/08 · Next era",
+  "sub": "NexusFandom",
+  "topic": "Fandom",
+  "author": "VFXBudgetVictim",
+  "main": "Neutral",
+  "votes": 2481,
+  "flair": "Discussion",
+  "title": "If this is the end of turn-based, what do you want carried forward?",
+  "body": "Owner is closing out turn-based deployment. Discussion of character identity and future design, not announcing specific action combat kits or dates.",
+  "comments": [
+    {
+      "id": 11528,
+      "user": "FrenzyFingerPain",
+      "main": "Xie Moyin",
+      "score": 918,
+      "body": "Moyin should keep momentum. Not a generic sword person.",
+      "replies": [
+        {
+          "id": 11529,
+          "user": "RienComboSurvivor",
+          "main": "Rien",
+          "score": 690,
+          "body": "Same with Iai. Payoff after deliberate execution.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772482000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772481000
+    },
+    {
+      "id": 11530,
+      "user": "PrayForTulia",
+      "main": "Hanae",
+      "score": 852,
+      "body": "Keep companions meaningful. Fish shouldn't become two cosmetics.",
+      "replies": [
+        {
+          "id": 11531,
+          "user": "ColdShoulderElf",
+          "main": "Delia",
+          "score": 462,
+          "body": "summoner union survives",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772484000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772483000
+    },
+    {
+      "id": 11532,
+      "user": "NoueConfessional",
+      "main": "Noue",
+      "score": 729,
+      "body": "Reactive shields and DEF offense made me love playing him.",
+      "replies": [
+        {
+          "id": 11533,
+          "user": "PinkFlameNurse",
+          "main": "Vindell",
+          "score": 353,
+          "body": "protection should feel like protection.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772486000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772485000
+    },
+    {
+      "id": 11534,
+      "user": "BanamiTaxiService",
+      "main": "Banami",
+      "score": 612,
+      "body": "Transit authority demands teammate interaction.",
+      "replies": [
+        {
+          "id": 11535,
+          "user": "ActuallyReadsKits",
+          "main": "Neutral",
+          "score": 316,
+          "body": "We don't know the next system yet. Preserve identity.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772488000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772487000
+    },
+    {
+      "id": 11536,
+      "user": "NoEyesStillHits",
+      "main": "Planos",
+      "score": 519,
+      "body": "satisfying kill chains without the screen disappearing before i see it",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772489000
+    },
+    {
+      "id": 11537,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "score": 483,
+      "body": "new game means new frauds. optimistic about my career",
+      "replies": [
+        {
+          "id": 11538,
+          "user": "SankofaStockholder",
+          "main": "Nsoromma",
+          "score": 847,
+          "body": "YOU ARE NOT GETTING A CAREER OUT OF THIS",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772491000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772490000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772480000,
+  "publishedAt": 1796772480000
+},
+{
+  "tab": "Finale 12/08 · Territories",
+  "sub": "NexusTheorycrafting",
+  "topic": "Theorycrafting",
+  "author": "HimitsuDefenseForce",
+  "main": "Hanae",
+  "votes": 1260,
+  "flair": "Calculations",
+  "title": "Summon teams have an actual constraint: Territory timing and pressure",
+  "body": "Lua/Delia/Hanae/Malcoda is promising. Genesis changes field and resource planning; allied Territory exclusivity matters. Hanae's attached Zone fallback is distinct.",
+  "comments": [
+    {
+      "id": 11539,
+      "user": "NkwaMortgage",
+      "main": "Nsoromma",
+      "score": 532,
+      "body": "Genesis with Asteria/Malcoda/Noue first. Don't force every favorite into one party.",
+      "replies": [
+        {
+          "id": 11540,
+          "user": "PrayForTulia",
+          "main": "Hanae",
+          "score": 334,
+          "body": "royal effigy team has its own niche",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772542000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772541000
+    },
+    {
+      "id": 11541,
+      "user": "ActuallyReadsKits",
+      "main": "Neutral",
+      "score": 418,
+      "body": "Separate Territory eligibility from Zone fallback. Don't stack incompatible assumptions.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772543000
+    },
+    {
+      "id": 11542,
+      "user": "LittleMissCannon",
+      "main": "Lua",
+      "score": 255,
+      "body": "my employees can coexist with hers. finally",
+      "replies": [
+        {
+          "id": 11543,
+          "user": "CanopyCFO",
+          "main": "Delia",
+          "score": 210,
+          "body": "merger conditional on benefits",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772545000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772544000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772540000,
+  "publishedAt": 1796772540000
+},
+{
+  "tab": "Finale 12/08 · Budget",
+  "sub": "NexusTheorycrafting",
+  "topic": "Theorycrafting",
+  "author": "APBudgetOffice",
+  "main": "Kallen",
+  "votes": 1330,
+  "flair": "Calculations",
+  "title": "Final beta gear advice: what can a standard account realistically equip?",
+  "body": "Standard investment is a convention, not a budget guide. Earlier alternative Lodestar screens lost advantages under held-out pressure. Preserve survival and rotations when switching gear.",
+  "comments": [
+    {
+      "id": 11544,
+      "user": "SymbioticTaxation",
+      "main": "Kallen",
+      "score": 518,
+      "body": "Functional sustain set first. Niche gear afterward.",
+      "replies": [
+        {
+          "id": 11545,
+          "user": "MrSanctuary",
+          "main": "Noue",
+          "score": 313,
+          "body": "don't force Noue offense into every fight.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772602000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772601000
+    },
+    {
+      "id": 11546,
+      "user": "CloverLeafCasino",
+      "main": "Renault",
+      "score": 336,
+      "body": "A four-star Lodestar isn't automatically accessible at S5 either.",
+      "replies": [
+        {
+          "id": 11547,
+          "user": "TwoSeedConfidence",
+          "main": "Neutral",
+          "score": 247,
+          "body": "Acquisition and refinement separate from role ranking.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772604000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772603000
+    },
+    {
+      "id": 11548,
+      "user": "TheRealCarryIsRent",
+      "main": "Malcoda",
+      "score": 185,
+      "body": "finally a budget thread i approve of",
+      "replies": [
+        {
+          "id": 11549,
+          "user": "APBudgetOffice",
+          "main": "Kallen",
+          "score": 281,
+          "body": "no consulting fee",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772606000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772605000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772600000,
+  "publishedAt": 1796772600000
+},
+{
+  "tab": "Finale 12/08 · Art",
+  "sub": "NexusFanart",
+  "topic": "Fanart",
+  "author": "FoggyGlasses",
+  "main": "Serre",
+  "votes": 2220,
+  "flair": "Discussion",
+  "title": "Commemorative art thread. Post your main's best moment, not their tier",
+  "body": "Existing approved artwork only. No new costume announcements. Requests for memorable combat poses and summon ensembles.",
+  "comments": [
+    {
+      "id": 11550,
+      "user": "NoEyesStillHits",
+      "main": "Planos",
+      "score": 811,
+      "body": "Planos after the last enemy falls. sword down, head neutral. nice poster.",
+      "replies": [
+        {
+          "id": 11551,
+          "user": "SolarFlareDefender",
+          "main": "Planos",
+          "score": 271,
+          "body": "one without a tier list on his face",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772662000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772661000,
+      "image": "cut_rx_planos1"
+    },
+    {
+      "id": 11552,
+      "user": "HanaeWardrobe",
+      "main": "Hanae",
+      "score": 648,
+      "body": "Hanae and both Effigies. proper composition instead of accounting meme.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772663000,
+      "image": "cut_rx_hanae2"
+    },
+    {
+      "id": 11553,
+      "user": "AtenaApologist",
+      "main": "Aiax & Atena",
+      "score": 530,
+      "body": "Duo back to back, distinct silhouettes. Both stances.",
+      "replies": [
+        {
+          "id": 11554,
+          "user": "GrixDefenseLeague",
+          "main": "Grix",
+          "score": 190,
+          "body": "Grix and Gremory with her drone. good pairing.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772665000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772664000
+    },
+    {
+      "id": 11555,
+      "user": "VFXBudgetVictim",
+      "main": "Neutral",
+      "score": 369,
+      "body": "one cinematic with restrained bloom so we can see the damn costume.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772666000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772660000,
+  "publishedAt": 1796772660000,
+  "media": "art_008"
+},
+{
+  "tab": "Finale 12/08 · Shipping",
+  "sub": "NexusAfterHours",
+  "topic": "Shipping",
+  "author": "ArteaShipyard",
+  "main": "Neutral",
+  "votes": 1884,
+  "flair": "Discussion",
+  "title": "We survived the tier list. Adult ship ceasefire, effective for six minutes.",
+  "body": "Fictional adult-character headcanons only. No canon relationship claims. Damage tier is not romantic compatibility.",
+  "comments": [
+    {
+      "id": 11556,
+      "user": "ShipTaxCollector",
+      "main": "Malcoda",
+      "score": 830,
+      "body": "Noue and Malcoda at dinner. one has principles, the other has payment plans.",
+      "replies": [
+        {
+          "id": 11557,
+          "user": "TheRealCarryIsRent",
+          "main": "Malcoda",
+          "score": 401,
+          "body": "meal deducted from his accounts",
+          "replies": [
+            {
+              "id": 11558,
+              "user": "NoueConfessional",
+              "main": "Noue",
+              "score": 315,
+              "body": "discuss invoice over dessert",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772723000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772722000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772721000
+    },
+    {
+      "id": 11559,
+      "user": "AshveilHeart",
+      "main": "Vega",
+      "score": 682,
+      "body": "Vega/Vindell. Healer furious, commander too proud to apologize. comic please",
+      "replies": [
+        {
+          "id": 11560,
+          "user": "PinkFlameNurse",
+          "main": "Vindell",
+          "score": 354,
+          "body": "also Vindell/Noue. no monopoly on romance",
+          "replies": [
+            {
+              "id": 11561,
+              "user": "WhitefireApologist",
+              "main": "Vega",
+              "score": -62,
+              "body": "losing every category except damage",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772726000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772725000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772724000
+    },
+    {
+      "id": 11562,
+      "user": "GrixDefenseLeague",
+      "main": "Grix",
+      "score": 596,
+      "body": "Grix/Gremory and Grix/Rien. both.",
+      "replies": [
+        {
+          "id": 11563,
+          "user": "EtchantEnjoyer",
+          "main": "Gremory",
+          "score": 387,
+          "body": "let the lab have a social life",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772728000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772727000
+    },
+    {
+      "id": 11564,
+      "user": "AtenaApologist",
+      "main": "Aiax & Atena",
+      "score": 464,
+      "body": "Atena/Serre intellectual rivalry. neither admits it's a date",
+      "replies": [
+        {
+          "id": 11565,
+          "user": "FoggyGlasses",
+          "main": "Serre",
+          "score": 310,
+          "body": "80k words and i'd read every one",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772730000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772729000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772720000,
+  "publishedAt": 1796772720000
+},
+{
+  "tab": "Finale 12/08 · Leaks",
+  "sub": "Nexus_Leaks",
+  "topic": "Speculation",
+  "author": "ArteaTranslationTeam",
+  "main": "Neutral",
+  "votes": 1970,
+  "flair": "Questionable · STC",
+  "title": "[HEAVY STC] Concept trio still concept trio. No confirmed new kits.",
+  "body": "Spider operative, chef and camouflage drifter have historical concepts. Final rankings do not establish their Principles, Vows, names or release dates.",
+  "comments": [
+    {
+      "id": 11566,
+      "user": "ExcisionStocks",
+      "main": "Neutral",
+      "score": 868,
+      "body": "saving for spider based on vibes alone",
+      "replies": [
+        {
+          "id": 11567,
+          "user": "SkipOfTheWeb",
+          "main": "Neutral",
+          "score": 332,
+          "body": "allowed to be delusional privately",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772782000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772781000
+    },
+    {
+      "id": 11568,
+      "user": "CulinaryCalamity",
+      "main": "Neutral",
+      "score": 652,
+      "body": "chef better have a kitchen and a failure rate",
+      "replies": [
+        {
+          "id": 11569,
+          "user": "MalcodaMarketIndex",
+          "main": "Malcoda",
+          "score": 219,
+          "body": "restaurant market welcomes competition under strict conditions",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772784000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772783000
+    },
+    {
+      "id": 11570,
+      "user": "FraudMainPreorder",
+      "main": "Neutral",
+      "score": 557,
+      "body": "chameleon mains will be invisible at tier drop",
+      "replies": [
+        {
+          "id": 11571,
+          "user": "BumwatchArtea",
+          "main": "Neutral",
+          "score": 480,
+          "body": "first honest fraudmain",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772786000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772785000
+    },
+    {
+      "id": 11572,
+      "user": "RiftMailboxAnon",
+      "main": "Neutral",
+      "score": -133,
+      "body": "source said all three next build",
+      "replies": [
+        {
+          "id": 11573,
+          "user": "ArteaTranslationTeam",
+          "main": "Neutral",
+          "score": 820,
+          "body": "No evidence. Stop using version numbers as calendars.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772788000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772787000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772780000,
+  "publishedAt": 1796772780000
+},
+{
+  "tab": "Finale 12/08 · Receipts",
+  "sub": "NexusAgenda",
+  "topic": "Agenda",
+  "author": "BumwatchArtea",
+  "main": "Neutral",
+  "votes": 8190,
+  "flair": "Agenda",
+  "title": "FINAL BETA APOLOGY FORM. ANSWER FOR YOUR OLD POSTS EXCEPT ME.",
+  "body": "Historical predictions remain. Different 250/450 AV fixtures are not direct buff comparisons. Fictional agenda receipts.",
+  "comments": [
+    {
+      "id": 11574,
+      "user": "RiggedSinceDayOne",
+      "main": "Gremory",
+      "score": 3208,
+      "body": "I apologize for none of my Gremory takes. Funeral was a metaphor.",
+      "replies": [
+        {
+          "id": 11575,
+          "user": "ReagentSafetyInspector",
+          "main": "Gremory",
+          "score": 1940,
+          "body": "you used a casket with a fucking lab coat",
+          "replies": [
+            {
+              "id": 11576,
+              "user": "RiggedSinceDayOne",
+              "main": "Gremory",
+              "score": 1339,
+              "body": "VISUAL METAPHOR",
+              "replies": [
+                {
+                  "id": 11577,
+                  "user": "DebtNation",
+                  "main": "Xie Moyin",
+                  "score": 1100,
+                  "body": "half tier demotion and you're doing legal discovery",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796772844000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772843000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772842000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772841000
+    },
+    {
+      "id": 11578,
+      "user": "NoEyesStillHits",
+      "main": "Planos",
+      "score": 2730,
+      "body": "anyone who called Planos a useless taxi may apologize below.",
+      "replies": [
+        {
+          "id": 11579,
+          "user": "SolarFlareDefender",
+          "main": "Planos",
+          "score": 901,
+          "body": "I apologize for pretending the infinite chain was balanced. Very funny though.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772846000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772845000
+    },
+    {
+      "id": 11580,
+      "user": "SixOfSixAgain",
+      "main": "Hanae",
+      "score": 2440,
+      "body": "I apologize for thinking unconditional refund would solve everything.",
+      "replies": [
+        {
+          "id": 11581,
+          "user": "PrayForTulia",
+          "main": "Hanae",
+          "score": 923,
+          "body": "whole failed policy arc. no shame.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772848000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772847000
+    },
+    {
+      "id": 11582,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "score": 1049,
+      "body": "I apologize for trusting a clover. I will do it again.",
+      "replies": [
+        {
+          "id": 11583,
+          "user": "CollarLinkWitness",
+          "main": "Grix",
+          "score": 1880,
+          "body": "only apology i believe",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772850000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772849000
+    },
+    {
+      "id": 11584,
+      "user": "SankofaStockholder",
+      "main": "Nsoromma",
+      "score": 1970,
+      "body": "BUMWATCH. WAITING.",
+      "replies": [
+        {
+          "id": 11585,
+          "user": "BumwatchArtea",
+          "main": "Neutral",
+          "score": -1844,
+          "body": "I apologize the list was published before Genesis T0.",
+          "replies": [
+            {
+              "id": 11586,
+              "user": "NkwaMortgage",
+              "main": "Nsoromma",
+              "score": 1803,
+              "body": "professional fucking moving goalpost",
+              "replies": [
+                {
+                  "id": 11587,
+                  "user": "BumwatchArtea",
+                  "main": "Neutral",
+                  "score": 441,
+                  "body": "and yet you keep replying",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796772854000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772853000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772852000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772851000
+    },
+    {
+      "id": 11588,
+      "user": "MrSanctuary",
+      "main": "Noue",
+      "score": 681,
+      "body": "I apologize for thinking Noue offense always superior.",
+      "replies": [
+        {
+          "id": 11589,
+          "user": "APBudgetOffice",
+          "main": "Kallen",
+          "score": 437,
+          "body": "first normal apology in 500 comments",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772856000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772855000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772840000,
+  "publishedAt": 1796772840000,
+  "media": "eq_genesis"
+},
+{
+  "tab": "Finale 12/08 · Moderation",
+  "sub": "NexusAgenda",
+  "topic": "Doomposting",
+  "author": "ArteaModTeam",
+  "main": "Neutral",
+  "votes": -792,
+  "flair": "Agenda",
+  "title": "[MOD NOTICE] STOP MAKING 17 THREADS ABOUT THE SAME HALF TIER",
+  "body": "Fictional moderation emergency: report queue flooded with tier grievances. Several comments removed for personal abuse and discriminatory bait. This is a simulated queue, not actual service incident.",
+  "comments": [
+    {
+      "id": 11590,
+      "user": "AutoModerator",
+      "main": "MOD",
+      "score": 1,
+      "body": "We stopped reading reports labeled crime against my main.",
+      "replies": [],
+      "time": 0,
+      "pinned": true,
+      "createdAt": 1796772901000
+    },
+    {
+      "id": 11591,
+      "user": "RiggedSinceDayOne",
+      "main": "Gremory",
+      "score": -612,
+      "body": "MOD BIAS. THE ESTABLISHMENT TARGETED MY MAIN",
+      "replies": [
+        {
+          "id": 11592,
+          "user": "DebtNation",
+          "main": "Xie Moyin",
+          "score": 2180,
+          "body": "ratio plus 25.38m",
+          "replies": [
+            {
+              "id": 11593,
+              "user": "RiggedSinceDayOne",
+              "main": "Gremory",
+              "score": -211,
+              "body": "i hate this website",
+              "replies": [
+                {
+                  "id": 11594,
+                  "user": "ReagentSafetyInspector",
+                  "main": "Gremory",
+                  "score": 870,
+                  "body": "you have 400 posts here",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796772905000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772904000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772903000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772902000
+    },
+    {
+      "id": 11595,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "score": -389,
+      "body": "Grix mains should be banned for crimes against gambling",
+      "replies": [
+        {
+          "id": 11596,
+          "user": "CollarLinkWitness",
+          "main": "Grix",
+          "score": 1411,
+          "body": "we have standards. you have a clover",
+          "replies": [
+            {
+              "id": 11597,
+              "user": "ArteaModTeam",
+              "main": "MOD",
+              "score": 140,
+              "body": "Do not file reports against entire fandoms.",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772908000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772907000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772906000
+    },
+    {
+      "id": 11598,
+      "user": "BumwatchArtea",
+      "main": "Neutral",
+      "score": 1970,
+      "body": "MOD TEAM T3 SUPPORT. DOES NOT BUFF MY AGENDA.",
+      "replies": [
+        {
+          "id": 11599,
+          "user": "ArteaModTeam",
+          "main": "MOD",
+          "score": 810,
+          "body": "you submitted 46 reports in one afternoon.",
+          "replies": [
+            {
+              "id": 11600,
+              "user": "BumwatchArtea",
+              "main": "Neutral",
+              "score": 1120,
+              "body": "i was doing testing",
+              "replies": [
+                {
+                  "id": 11601,
+                  "user": "SankofaStockholder",
+                  "main": "Nsoromma",
+                  "score": 1800,
+                  "body": "you reported me for posting the actual number",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796772912000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772911000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772910000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772909000
+    },
+    {
+      "id": 11602,
+      "user": "ArchiveCartographer",
+      "main": "Serre",
+      "score": 411,
+      "body": "Could we keep one lore thread usable?",
+      "replies": [
+        {
+          "id": 11603,
+          "user": "ArteaModTeam",
+          "main": "MOD",
+          "score": 620,
+          "body": "Trying. Don't start an argument about whether a Principle is eligible for support column.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772914000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772913000
+    },
+    {
+      "id": 11604,
+      "user": "CritRateApologist",
+      "main": "Neutral",
+      "score": -210,
+      "body": "[removed by fictional moderators: personal abuse]",
+      "replies": [
+        {
+          "id": 11605,
+          "user": "ArteaModTeam",
+          "main": "MOD",
+          "score": 340,
+          "body": "Criticism of builds is welcome. Attacks on users and protected identities aren't.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772916000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772915000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772900000,
+  "publishedAt": 1796772900000
+},
+{
+  "tab": "Finale 12/08 · Truce",
+  "sub": "NexusFandom",
+  "topic": "Fandom",
+  "author": "WestermarkLocal",
+  "main": "Banami",
+  "votes": 2026,
+  "flair": "Discussion",
+  "title": "I love this cast even if the meta thread made me question community itself",
+  "body": "Turn-based retrospective. One good memory of a character you don't main.",
+  "comments": [
+    {
+      "id": 11606,
+      "user": "CasinoMain",
+      "main": "Renault",
+      "score": 960,
+      "body": "played Grix once. liked the bleed payoff. don't show his mains.",
+      "replies": [
+        {
+          "id": 11607,
+          "user": "CollarLinkWitness",
+          "main": "Grix",
+          "score": 1250,
+          "body": "BOOKMARKED.",
+          "replies": [
+            {
+              "id": 11608,
+              "user": "CasinoMain",
+              "main": "Renault",
+              "score": 421,
+              "body": "god damn it",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772963000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772962000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772961000
+    },
+    {
+      "id": 11609,
+      "user": "SankofaStockholder",
+      "main": "Nsoromma",
+      "score": 881,
+      "body": "Lua finale genuinely cool. servants matter to the rotation.",
+      "replies": [
+        {
+          "id": 11610,
+          "user": "LittleMissCannon",
+          "main": "Lua",
+          "score": 666,
+          "body": "and Nsoromma transformation is fun when gauge comes together. truce.",
+          "replies": [
+            {
+              "id": 11611,
+              "user": "BumwatchArtea",
+              "main": "Neutral",
+              "score": -277,
+              "body": "cowardice",
+              "replies": [
+                {
+                  "id": 11612,
+                  "user": "SankofaStockholder",
+                  "main": "Nsoromma",
+                  "score": 584,
+                  "body": "no one invited you",
+                  "replies": [],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796772967000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796772966000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772965000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772964000
+    },
+    {
+      "id": 11613,
+      "user": "ColdShoulderElf",
+      "main": "Delia",
+      "score": 685,
+      "body": "Hanae resource redesign was a huge relief.",
+      "replies": [
+        {
+          "id": 11614,
+          "user": "SixOfSixAgain",
+          "main": "Hanae",
+          "score": 510,
+          "body": "summoner union survives",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772969000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772968000
+    },
+    {
+      "id": 11615,
+      "user": "DebtNation",
+      "main": "Xie Moyin",
+      "score": 531,
+      "body": "Rien fourth Iai is satisfying. Hope identity survives.",
+      "replies": [
+        {
+          "id": 11616,
+          "user": "RienComboSurvivor",
+          "main": "Rien",
+          "score": 406,
+          "body": "thank you. genuinely.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772971000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772970000
+    },
+    {
+      "id": 11617,
+      "user": "APBudgetOffice",
+      "main": "Kallen",
+      "score": 442,
+      "body": "I like when a team actually survives.",
+      "replies": [
+        {
+          "id": 11618,
+          "user": "MrSanctuary",
+          "main": "Noue",
+          "score": 360,
+          "body": "same. see you next era.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796772973000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796772972000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796772960000,
+  "publishedAt": 1796772960000
+},
+{
+  "tab": "Finale 12/08 · Solo bait",
+  "sub": "NexusAgenda",
+  "topic": "Doomposting",
+  "author": "CritRateApologist",
+  "main": "Neutral",
+  "votes": -1260,
+  "flair": "Agenda",
+  "title": "Hot take: remove every support before ranking DPS",
+  "body": "OP advocates solo-only ranking. This is fictional opinion, not the final review methodology.",
+  "comments": [
+    {
+      "id": 11619,
+      "user": "CritRateApologist",
+      "main": "Neutral",
+      "score": -660,
+      "body": "If you need support you're bad.",
+      "replies": [
+        {
+          "id": 11620,
+          "user": "ZoneApologist",
+          "main": "Serre",
+          "score": 2240,
+          "body": "you are playing a party-based RPG",
+          "replies": [
+            {
+              "id": 11621,
+              "user": "CritRateApologist",
+              "main": "Neutral",
+              "score": -314,
+              "body": "then why rank individually",
+              "replies": [
+                {
+                  "id": 11622,
+                  "user": "HalfOpenInterval",
+                  "main": "Neutral",
+                  "score": 1235,
+                  "body": "Role contribution within a team. Solo is another metric.",
+                  "replies": [
+                    {
+                      "id": 11623,
+                      "user": "BumwatchArtea",
+                      "main": "Neutral",
+                      "score": 930,
+                      "body": "greatest day for my agenda",
+                      "replies": [],
+                      "time": 0,
+                      "pinned": false,
+                      "createdAt": 1796773025000
+                    }
+                  ],
+                  "time": 0,
+                  "pinned": false,
+                  "createdAt": 1796773024000
+                }
+              ],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796773023000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796773022000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796773021000
+    },
+    {
+      "id": 11624,
+      "user": "TheRealCarryIsRent",
+      "main": "Malcoda",
+      "score": 1480,
+      "body": "happily removing my services",
+      "replies": [
+        {
+          "id": 11625,
+          "user": "APBudgetOffice",
+          "main": "Kallen",
+          "score": 861,
+          "body": "same. good luck with ap",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796773027000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796773026000
+    },
+    {
+      "id": 11626,
+      "user": "MrSanctuary",
+      "main": "Noue",
+      "score": 903,
+      "body": "Remove sustain too in fairness.",
+      "replies": [
+        {
+          "id": 11627,
+          "user": "CritRateApologist",
+          "main": "Neutral",
+          "score": -188,
+          "body": "you know what i meant",
+          "replies": [
+            {
+              "id": 11628,
+              "user": "NoueConfessional",
+              "main": "Noue",
+              "score": 792,
+              "body": "yes. why we're laughing.",
+              "replies": [],
+              "time": 0,
+              "pinned": false,
+              "createdAt": 1796773030000
+            }
+          ],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796773029000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796773028000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796773020000,
+  "publishedAt": 1796773020000
+},
+{
+  "tab": "Finale 12/08 · Dec 8 delta",
+  "sub": "NexusTheorycrafting",
+  "topic": "Reports",
+  "author": "AV_Janitor",
+  "main": "Neutral",
+  "votes": 1604,
+  "flair": "Calculations",
+  "title": "December 8 main vs December 6 archive: what actually changed?",
+  "body": "Main b2ba999 postdates f401a342. Moyin Frenzy hold and 0.5s return, Rien adjustments, Nsoromma aimed-enemy Ember Toughness preview, Kallen later changes require separate measurements. Source-review only.",
+  "comments": [
+    {
+      "id": 11629,
+      "user": "ActuallyReadsKits",
+      "main": "Neutral",
+      "score": 851,
+      "body": "Ember preview is usability. Visible Toughness doesn't magically increase damage.",
+      "replies": [
+        {
+          "id": 11630,
+          "user": "SankofaStockholder",
+          "main": "Nsoromma",
+          "score": 327,
+          "body": "still like knowing what i'm aiming at",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796773082000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796773081000
+    },
+    {
+      "id": 11631,
+      "user": "FrenzyFingerPain",
+      "main": "Xie Moyin",
+      "score": 549,
+      "body": "timer holding during Execution Techniques is important QoL.",
+      "replies": [
+        {
+          "id": 11632,
+          "user": "TwoSeedConfidence",
+          "main": "Neutral",
+          "score": 262,
+          "body": "don't add a made-up percentage",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796773084000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796773083000
+    },
+    {
+      "id": 11633,
+      "user": "EnergyIsNotFree",
+      "main": "Rien",
+      "score": 398,
+      "body": "final V0 rotation replay for Rien someday please",
+      "replies": [
+        {
+          "id": 11634,
+          "user": "AV_Janitor",
+          "main": "Neutral",
+          "score": 269,
+          "body": "fair. Archive checkpoint isn't every future edit.",
+          "replies": [],
+          "time": 0,
+          "pinned": false,
+          "createdAt": 1796773086000
+        }
+      ],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796773085000
+    },
+    {
+      "id": 11635,
+      "user": "APBudgetOffice",
+      "main": "Kallen",
+      "score": 294,
+      "body": "same for Kallen. check current descriptions.",
+      "replies": [],
+      "time": 0,
+      "pinned": false,
+      "createdAt": 1796773087000
+    }
+  ],
+  "age": 0,
+  "archived": false,
+  "status": "Dec 8 · Final turn-based era",
+  "createdAt": 1796773080000,
+  "publishedAt": 1796773080000
 }
 ];
