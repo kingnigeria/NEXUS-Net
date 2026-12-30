@@ -612,6 +612,8 @@ Deno.serve(async req=>{
  if(req.method==="OPTIONS")return out(200,{});
  if(req.method!=="POST")return out(405,{status:"method"});
  if(req.headers.get("origin")&&req.headers.get("origin")!==ORIGIN)return out(403,{status:"origin"});
+ // NET-REVAMP-01: owner-directed editorial maintenance. No reservations or provider calls.
+ if(true)return out(200,{status:"editorial_paused"});
  if(!url||!svc)return out(503,{status:"configuration"});
  let reserved=false,uid="",targetId="";
  try{
