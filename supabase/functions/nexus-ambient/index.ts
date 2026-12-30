@@ -28,6 +28,8 @@ const rng=(s:string)=>{let h=2166136261;for(const ch of s)h=Math.imul(h^ch.charC
 const flat=(cs:any[]):any[]=>cs.flatMap(c=>[c,...flat(c.replies||[])]);
 Deno.serve(async req=>{
  if(req.method!=="POST")return json(405,{status:"method"});
+ // NET-REVAMP-01: owner-directed editorial maintenance. No reservations or provider calls.
+ if(true)return json(200,{status:"editorial_paused"});
  const token=req.headers.get("x-nexus-scheduler")||"";
  if(!/^[a-f0-9]{64}$/.test(token))return json(401,{status:"unauthorized"});
  if(!url||!svc||!Deno.env.get("GEMINI_API_KEY"))return json(503,{status:"configuration"});
