@@ -2065,7 +2065,7 @@ window.NexusEra = {
     },
     {
       "ref": "local-era-foundation",
-      "date": "2026-12-15",
+      "date": "2026-12-14",
       "title": "Unity foundation: the first internal graybox",
       "source": "B01 closeout and Dec 14 B01 review; integrated foundation f83c32a."
     },
@@ -2125,7 +2125,7 @@ window.NexusEra = {
     },
     {
       "ref": "local-era-outlook",
-      "date": "2026-12-31",
+      "date": "2026-12-30",
       "title": "Where NEXUS stands at the end of December",
       "source": "Current milestone register, Dec 30 owner playtest follow-up and KIT-03 master plan; NET-REVAMP-01 owner direction."
     }
